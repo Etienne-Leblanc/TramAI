@@ -1,0 +1,161 @@
+{
+  "concept": "A small chamber ensemble of bright, bell-like and woody timbres voices a child's dream: tender and curious on top, with slightly bent harmony beneath. Each chapter holds one dream state, from drowsy wonder to dizzy bustle to the pressure of the court, and the score ends by returning to the opening colours, matured and warmed.",
+  "point_of_view": "Alice's inner world, a curious child in a shifting dream",
+  "style": "Dreamlike instrumental chamber ambient underscore",
+  "production": "Intimate, close-mic'd chamber recording in a small wooden room, soft natural reverb, warm analog tape tone",
+  "palette": [
+    "celesta",
+    "felt piano",
+    "harp",
+    "solo clarinet",
+    "pizzicato strings",
+    "muted strings",
+    "solo cello",
+    "bassoon"
+  ],
+  "harmonic_language": "Mostly diatonic and consonant with a gentle modal colour, using added seconds and sixths; unresolved suspensions, chromatic mediant shifts and minor-key clusters are allowed only where the dream turns uneasy or authoritarian, and they melt back into consonance.",
+  "home_key": "C major",
+  "tempo_min_bpm": 60,
+  "tempo_max_bpm": 80,
+  "motifs": [
+    {
+      "subject": "alice",
+      "instrument": "celesta",
+      "sound": "Soft, high, sparse single notes and gentle two-note figures, round and glassy, with long decay",
+      "transformation": "At first thin, high and alone over a quiet pad. During the size troubles it drifts between registers and thins out. In the Queen's garden it grows steadier and sits lower, with more body from the piano. At the trial it sings out clearly at the centre of the strings, and in the close it returns warm and rounded in its original high register, cradled by muted strings."
+    },
+    {
+      "subject": "white_rabbit",
+      "instrument": "pizzicato strings",
+      "sound": "Light, dry, quick-feeling short plucks in a middle register, soft and evenly spaced",
+      "transformation": "Distant and sparse in the opening. In the house it becomes fussy and more crowded, answered by clarinet. In the garden and court it turns into a stiff, formal, ceremonial pluck, and it finally dissolves into a few scattered notes."
+    },
+    {
+      "subject": "cheshire_cat",
+      "instrument": "harp",
+      "sound": "Glassy high harmonics and slow rippling arpeggios that fade out to silence on each phrase",
+      "transformation": "First appears in the Duchess's chapter as a calm, floating, eerie single line. In the garden it reappears and fades in the middle of a phrase. By the end it is a gentle, consoling shimmer."
+    },
+    {
+      "subject": "hatter",
+      "instrument": "solo clarinet",
+      "sound": "Warm, reedy mid-register, a looping, circling phrase that returns to its start, gentle and unhurried",
+      "transformation": "At the tea-table it circles in a stuck, repeating pattern over a plain pizzicato pulse. At the trial it is thinner and breathier, trembling, nervous and lonely. In the final chapter it is reduced to a distant, fading echo."
+    },
+    {
+      "subject": "queen_of_hearts",
+      "instrument": "muted strings",
+      "sound": "Low, dense, close-voiced sustained chords with a hard, pressured, tight bow tone, soft in level",
+      "transformation": "Arrives in the garden as a low, tight cluster beneath bright upper textures. It grows denser and more rigid at the trial. In the final chapter it reaches its fullest, most strained point, then loosens and softens into a warm pad as the dream breaks."
+    },
+    {
+      "subject": "mock_turtle",
+      "instrument": "solo cello",
+      "sound": "Slow, sighing, sentimental long bows in the low-middle register with a gentle slide between notes",
+      "transformation": "It first appears on the seashore as a long, melancholy line over sustained harp. It sinks into its lowest register in the farewell song. In the final chapter its sigh survives as a warm, consoling cello line inside the closing strings."
+    }
+  ],
+  "exclusions": [
+    "music box cliché",
+    "toy piano",
+    "circus calliope",
+    "carnival organ",
+    "oom-pah waltz",
+    "harpsichord",
+    "cartoon sound effects",
+    "xylophone slapstick",
+    "ticking clock",
+    "tuba",
+    "bells chiming hours",
+    "children's choir",
+    "gothic organ",
+    "sleigh bells",
+    "drums"
+  ],
+  "score_arc": [
+    {
+      "chapter": 1,
+      "dramatic_function": "Carry the reader into Alice's drowsy curiosity and slow, dreamlike fall, with a faint unease as doors stay locked, from Alice's point of view.",
+      "valence": 0.3,
+      "arousal": 0.12,
+      "key": "C major"
+    },
+    {
+      "chapter": 2,
+      "dramatic_function": "Voice Alice's giddy bewilderment and tearful loneliness as her size and sense of self slip, with water-like harp ripples, from Alice's point of view.",
+      "valence": -0.2,
+      "arousal": 0.22,
+      "key": "A minor"
+    },
+    {
+      "chapter": 3,
+      "dramatic_function": "Give gentle, bustling absurdity to the damp animals' ritual, ending in a wistful hush, as Alice watches the nonsense.",
+      "valence": 0.4,
+      "arousal": 0.3,
+      "key": "F major"
+    },
+    {
+      "chapter": 4,
+      "dramatic_function": "Express the cramped, farcical, anxious bustle of the Rabbit's house through busy plucks and woodwind, as Alice feels hemmed in but stubborn.",
+      "valence": 0.15,
+      "arousal": 0.4,
+      "key": "D major"
+    },
+    {
+      "chapter": 5,
+      "dramatic_function": "Give the languid, hazy, puzzling exchange with the Caterpillar a slow, hovering mood, as Alice's sense of identity wears thin.",
+      "valence": 0.0,
+      "arousal": 0.18,
+      "key": "E-flat major"
+    },
+    {
+      "chapter": 6,
+      "dramatic_function": "Hold the peppery, chaotic domestic unease of the kitchen, with the calm, eerie harp of the Cat as a guide, from Alice's wary point of view.",
+      "valence": -0.3,
+      "arousal": 0.48,
+      "key": "E minor"
+    },
+    {
+      "chapter": 7,
+      "dramatic_function": "Suspend the reader in a stuck, circular, faintly melancholy tea-time that goes nowhere, as Alice grows indignant and bewildered.",
+      "valence": 0.15,
+      "arousal": 0.28,
+      "key": "B-flat major"
+    },
+    {
+      "chapter": 8,
+      "dramatic_function": "Press the first weight of arbitrary authority on Alice, with a stiff, bright croquet-ground over a low, tight cluster, as she measures the Queen's tyranny.",
+      "valence": -0.3,
+      "arousal": 0.55,
+      "key": "C minor"
+    },
+    {
+      "chapter": 9,
+      "dramatic_function": "Offer a drifting, sorrowful comic lull, cloying at first and then gently melancholic, as Alice is escorted by the seaside companions.",
+      "valence": -0.25,
+      "arousal": 0.25,
+      "key": "D minor"
+    },
+    {
+      "chapter": 10,
+      "dramatic_function": "Provide a wistful, slow seaside reverie of faint ending, with a sighing cello, as Alice grows weary of being ordered about.",
+      "valence": -0.15,
+      "arousal": 0.2,
+      "key": "G minor"
+    },
+    {
+      "chapter": 11,
+      "dramatic_function": "Close the court's absurd authority around Alice with growing density and a tight, formal pulse, as she watches and her own voice waits.",
+      "valence": -0.5,
+      "arousal": 0.58,
+      "key": "F minor"
+    },
+    {
+      "chapter": 12,
+      "dramatic_function": "Carry Alice's defiance and the dream's breaking at the peak of the score, taut yet tender, with a clear celesta over dense strings and a hint of nostalgic warmth, resolving to home.",
+      "valence": 0.2,
+      "arousal": 0.7,
+      "key": "C major"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "dramatic_function": "Close the court's absurd authority around Alice with a tight, formal pulse and growing density, while her own voice stays small and waiting.",
+  "point_of_view": "Alice's inner world: a polite, watchful child in a crowded court, amused at first and then increasingly pressed upon, her voice held back.",
+  "center_of_gravity": "Anxious, pressured watchfulness: the formal order of the court tightening steadily, with comic stiffness on the surface.",
+  "surface_layer": "Stiff, evenly spaced pizzicato plucks lead in F minor like a ceremonial march at a restrained pace, over dense, tight muted-string chords. Anxious and mechanical, with a touch of absurd formality.",
+  "undertone_layer": "A single faint high celesta note repeats softly and hangs on a flattened sixth, a small chill that only nuances the stiffness and reveals nothing ahead.",
+  "key": "F minor",
+  "tempo_bpm": 72,
+  "valence": -0.5,
+  "arousal": 0.56,
+  "voices": [
+    {
+      "instrument": "pizzicato strings",
+      "role": "lead",
+      "motif_of": "white_rabbit",
+      "phrase": "Pizzicato strings pluck stiff, dry, evenly spaced notes in a middle register like a formal procession."
+    },
+    {
+      "instrument": "muted strings",
+      "role": "pad",
+      "motif_of": "queen_of_hearts",
+      "phrase": "Muted strings sustain low, dense, close-voiced chords with a tight, pressured bow tone."
+    },
+    {
+      "instrument": "celesta",
+      "role": "color",
+      "motif_of": null,
+      "phrase": "A celesta adds a few soft, high, glassy single notes."
+    }
+  ],
+  "mood_words": [
+    "tense",
+    "anxious",
+    "uneasy"
+  ],
+  "energy": "restrained but tightening",
+  "texture": "Dense, evenly pulsed texture",
+  "continuity": {
+    "kept": "The muted strings, the sparse high celesta, and the small wooden room with soft natural reverb carry over from the previous cue.",
+    "changed": "The floating cello and harp give way to a stiff pizzicato pulse over denser muted-string chords, and the key moves from G minor to F minor with a faster tempo and higher arousal to mark the closing court."
+  },
+  "chapter_exclusions": [
+    "circus calliope",
+    "carnival organ",
+    "cartoon sound effects",
+    "xylophone slapstick",
+    "tuba",
+    "drums"
+  ],
+  "justification": "none",
+  "chapter": 11,
+  "prompt": "Dreamlike instrumental chamber ambient underscore in F minor, 72 BPM. Pizzicato strings pluck stiff, dry, evenly spaced notes in a middle register like a formal procession. Muted strings sustain low, dense, close-voiced chords with a tight, pressured bow tone. A celesta adds a few soft, high, glassy single notes. Tense, anxious and uneasy, restrained but tightening. Dense, evenly pulsed texture. Steady energy and constant texture from the first second to the last. Intimate, close-mic'd chamber recording in a small wooden room, soft natural reverb, warm analog tape tone.",
+  "negative_prompt": "vocals, singing, voice, choir, lyrics, drums, percussion, beat, intro, outro, fade in, fade out, build-up, crescendo, sudden hits, sound effects, music box cliché, toy piano, circus calliope, carnival organ, oom-pah waltz, harpsichord, cartoon sound effects, xylophone slapstick, ticking clock, tuba, bells chiming hours, children's choir, gothic organ, sleigh bells"
+}

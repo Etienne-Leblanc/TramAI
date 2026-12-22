@@ -1,0 +1,30 @@
+{
+  "arc_role": "exposition",
+  "link_to_previous": "none",
+  "surface_mood": [
+    "curious",
+    "dreamy",
+    "whimsical"
+  ],
+  "narrative_undertone": "Beneath the playful wonder lies a faint unease: locked doors, a vanished way home and a body that will not stay its own size hint at a world whose rules are slippery and not always kind.",
+  "tension": 0.2,
+  "intra_chapter_arc": "Drowsy boredom turns to eager curiosity during the slow dreamy fall, then to wistful frustration and tears at the locked doors and the unreachable key, ending in wry, hopeful expectation.",
+  "setting": "A sunny riverbank in the heat of the day, then the deep well, a lamp-lit hall with locked doors and a glass table",
+  "narrative_pace": "slow, whimsical, monologue-driven",
+  "characters_present": [
+    {
+      "id": "alice",
+      "importance": 1.0
+    },
+    {
+      "id": "white_rabbit",
+      "importance": 0.35
+    },
+    {
+      "id": "alices_sister",
+      "importance": 0.1
+    }
+  ],
+  "chapter": 1,
+  "chapter_count": 12
+}

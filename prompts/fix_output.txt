@@ -1,0 +1,10 @@
+$previous_user
+
+<previous_answer>
+$previous_answer
+</previous_answer>
+
+Your previous answer was rejected for these reasons:
+$problems
+
+Answer again: keep what was good and fix these problems.

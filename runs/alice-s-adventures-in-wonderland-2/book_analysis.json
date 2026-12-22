@@ -1,0 +1,191 @@
+{
+  "title": "Alice's Adventures in Wonderland",
+  "author": "Lewis Carroll",
+  "genre": "fantasy, literary nonsense, dream tale",
+  "era": "Victorian England, 1860s; a dream-world reached from an English riverbank",
+  "settings": [
+    "riverbank",
+    "rabbit-hole and long hall with locked doors",
+    "pool of tears",
+    "White Rabbit's house",
+    "mushroom in the wood",
+    "Duchess's house and kitchen",
+    "March Hare's tea-table",
+    "Queen's garden and croquet-ground",
+    "seashore of the Mock Turtle",
+    "court of justice"
+  ],
+  "tone": "whimsical, absurd, playful, dreamlike, with undertones of menace",
+  "global_arc": "Bored Alice follows a White Rabbit into a dream world where her body and sense of self keep shifting, and where logic, manners and language are turned upside down. She moves from confusion, tears and loneliness through increasingly strange encounters, gaining confidence until she reaches the garden and the Queen's tyrannical court. At the trial she defies the absurd authority, calls it a pack of cards and wakes, leaving her sister to dream of Wonderland and of Alice grown up.",
+  "characters": [
+    {
+      "id": "alice",
+      "name": "Alice",
+      "aliases": [
+        "Mary Ann (mistaken for)",
+        "Mabel (suspected)"
+      ],
+      "role": "protagonist",
+      "description": "A curious, polite and stubborn young girl who tumbles into Wonderland, struggles with changing size and identity, and finally stands up to the Queen."
+    },
+    {
+      "id": "white_rabbit",
+      "name": "White Rabbit",
+      "aliases": [
+        "the Rabbit",
+        "the White Rabbit"
+      ],
+      "role": "catalyst, supporting",
+      "description": "A fussy, anxious rabbit with a watch who lures Alice into Wonderland and later serves as herald at the Queen's court and trial."
+    },
+    {
+      "id": "queen_of_hearts",
+      "name": "Queen of Hearts",
+      "aliases": [
+        "the Queen"
+      ],
+      "role": "antagonist",
+      "description": "A furious, tyrannical monarch who constantly orders beheadings and presides over the croquet game and the trial."
+    },
+    {
+      "id": "king_of_hearts",
+      "name": "King of Hearts",
+      "aliases": [
+        "the King"
+      ],
+      "role": "supporting",
+      "description": "The mild, bumbling husband of the Queen who quietly pardons her victims and presides over the trial."
+    },
+    {
+      "id": "cheshire_cat",
+      "name": "Cheshire Cat",
+      "aliases": [
+        "the Cat"
+      ],
+      "role": "guide, supporting",
+      "description": "A grinning cat who vanishes and reappears, giving Alice cryptic directions and calmly commenting that everyone is mad."
+    },
+    {
+      "id": "mock_turtle",
+      "name": "Mock Turtle",
+      "aliases": [
+        "the Mock Turtle"
+      ],
+      "role": "supporting",
+      "description": "A perpetually sobbing, sentimental creature who recounts his schooling under the sea and sings of the Lobster Quadrille and Beautiful Soup."
+    },
+    {
+      "id": "gryphon",
+      "name": "Gryphon",
+      "aliases": [
+        "the Gryphon"
+      ],
+      "role": "supporting",
+      "description": "A brisk, blunt companion who escorts Alice to the Mock Turtle and sweeps her off to the trial."
+    },
+    {
+      "id": "caterpillar",
+      "name": "Caterpillar",
+      "aliases": [
+        "the Caterpillar",
+        "the blue caterpillar"
+      ],
+      "role": "mentor, supporting",
+      "description": "A languid, hookah-smoking caterpillar who questions Alice's identity and gives her the mushroom that controls her size."
+    },
+    {
+      "id": "duchess",
+      "name": "Duchess",
+      "aliases": [
+        "the Duchess"
+      ],
+      "role": "supporting",
+      "description": "An ugly, irritable noblewoman who nurses a pig-baby in a pepper-filled kitchen and later compulsively draws morals from everything."
+    },
+    {
+      "id": "hatter",
+      "name": "Hatter",
+      "aliases": [
+        "the Hatter",
+        "Mad Hatter"
+      ],
+      "role": "supporting",
+      "description": "An eccentric tea-party host stuck at six o'clock who poses unanswerable riddles and later gives muddled testimony at the trial."
+    },
+    {
+      "id": "march_hare",
+      "name": "March Hare",
+      "aliases": [
+        "the March Hare",
+        "the Hare"
+      ],
+      "role": "supporting",
+      "description": "The Hatter's fellow host at the endless mad tea-party, rude and illogical."
+    },
+    {
+      "id": "dormouse",
+      "name": "Dormouse",
+      "aliases": [
+        "the Dormouse"
+      ],
+      "role": "supporting",
+      "description": "A sleepy creature at the tea-party who tells the story of three sisters in a treacle-well and is later pushed out of court."
+    },
+    {
+      "id": "mouse",
+      "name": "Mouse",
+      "aliases": [
+        "the Mouse"
+      ],
+      "role": "supporting",
+      "description": "A touchy mouse Alice meets in the pool of tears, easily offended by talk of cats and dogs, who leads the soggy animals ashore with his dry history."
+    },
+    {
+      "id": "dodo",
+      "name": "Dodo",
+      "aliases": [
+        "the Dodo"
+      ],
+      "role": "minor",
+      "description": "A pompous bird who organizes the Caucus-race and declares that everyone has won."
+    },
+    {
+      "id": "knave_of_hearts",
+      "name": "Knave of Hearts",
+      "aliases": [
+        "the Knave"
+      ],
+      "role": "minor",
+      "description": "The accused tart thief, standing in chains at the trial."
+    },
+    {
+      "id": "bill_the_lizard",
+      "name": "Bill the Lizard",
+      "aliases": [
+        "Bill",
+        "the Lizard"
+      ],
+      "role": "minor",
+      "description": "A hapless lizard who is kicked up the Rabbit's chimney and later serves as a juror with a squeaking pencil."
+    },
+    {
+      "id": "pigeon",
+      "name": "Pigeon",
+      "aliases": [
+        "the Pigeon"
+      ],
+      "role": "minor",
+      "description": "An indignant bird who mistakes Alice, with her long neck, for an egg-eating serpent."
+    },
+    {
+      "id": "alices_sister",
+      "name": "Alice's sister",
+      "aliases": [
+        "her sister",
+        "Alice's sister"
+      ],
+      "role": "minor",
+      "description": "The older sister beside whom Alice falls asleep, who listens to the dream and imagines Alice grown up telling stories."
+    }
+  ]
+}

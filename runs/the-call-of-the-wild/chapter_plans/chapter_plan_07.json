@@ -1,0 +1,55 @@
+{
+  "dramatic_function": "Embody Buck's full communion with the wild: the score sheds its warmth and domestic shelter and opens into wide, bare, open-fifth space, a mythic release that is also an elegiac surrender.",
+  "point_of_view": "Buck's deepest instinct: the inner animal world at its most open, body and ancestral memory answering a distant call.",
+  "center_of_gravity": "Wild, elegiac release: the wide, moonlit stillness of surrender, exultant and mournful at once, held steady.",
+  "surface_layer": "A solo cello in D minor plays bare, hollow sul tasto phrases between its low and high extremes, while an alto flute floats breathy lines around it. The mood words are elegiac, eerie and yearning.",
+  "undertone_layer": "A bowed double bass holds a low open-fifth drone, a deep ancestral hum under the open space that stays steady and patient.",
+  "key": "D minor",
+  "tempo_bpm": 58,
+  "valence": -0.15,
+  "arousal": 0.45,
+  "voices": [
+    {
+      "instrument": "solo cello",
+      "role": "lead",
+      "motif_of": "buck",
+      "phrase": "A solo cello plays bare, hollow sul tasto phrases between low and high extremes."
+    },
+    {
+      "instrument": "alto flute",
+      "role": "counterline",
+      "motif_of": null,
+      "phrase": "An alto flute breathes long, airy lines around the cello."
+    },
+    {
+      "instrument": "bowed double bass",
+      "role": "drone",
+      "motif_of": null,
+      "phrase": "A bowed double bass holds a low, slow open-fifth drone."
+    }
+  ],
+  "mood_words": [
+    "elegiac",
+    "eerie",
+    "yearning"
+  ],
+  "energy": "quietly exultant and unhurried",
+  "texture": "wide, bare, open texture",
+  "continuity": {
+    "kept": "The solo cello as lead, the spacious wooden-hall sound with its soft natural reverb, and the alto flute carried over from the previous cue.",
+    "changed": "The key turns from D major back to the home D minor and the cello goes from round and warm to bare and hollow. The felt piano and its warmth fall away, and a low bowed bass drone replaces the flute as the undertone while the flute rises into the open space."
+  },
+  "chapter_exclusions": [
+    "felt piano",
+    "harp",
+    "warm synth pad",
+    "tremolo",
+    "percussion",
+    "dissonant clusters",
+    "howling"
+  ],
+  "justification": "Key and valence follow the arc entry. Arousal is set to 0.45 instead of 0.7 because a loop must hold steady, restrained energy, and the wild climax is carried by wide open space and extreme registers rather than density. Tempo of 58 BPM suits elegiac surrender. The piano is left out because the bible has it thin out and fade here, and the harp is gone with the rival. Phrases are shortened to keep the prompt within the word budget.",
+  "chapter": 7,
+  "prompt": "Instrumental chamber ambient underscore in D minor, 58 BPM. A solo cello plays bare, hollow sul tasto phrases between low and high extremes. An alto flute breathes long, airy lines around the cello. A bowed double bass holds a low, slow open-fifth drone. Elegiac, eerie and yearning, quietly exultant and unhurried. Wide, bare, open texture. Steady energy and constant texture from the first second to the last. Spacious, close-mic'd chamber recording in a large wooden hall, soft natural reverb, warm analog tape tone.",
+  "negative_prompt": "vocals, singing, voice, choir, lyrics, drums, percussion, beat, intro, outro, fade in, fade out, build-up, crescendo, sudden hits, sound effects, sleigh bells, jingle bells, bells, snow, winter, howling, barking, wolf, folk fiddle, banjo, accordion, acoustic guitar, saloon piano, western twang, Celtic, tribal drums, war drums, brass fanfare, epic trailer percussion, felt piano, harp, warm synth pad, tremolo, dissonant clusters"
+}

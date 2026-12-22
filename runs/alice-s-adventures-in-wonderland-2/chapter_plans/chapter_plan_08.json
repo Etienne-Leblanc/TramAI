@@ -1,0 +1,54 @@
+{
+  "dramatic_function": "Press the first weight of arbitrary authority on the reader with a stiff, bright, formal pluck over a low, tight cluster, so the comic croquet-ground feels faintly oppressive.",
+  "point_of_view": "Alice's inner world: a curious child measuring an unreasonable, commanding presence while the dream turns brisk and rigid around her.",
+  "center_of_gravity": "Stiff, brisk, comically menacing pressure: bright and formal on top, tight and heavy below, held steady as the state the reader lives in for most of the chapter.",
+  "surface_layer": "Pizzicato strings lead with crisp, evenly spaced, ceremonial plucks in C minor, with a few rounded felt piano notes added. Mood is tense, wry and restless.",
+  "undertone_layer": "Muted strings hold a low, close-voiced, tight cluster beneath the bright plucks, a faint pressure of judgement that only colours the playful surface.",
+  "key": "C minor",
+  "tempo_bpm": 76,
+  "valence": -0.3,
+  "arousal": 0.55,
+  "voices": [
+    {
+      "instrument": "pizzicato strings",
+      "role": "lead",
+      "motif_of": "white_rabbit",
+      "phrase": "Pizzicato strings pluck stiff, crisp, evenly spaced notes in a middle register."
+    },
+    {
+      "instrument": "muted strings",
+      "role": "pad",
+      "motif_of": "queen_of_hearts",
+      "phrase": "Muted strings sustain a low, dense, close-voiced cluster."
+    },
+    {
+      "instrument": "felt piano",
+      "role": "counterline",
+      "motif_of": null,
+      "phrase": "A felt piano adds a few soft, rounded notes."
+    }
+  ],
+  "mood_words": [
+    "tense",
+    "wry",
+    "restless"
+  ],
+  "energy": "restrained but brisk",
+  "texture": "Tight, brisk texture",
+  "continuity": {
+    "kept": "The small wooden room with soft natural reverb and the plain plucked strings carry over from the previous cue.",
+    "changed": "The warm circling clarinet and single bassoon note give way to a stiffer, brisker C minor pulse over a tight muted-string cluster, with a little more body from the felt piano."
+  },
+  "chapter_exclusions": [
+    "circus calliope",
+    "carnival organ",
+    "cartoon sound effects",
+    "xylophone slapstick",
+    "tuba",
+    "drums"
+  ],
+  "justification": "none",
+  "chapter": 8,
+  "prompt": "Dreamlike instrumental chamber ambient underscore in C minor, 76 BPM. Pizzicato strings pluck stiff, crisp, evenly spaced notes in a middle register. Muted strings sustain a low, dense, close-voiced cluster. A felt piano adds a few soft, rounded notes. Tense, wry and restless, restrained but brisk. Tight, brisk texture. Steady energy and constant texture from the first second to the last. Intimate, close-mic'd chamber recording in a small wooden room, soft natural reverb, warm analog tape tone.",
+  "negative_prompt": "vocals, singing, voice, choir, lyrics, drums, percussion, beat, intro, outro, fade in, fade out, build-up, crescendo, sudden hits, sound effects, music box cliché, toy piano, circus calliope, carnival organ, oom-pah waltz, harpsichord, cartoon sound effects, xylophone slapstick, ticking clock, tuba, bells chiming hours, children's choir, gothic organ, sleigh bells"
+}

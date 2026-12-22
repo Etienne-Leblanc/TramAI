@@ -1,0 +1,51 @@
+{
+  "dramatic_function": "Voice a cold, closed, guarded interior with a faint thaw beneath it, settling into a quiet unease as the night closes in, establishing the dry cello as the home sound of the score.",
+  "point_of_view": "Scrooge's inner world, closed and guarded, heard from inside his own mind",
+  "center_of_gravity": "Guarded, frosty unease: a closed heart braced against the cold, with a faint warmth it does not acknowledge",
+  "surface_layer": "A dry, isolated low cello leads in D minor with sparse long bow strokes, answered by a hollow breathy low clarinet; bleak and uneasy, with wide gaps of silence between phrases.",
+  "undertone_layer": "A faint major third glowing high above the low pad, a single discreet warm colour inside the cold drone, hinting that the frost can thaw.",
+  "key": "D minor",
+  "tempo_bpm": 60,
+  "valence": -0.5,
+  "arousal": 0.38,
+  "voices": [
+    {
+      "instrument": "solo cello",
+      "role": "lead",
+      "motif_of": "ebenezer_scrooge",
+      "phrase": "A solo cello plays dry, sparse, hesitant strokes in its low register."
+    },
+    {
+      "instrument": "solo clarinet",
+      "role": "counterline",
+      "motif_of": "jacob_marley",
+      "phrase": "A solo clarinet holds slow, hollow, breathy low notes."
+    },
+    {
+      "instrument": "warm synth pad",
+      "role": "drone",
+      "motif_of": null,
+      "phrase": "A warm synth pad sustains a low drone with a faint high major third."
+    }
+  ],
+  "mood_words": [
+    "bleak",
+    "uneasy",
+    "hollow"
+  ],
+  "energy": "quietly restrained",
+  "texture": "sparse, cold, drifting texture",
+  "continuity": {
+    "kept": "This is the first chapter, so it sets the score's foundation: the solo cello as the protagonist's voice, the close wooden room and the soft tape-warmed space.",
+    "changed": "Nothing changes yet; later chapters will warm the cello and add brighter instruments."
+  },
+  "chapter_exclusions": [
+    "tremolo swells",
+    "sudden loud accents",
+    "bright arpeggios"
+  ],
+  "justification": "none",
+  "chapter": 1,
+  "prompt": "Instrumental chamber ambient underscore in D minor, 60 BPM. A solo cello plays dry, sparse, hesitant strokes in its low register. A solo clarinet holds slow, hollow, breathy low notes. A warm synth pad sustains a low drone with a faint high major third. Bleak, uneasy and hollow, quietly restrained. Sparse, cold, drifting texture. Steady energy and constant texture from the first second to the last. Intimate, close-mic'd chamber recording in a warm wooden room, soft natural reverb, gentle analog tape tone.",
+  "negative_prompt": "vocals, singing, voice, choir, lyrics, drums, percussion, beat, intro, outro, fade in, fade out, build-up, crescendo, sudden hits, sound effects, sleigh bells, jingle bells, Christmas carols, church organ, harpsichord, brass fanfare, waltz, music box, bagpipes, tubular bells, electric guitar, dramatic orchestral hits, tremolo swells, sudden loud accents, bright arpeggios"
+}

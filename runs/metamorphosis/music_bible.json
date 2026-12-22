@@ -1,0 +1,83 @@
+{
+  "concept": "A small, dim chamber sound world that voices Gregor's inner life: muted, close and slightly out of tune with its surroundings, like a room whose door has been shut. Warmth erodes across the score, with the family's instruments growing brighter and firmer as Gregor's own voice thins out and falls silent. The final cue is a pale, hollow brightness that sounds relieved but not warm.",
+  "point_of_view": "Gregor's inner world, heard from his closed room",
+  "style": "Instrumental chamber ambient underscore",
+  "production": "Intimate, close-mic'd chamber recording in a small padded room, soft short reverb, warm analog tape tone",
+  "palette": [
+    "solo cello",
+    "muted strings",
+    "felt piano",
+    "solo violin",
+    "bass clarinet",
+    "celesta",
+    "warm synth pad"
+  ],
+  "harmonic_language": "Mostly modal minor, with Dorian and Aeolian colors, and low drones with slow suspensions; dissonance appears as close minor seconds and unresolved suspensions, and the finale uses a pale major that stays hollow with open fifths.",
+  "home_key": "D minor",
+  "tempo_min_bpm": 56,
+  "tempo_max_bpm": 72,
+  "motifs": [
+    {
+      "subject": "gregor_samsa",
+      "instrument": "bass clarinet",
+      "sound": "low, breathy, dark and rounded, slow held tones with soft wavering pitch, close and dry",
+      "transformation": "At first he is dry and puzzled in the low register, with awkward small steps. In the second chapter he is warmer, more humble, and surrounded by sparse felt piano. In the last chapter he thins to a faint, almost airless low tone that fades into the pad and is then absent, leaving the other instruments to carry on."
+    },
+    {
+      "subject": "grete_samsa",
+      "instrument": "solo violin",
+      "sound": "gentle, high, thin and clear, soft bowed long notes with a restrained vibrato",
+      "transformation": "She is tentative and tender at first, close to him in the middle register. She grows firmer and brighter, with more presence, and by the end she sings in the high register over strings, confident and cold, a sound of renewal."
+    },
+    {
+      "subject": "mr_samsa",
+      "instrument": "solo cello",
+      "sound": "low, heavy, dark, slow bowed pulses with a firm, blunt attack, played sul tasto to stay soft",
+      "transformation": "He begins absent, then enters as a steady, stern low pulse. In the second and third chapters he is more weighty and insistent, a firm foundation under the family's recovering sound."
+    },
+    {
+      "subject": "mrs_samsa",
+      "instrument": "celesta",
+      "sound": "fragile, sparse, high soft notes, delicate and slightly trembling, long decay",
+      "transformation": "At first hesitant single notes, then fragile and pleading, with halting repeated tones. In the end she dissolves into the light, bright texture of the closing cue."
+    }
+  ],
+  "exclusions": [
+    "insect buzzing",
+    "sound effects",
+    "screeching strings",
+    "horror stingers",
+    "circus music",
+    "waltz",
+    "accordion",
+    "harpsichord",
+    "drums",
+    "brass fanfare",
+    "choir",
+    "vocal pads",
+    "cheerful pizzicato"
+  ],
+  "score_arc": [
+    {
+      "chapter": 1,
+      "dramatic_function": "Hold Gregor's dazed, sealed-in bewilderment and a quiet sorrow of doors closing, in a dim, close room with a low pulse of unease.",
+      "valence": -0.4,
+      "arousal": 0.3,
+      "key": "D minor"
+    },
+    {
+      "chapter": 2,
+      "dramatic_function": "Voice Gregor's lonely, humble routine in his dark room, with fragile care from his family, strained and provisional, and a growing ache that something is wearing thin.",
+      "valence": -0.55,
+      "arousal": 0.4,
+      "key": "G minor"
+    },
+    {
+      "chapter": 3,
+      "dramatic_function": "Hold Gregor's fading dimness and the family's hardening weariness, ending in a pale, hollow brightness of relief that is cold rather than warm.",
+      "valence": -0.3,
+      "arousal": 0.5,
+      "key": "B-flat minor"
+    }
+  ]
+}

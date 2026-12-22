@@ -1,0 +1,111 @@
+{
+  "concept": "A small chamber ensemble heard from inside one man's mind: the cold, narrow sound of a closed heart that slowly thaws into open, resonant warmth. Dry low cello and sparse piano give way to glowing celesta, harp and strings, and the score returns home in the major. Everything stays soft and steady so the reader can drift along with it.",
+  "point_of_view": "Scrooge's inner world, closed and then opening",
+  "style": "Instrumental chamber ambient underscore",
+  "production": "Intimate, close-mic'd chamber recording in a warm wooden room, soft natural reverb, gentle analog tape tone",
+  "palette": [
+    "solo cello",
+    "felt piano",
+    "celesta",
+    "harp",
+    "muted strings",
+    "solo clarinet",
+    "warm synth pad"
+  ],
+  "harmonic_language": "Natural and dorian minor with sparse open fifths and suspended chords in the cold chapters, bright modal major with added sixths and ninths as warmth grows, and dissonance (minor seconds, tritones, unresolved clusters) kept to the low register in the darkest chapter.",
+  "home_key": "D minor",
+  "tempo_min_bpm": 58,
+  "tempo_max_bpm": 80,
+  "motifs": [
+    {
+      "subject": "ebenezer_scrooge",
+      "instrument": "solo cello",
+      "sound": "Low register, dry and close, sparse long bow strokes, little vibrato, isolated",
+      "transformation": "Starts dry and alone in the low register with no accompaniment. It gains vibrato and a rounder tone as memory softens it. It becomes hollow and exposed with faint tremor in the darkest chapter, then sings in the upper-middle register in a major key, surrounded by strings, harp and piano."
+    },
+    {
+      "subject": "jacob_marley",
+      "instrument": "solo clarinet",
+      "sound": "Low chalumeau register, breathy, slow and hollow, held notes with slight wobble",
+      "transformation": "Appears as a heavy, hollow, cold voice in the first chapter, over a low pad. Afterwards it recedes entirely, leaving only a faint low breath of its color in later dark moments."
+    },
+    {
+      "subject": "ghost_of_christmas_past",
+      "instrument": "celesta",
+      "sound": "High, glassy, soft sparse notes with long decay, floating and childlike",
+      "transformation": "Glows and shimmers over muted strings in the memory chapter, brightening as the warm memories arrive and thinning to single faint notes in the sorrowful ones. In the final chapter it returns as a faint sparkle within the ensemble."
+    },
+    {
+      "subject": "ghost_of_christmas_present",
+      "instrument": "harp",
+      "sound": "Full, rolling arpeggios in the middle register, generous and open, warm resonance",
+      "transformation": "Grows from gentle arpeggios into broad, abundant, rolling figures with strings beneath. It then thins and slows as the chapter darkens. In the last chapter it returns as relaxed, flowing warmth."
+    },
+    {
+      "subject": "ghost_of_christmas_yet_to_come",
+      "instrument": "warm synth pad",
+      "sound": "Very low, slow-moving, dark sustained drone, narrow and cold, barely moving",
+      "transformation": "Appears as a quiet shadow at the edge of the previous chapter, then fills the darkest chapter as a deep drone with muted strings stacked in tight intervals. It dissolves into a bright, wide major pad in the final chapter."
+    },
+    {
+      "subject": "tiny_tim",
+      "instrument": "felt piano",
+      "sound": "Soft, high-middle register, simple slow single notes and small intervals, tender and unhurried",
+      "transformation": "Begins as a modest, tender presence among the warm family sounds, with simple and sweet figures. In the dark chapter it holds a few fragile notes against the drone. In the end it plays freely and brightly in the upper register with harp and cello."
+    }
+  ],
+  "exclusions": [
+    "sleigh bells",
+    "jingle bells",
+    "Christmas carols",
+    "choir",
+    "vocals",
+    "church organ",
+    "harpsichord",
+    "brass fanfare",
+    "waltz",
+    "music box",
+    "bagpipes",
+    "tubular bells",
+    "drums",
+    "electric guitar",
+    "dramatic orchestral hits"
+  ],
+  "score_arc": [
+    {
+      "chapter": 1,
+      "dramatic_function": "Voice Scrooge's cold, closed, guarded interior with a faint thaw beneath it, growing uneasy as the night closes in, from his own point of view.",
+      "valence": -0.5,
+      "arousal": 0.4,
+      "key": "D minor"
+    },
+    {
+      "chapter": 2,
+      "dramatic_function": "Hold a tender, dreamlike nostalgia through Scrooge's eyes as a hard heart begins to loosen, wistful and bittersweet.",
+      "valence": 0.15,
+      "arousal": 0.25,
+      "key": "F major"
+    },
+    {
+      "chapter": 3,
+      "dramatic_function": "Give the reader a generous, abundant warmth, glowing and communal, with a quiet fragility underneath, as Scrooge watches it with growing feeling.",
+      "valence": 0.6,
+      "arousal": 0.35,
+      "key": "B-flat major"
+    },
+    {
+      "chapter": 4,
+      "dramatic_function": "Sustain the heaviest dread and desperate stillness, a deep shadowed world felt from Scrooge's frightened, pleading point of view, with one thread of hope left.",
+      "valence": -0.85,
+      "arousal": 0.7,
+      "key": "G minor"
+    },
+    {
+      "chapter": 5,
+      "dramatic_function": "Release the reader into bright, grateful, open joy, Scrooge's relief and renewal, giddy and then serene, resolved in the home key's parallel major.",
+      "valence": 0.9,
+      "arousal": 0.45,
+      "key": "D major"
+    }
+  ]
+}

@@ -1,0 +1,389 @@
+{
+  "reading": "Gregor lies dazed and sealed in a dim room, with a low steady unease under everything; the three melodies share one muffled, close, slow-moving state.",
+  "beats_per_bar": 4,
+  "variations": [
+    {
+      "melody": "main_theme",
+      "state": "Gregor's humble inner voice is puzzled and stuck behind a door.",
+      "style": "hesitant low recitative with long gaps",
+      "kept": "The head 3-2-3-1 in its long-short-long rhythm and the falling answer to degree 2.",
+      "techniques": [
+        "plain_statement",
+        "broken_with_rests",
+        "truncation",
+        "change_of_register"
+      ],
+      "instrument": "bass clarinet",
+      "articulation": "tenuto",
+      "accompaniment": {
+        "pattern": "drone",
+        "instrument": "muted strings"
+      },
+      "chords": [
+        {
+          "degree": 1,
+          "alter": 0,
+          "quality": "minor",
+          "bass": 0,
+          "beats": 4.0
+        },
+        {
+          "degree": 7,
+          "alter": 0,
+          "quality": "diatonic",
+          "bass": 0,
+          "beats": 4.0
+        },
+        {
+          "degree": 6,
+          "alter": 0,
+          "quality": "diatonic",
+          "bass": 0,
+          "beats": 4.0
+        },
+        {
+          "degree": 4,
+          "alter": 0,
+          "quality": "diatonic",
+          "bass": 0,
+          "beats": 4.0
+        }
+      ],
+      "notes": [
+        {
+          "degree": 3,
+          "octave": -1,
+          "alter": 0,
+          "beats": 2.0
+        },
+        {
+          "degree": 2,
+          "octave": -1,
+          "alter": 0,
+          "beats": 1.0
+        },
+        {
+          "degree": 3,
+          "octave": -1,
+          "alter": 0,
+          "beats": 1.0
+        },
+        {
+          "degree": 1,
+          "octave": -1,
+          "alter": 0,
+          "beats": 2.0
+        },
+        {
+          "degree": 0,
+          "octave": 0,
+          "alter": 0,
+          "beats": 2.0
+        },
+        {
+          "degree": 5,
+          "octave": -1,
+          "alter": 0,
+          "beats": 2.0
+        },
+        {
+          "degree": 4,
+          "octave": -1,
+          "alter": 0,
+          "beats": 1.0
+        },
+        {
+          "degree": 3,
+          "octave": -1,
+          "alter": 0,
+          "beats": 1.0
+        },
+        {
+          "degree": 2,
+          "octave": -1,
+          "alter": 0,
+          "beats": 3.0
+        },
+        {
+          "degree": 0,
+          "octave": 0,
+          "alter": 0,
+          "beats": 1.0
+        }
+      ]
+    },
+    {
+      "melody": "closed_room",
+      "state": "The room is sealed and close, the figure circling in place.",
+      "style": "close muted circling pulse with a trembling high note",
+      "kept": "The step up and down around 1 in even quarters, ending unresolved on 2.",
+      "techniques": [
+        "plain_statement",
+        "pedal_point",
+        "change_of_accompaniment",
+        "altered_notes"
+      ],
+      "instrument": "muted strings",
+      "articulation": "legato",
+      "accompaniment": {
+        "pattern": "pulse",
+        "instrument": "solo cello"
+      },
+      "chords": [
+        {
+          "degree": 1,
+          "alter": 0,
+          "quality": "open_fifth",
+          "bass": 0,
+          "beats": 4.0
+        },
+        {
+          "degree": 7,
+          "alter": 0,
+          "quality": "sus2",
+          "bass": 1,
+          "beats": 4.0
+        },
+        {
+          "degree": 1,
+          "alter": 0,
+          "quality": "open_fifth",
+          "bass": 0,
+          "beats": 4.0
+        },
+        {
+          "degree": 2,
+          "alter": -1,
+          "quality": "major",
+          "bass": 1,
+          "beats": 4.0
+        }
+      ],
+      "notes": [
+        {
+          "degree": 1,
+          "octave": 0,
+          "alter": 0,
+          "beats": 1.0
+        },
+        {
+          "degree": 2,
+          "octave": 0,
+          "alter": 0,
+          "beats": 1.0
+        },
+        {
+          "degree": 1,
+          "octave": 0,
+          "alter": 0,
+          "beats": 1.0
+        },
+        {
+          "degree": 7,
+          "octave": -1,
+          "alter": 0,
+          "beats": 1.0
+        },
+        {
+          "degree": 1,
+          "octave": 0,
+          "alter": 0,
+          "beats": 1.0
+        },
+        {
+          "degree": 2,
+          "octave": 0,
+          "alter": 0,
+          "beats": 1.0
+        },
+        {
+          "degree": 2,
+          "octave": 0,
+          "alter": 0,
+          "beats": 2.0
+        },
+        {
+          "degree": 1,
+          "octave": 0,
+          "alter": 0,
+          "beats": 1.0
+        },
+        {
+          "degree": 2,
+          "octave": 0,
+          "alter": -1,
+          "beats": 1.0
+        },
+        {
+          "degree": 1,
+          "octave": 0,
+          "alter": 0,
+          "beats": 1.0
+        },
+        {
+          "degree": 7,
+          "octave": -1,
+          "alter": 0,
+          "beats": 1.0
+        },
+        {
+          "degree": 1,
+          "octave": 0,
+          "alter": 0,
+          "beats": 1.0
+        },
+        {
+          "degree": 2,
+          "octave": 0,
+          "alter": 0,
+          "beats": 1.0
+        },
+        {
+          "degree": 2,
+          "octave": 0,
+          "alter": 0,
+          "beats": 2.0
+        }
+      ]
+    },
+    {
+      "melody": "mr_samsa",
+      "state": "The father is a blunt, hard presence that drives Gregor back, distant but threatening.",
+      "style": "blunt low dotted tread, cold and heavy",
+      "kept": "The repeated note, long-short-long rhythm, and drop of a fourth.",
+      "techniques": [
+        "plain_statement",
+        "change_of_register",
+        "pedal_point",
+        "change_of_articulation"
+      ],
+      "instrument": "solo cello",
+      "articulation": "detached",
+      "accompaniment": {
+        "pattern": "ostinato",
+        "instrument": "muted strings"
+      },
+      "chords": [
+        {
+          "degree": 1,
+          "alter": 0,
+          "quality": "open_fifth",
+          "bass": 0,
+          "beats": 4.0
+        },
+        {
+          "degree": 4,
+          "alter": 0,
+          "quality": "minor",
+          "bass": 1,
+          "beats": 2.0
+        },
+        {
+          "degree": 5,
+          "alter": 0,
+          "quality": "open_fifth",
+          "bass": 1,
+          "beats": 2.0
+        },
+        {
+          "degree": 1,
+          "alter": 0,
+          "quality": "open_fifth",
+          "bass": 0,
+          "beats": 4.0
+        },
+        {
+          "degree": 4,
+          "alter": 0,
+          "quality": "minor",
+          "bass": 1,
+          "beats": 2.0
+        },
+        {
+          "degree": 1,
+          "alter": 0,
+          "quality": "open_fifth",
+          "bass": 0,
+          "beats": 2.0
+        }
+      ],
+      "notes": [
+        {
+          "degree": 1,
+          "octave": -1,
+          "alter": 0,
+          "beats": 1.5
+        },
+        {
+          "degree": 1,
+          "octave": -1,
+          "alter": 0,
+          "beats": 0.5
+        },
+        {
+          "degree": 5,
+          "octave": -1,
+          "alter": 0,
+          "beats": 2.0
+        },
+        {
+          "degree": 4,
+          "octave": -1,
+          "alter": 0,
+          "beats": 1.5
+        },
+        {
+          "degree": 4,
+          "octave": -1,
+          "alter": 0,
+          "beats": 0.5
+        },
+        {
+          "degree": 5,
+          "octave": -1,
+          "alter": 0,
+          "beats": 2.0
+        },
+        {
+          "degree": 1,
+          "octave": -1,
+          "alter": 0,
+          "beats": 1.5
+        },
+        {
+          "degree": 1,
+          "octave": -1,
+          "alter": 0,
+          "beats": 0.5
+        },
+        {
+          "degree": 5,
+          "octave": -1,
+          "alter": 0,
+          "beats": 2.0
+        },
+        {
+          "degree": 4,
+          "octave": -1,
+          "alter": 0,
+          "beats": 1.5
+        },
+        {
+          "degree": 4,
+          "octave": -1,
+          "alter": 0,
+          "beats": 0.5
+        },
+        {
+          "degree": 1,
+          "octave": -1,
+          "alter": 0,
+          "beats": 2.0
+        }
+      ]
+    }
+  ],
+  "chapter": 1,
+  "key": "D minor",
+  "tempo_bpm": 60.0
+}

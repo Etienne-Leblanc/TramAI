@@ -1,0 +1,158 @@
+# Trame configuration. Models and parameters live here, never in the code.
+
+[paths]
+books_dir = "data/books"
+runs_dir = "runs"
+prompts_dir = "prompts"
+
+[segment]
+# Headings before the first chapter with at least this many words are table
+# of contents entries and are dropped. Later short chapters are kept, with a warning.
+min_chapter_words = 200
+# When the code is unsure of the chapters (none found, numbering gaps, table of
+# contents that disagrees...), Haiku reads the skeleton of headings and keeps or
+# corrects the division. Paid: under 0.01 USD a book, cached in segment_arbiter.json.
+arbiter = true
+
+[llm]
+max_tokens = 16000  # per request; thinking counts toward it
+
+# Model used by each LLM step.
+[llm.models]
+llm_check = "claude-haiku-5-5"         # `trame llm-check`
+segment_arbiter = "claude-haiku-5-5"   # step 1, only when the code is unsure
+summaries = "claude-haiku-5-5"         # step 2a
+book_analysis = "claude-sonnet-5-5"    # step 2b
+chapter_analysis = "claude-sonnet-5-5" # step 3
+music_bible = "claude-sonnet-5-5"      # step 4a
+chapter_plans = "claude-sonnet-5-5"    # step 4b
+themes = "claude-sonnet-5-5"           # step 4c, `trame themes`
+theme_variations = "claude-sonnet-5-5" # step 4d, `trame themes`
+
+# Effort per step: low | medium | high | xhigh | max. Controls thinking depth and cost.
+[llm.effort]
+llm_check = "low"
+segment_arbiter = "medium"
+summaries = "low"
+book_analysis = "high"
+chapter_analysis = "high"
+music_bible = "high"
+chapter_plans = "high"
+themes = "medium"            # composing takes a lot of thinking: "high" went over 16000 tokens
+theme_variations = "medium"
+
+# Steps that need more room than max_tokens.
+[llm.max_tokens_by_step]
+themes = 32000
+theme_variations = 32000
+
+# Server-side refusal fallback (beta), per requested model. "default" lets the
+# API pick the fallback model. Not available for Haiku 5.5.
+[llm.fallbacks]
+claude-sonnet-5-5 = "default"
+
+# USD per million tokens (standard rate, checked 2026-12-09).
+# Haiku 5.5 prices apply to prompts up to 100K tokens.
+[llm.pricing.claude-haiku-5-5]
+input_per_mtok = 0.10
+output_per_mtok = 0.50
+
+[llm.pricing.claude-sonnet-5-5]
+input_per_mtok = 2.00
+output_per_mtok = 10.00
+
+# Bounds and wording rules for the music bible (4a) and chapter plans (4b).
+# See docs/recherche-prompts-musicaux.md.
+[music_plan]
+tempo_min_bpm = 56                 # tempo range allowed to the bible
+tempo_max_bpm = 84
+arousal_ceiling = 0.7              # reading music never goes above this energy
+max_prompt_words = 90              # longer assembled prompts are sent back to Claude
+# Sent with every generation. Probably inert on the distilled model (guidance off),
+# so every important requirement is also written positively in the prompt.
+base_negative_prompt = "vocals, singing, voice, choir, lyrics, drums, percussion, beat, intro, outro, fade in, fade out, build-up, crescendo, sudden hits, sound effects"
+
+[music]
+model = "stable-audio-3-medium"    # default model (`trame run`, preselected in the player)
+duration_s = 170                   # unless the model sets its own
+output_format = "wav"              # never mp3: the encoder adds silence that breaks the loop
+enable_prompt_expansion = false    # the prompt is already written by Claude (step 4b)
+num_inference_steps = 8
+seed = 42                          # fixed, so every chapter can be reproduced
+
+# One section per model offered in the player. `api` selects how requests are built.
+[music.models.stable-audio-3-medium]
+label = "Stable Audio 3 Medium"
+api = "stable-audio"
+text_to_audio = "fal-ai/stable-audio-3/medium/text-to-audio"
+inpainting = "fal-ai/stable-audio-3/medium/audio-inpainting"
+price_per_generation = 0.0376      # USD, flat regardless of duration
+audio_to_audio = "fal-ai/stable-audio-3/medium/audio-to-audio"  # with an audio guide (melodic themes)
+price_per_guided_generation = 0.0417
+
+[music.models.elevenlabs-music-2-5]
+label = "ElevenLabs Music 2.5"
+api = "elevenlabs"
+text_to_audio = "elevenlabs/music/v2.5"
+price_per_minute = 0.60            # USD per started minute of output
+duration_s = 120                   # two whole minutes: nothing billed for nothing
+output_format = "pcm_48000"        # raw 16-bit PCM, wrapped in WAV by the code (mp3 breaks the loop)
+loop_trim_end_s = 18.0             # overrides [loop] trim_end_s: its tracks fade out over the last ~15 s
+
+# Step 6: cut each track to whole bars and close the loop with a crossfade.
+[loop]
+beats_per_bar = 4
+trim_start_s = 4.0     # skipped at the start, where an intro may hide
+trim_end_s = 8.0       # skipped at the end, where a fade may hide (a model may set its own)
+crossfade_s = 1.5      # constant-power crossfade at the seam
+snap_window_s = 0.5    # the start moves to the nearest detected beat within this window
+
+# Steps 4c to 4e: melodies composed by Claude, written as scale degrees, rewritten for each
+# chapter, then replayed by each instrument alone to make the audio guide of step 5.
+[themes]
+enabled = true         # for music models that follow an audio guide; a book keeps its first choice
+main_theme_bars = 8
+motif_min_bars = 2     # short motifs are easier to recognise
+motif_max_bars = 4
+max_motifs = 6
+variation_min_bars = 2 # a fragment
+variation_max_bars = 16 # the main theme twice slower
+pause_bars = 1         # bars of held harmony after each melody of a chapter sketch
+# Noise added to the audio guide: 0 keeps it as it is, 1 ignores it. Task T2: up to about
+# 0.67 the melody is kept, at 0.8 it is lost; the lower, the closer to the timbre of the guide.
+solo_noise = 0.64      # 4e, our synth to one real instrument (chosen by ear)
+final_noise = 0.50     # 5, assembled solos to the finished track
+solo_track_s = 175     # passages are repeated to fill about this length: the best take is kept
+solo_max_s = 360       # at most 380 for the model; the price does not depend on the length
+solo_min_heard = 0.7   # share of the notes of a melody; below, one more solo track is tried
+solo_min_harmony = 0.4 # the same for an accompaniment (chroma similarity)
+min_loop_s = 120       # the loop holds enough whole cycles of melodies to last this long
+
+# Cost estimate shown in the player before a generation is confirmed.
+# Token counts calibrated on A Christmas Carol (5 chapters, 28k words, 2026-12-09).
+[estimate]
+tokens_per_word = 2.05                 # Gutenberg text, as sent to Claude
+summary_overhead_tokens = 800          # 2a: prompt around the chapter text
+summary_output_tokens = 700
+book_analysis_base_tokens = 1000       # 2b
+book_analysis_tokens_per_chapter = 850
+book_analysis_output_tokens = 2200
+chapter_analysis_overhead_tokens = 4000          # 3: prompt and book analysis
+chapter_analysis_tokens_per_previous_chapter = 600  # summaries of the previous chapters
+chapter_analysis_output_tokens = 550
+music_bible_base_tokens = 4000         # 4a
+music_bible_tokens_per_chapter = 1200
+music_bible_output_tokens = 2500
+music_bible_output_tokens_per_chapter = 100
+chapter_plan_input_tokens = 7500       # 4b, per attempt
+chapter_plan_output_tokens = 1600
+chapter_plan_attempts = 1.8            # wording checks sent 4 of 5 plans back once
+# With melodic themes. Calibrated on A Christmas Carol (2026-12-22).
+themes_base_tokens = 4500              # 4c, per attempt
+themes_tokens_per_chapter = 650
+themes_output_tokens = 8000
+theme_variations_input_tokens = 8500   # 4d, per chapter and attempt
+theme_variations_output_tokens = 2000
+theme_attempts = 1.6                   # 4c and 4d: answers sent back once by the checks
+solo_instruments = 6                   # 4e: at least one track per instrument
+solo_seconds_per_chapter = 75          # 4e: melodies and accompaniments of a chapter, once

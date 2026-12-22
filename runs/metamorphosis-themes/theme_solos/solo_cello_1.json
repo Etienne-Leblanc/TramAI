@@ -1,0 +1,76 @@
+{
+  "instrument": "solo cello",
+  "prompt": "TrackType: Instrument, a solo cello playing a slow, expressive melody, unaccompanied, natural acoustic tone, close-mic'd in a warm wooden room, soft natural reverb",
+  "noise": 0.64,
+  "seed": 42,
+  "duration_s": 119.0,
+  "cost_usd": 0.0417,
+  "takes": [
+    {
+      "passage": "6e7fdb9920f2",
+      "chapter": 1,
+      "melody": "closed_room",
+      "part": "backing",
+      "take": 0,
+      "start_s": 0.0,
+      "length_s": 20.0,
+      "heard": null,
+      "harmony": 0.58
+    },
+    {
+      "passage": "be74473853cf",
+      "chapter": 1,
+      "melody": "mr_samsa",
+      "part": "lead",
+      "take": 0,
+      "start_s": 22.5,
+      "length_s": 16.0,
+      "heard": 1.0,
+      "harmony": 0.9
+    },
+    {
+      "passage": "cdb2cd1cb837",
+      "chapter": 3,
+      "melody": "mr_samsa",
+      "part": "lead",
+      "take": 0,
+      "start_s": 41.0,
+      "length_s": 16.0,
+      "heard": 0.9166666666666666,
+      "harmony": 0.93
+    },
+    {
+      "passage": "6e7fdb9920f2",
+      "chapter": 1,
+      "melody": "closed_room",
+      "part": "backing",
+      "take": 1,
+      "start_s": 59.5,
+      "length_s": 20.0,
+      "heard": null,
+      "harmony": 0.57
+    },
+    {
+      "passage": "be74473853cf",
+      "chapter": 1,
+      "melody": "mr_samsa",
+      "part": "lead",
+      "take": 1,
+      "start_s": 82.0,
+      "length_s": 16.0,
+      "heard": 1.0,
+      "harmony": 0.9
+    },
+    {
+      "passage": "cdb2cd1cb837",
+      "chapter": 3,
+      "melody": "mr_samsa",
+      "part": "lead",
+      "take": 1,
+      "start_s": 100.5,
+      "length_s": 16.0,
+      "heard": 0.9166666666666666,
+      "harmony": 0.94
+    }
+  ]
+}

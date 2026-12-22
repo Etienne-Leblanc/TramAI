@@ -1,0 +1,111 @@
+# Expected segmentation of the reference corpus (task S1 of docs/plan-realisation.md, section 3.2).
+# Measured by `uv run trame seg-report`.
+#
+# One entry per book of data/books/ (the key is the file name without .txt):
+#   chapters  number of musical units expected
+#   first     text found at the start of the first unit: in its heading or its first lines
+#   last      same, for the last unit
+#   group     "control": segmented correctly today, must stay so; "hard": a case to fix
+#   note      what makes the book hard, and how its units were counted
+#
+# Units: one per chapter, also when the numbering restarts in each part or book;
+# in a collection, one per story or essay (numbered sections inside a story are not units).
+
+# --- Control: correct today -------------------------------------------------------------
+
+[alice-s-adventures-in-wonderland-2]
+chapters = 12
+first = "CHAPTER I."
+last = "CHAPTER XII."
+group = "control"
+
+[christmas-carol]
+chapters = 5
+first = "STAVE I"
+last = "STAVE V"
+group = "control"
+note = "Staves instead of chapters."
+
+[the-call-of-the-wild]
+chapters = 7
+first = "Into the Primitive"
+last = "The Sounding of the Call"
+group = "control"
+
+[the-great-gatsby]
+chapters = 9
+first = "In my younger and more vulnerable years"
+last = "After two years I remember the rest of that day"
+group = "control"
+note = "Bare Roman numerals; a contents list of bare numerals comes first."
+
+[anne-of-green-gables]
+chapters = 38
+first = "Mrs. Rachel Lynde Is Surprised"
+last = "The Bend in the Road"
+group = "control"
+
+[little-women]
+chapters = 47
+first = "PLAYING PILGRIMS"
+last = "HARVEST TIME"
+group = "control"
+note = "Numbers in words (CHAPTER ONE); two parts with continuous numbering."
+
+[east-of-eden]
+chapters = 17
+first = "I realized that I was sorry to be back in New York"
+last = "Nicholas Van Suydam stood at my door"
+group = "control"
+note = "Not Steinbeck's novel. Five parts (4 + 2 + 5 + 4 + 2 chapters), bare Roman numerals restarting in each part; many lines of dialogue start with 'I'."
+
+# --- Hard: cases to fix -----------------------------------------------------------------
+
+[hard-times]
+chapters = 37
+first = "THE ONE THING NEEDFUL"
+last = "FINAL"
+group = "hard"
+note = "Three books (16 + 12 + 9 chapters), numbering restarts in each; the contents page repeats every heading."
+
+[a-miscellany-of-men]
+chapters = 38
+first = "THE SUFFRAGIST"
+last = "THE ANGRY AUTHOR"
+group = "hard"
+note = "Collection of essays: titles in capitals, no numbers; the contents lists them all."
+
+[secret-service-or-recollections-of-a-city-detective]
+chapters = 17
+first = "MY GREAT ELECTIONEERING TRICK"
+last = "MATRIMONIAL ESPIONAGE"
+group = "hard"
+note = "Collection of stories: titles in capitals, no numbers; the contents lists them all."
+
+[the-book-of-enoch]
+chapters = 5
+first = "Parable of Enoch on the Future Lot"
+last = "CONCLUDING SECTION"
+group = "hard"
+note = "Five sections (I-XXXVI, Parables XXXVII-LXXI, Luminaries LXXII-LXXXII, Dream-Visions LXXXIII-XC, Concluding XCII-CV); the short appendix CVIII belongs to the last unit. Roman numerals inside are verse-chapter numbers of titled passages, not units."
+
+[the-life-and-opinions-of-tristram-shandy-gentleman]
+chapters = 312
+first = "I WISH either my father or my mother"
+last = "THAT provision should be made for continuing the race"
+group = "hard"
+note = "Spaced headings (C H A P. XII); four volumes (52 + 65 + 102 + 93 headings), numbering restarts in each. The source skips or repeats some numbers, writes malformed numerals ('lV', 'XVLIII', 'XXXIIIV') and one heading in words ('Chapter the Seventy-eighth', inside volume 4). Many very short chapters: candidate for grouping (S5)."
+
+[on-the-sublime]
+chapters = 44
+first = "The treatise of Caecilius on the Sublime"
+last = "There is still another point which remains to be cleared up"
+group = "hard"
+note = "Sections I to XLIV as bare Roman numerals; numbered paragraphs and footnotes in Arabic numerals must be ignored. Some sections are very short (S5)."
+
+[the-country-of-the-blind-and-other-stories]
+chapters = 33
+first = "THE JILTING OF JANE"
+last = "THE BEAUTIFUL SUIT"
+group = "hard"
+note = "Collection of 33 stories numbered I. to XXXIII. with the title on the next line; several stories have their own sections I., II., ... which are not units."

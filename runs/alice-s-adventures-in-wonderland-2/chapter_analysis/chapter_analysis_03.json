@@ -1,0 +1,30 @@
+{
+  "arc_role": "rising action: a comic interlude of absurd social ritual that ends in Alice's renewed loneliness",
+  "link_to_previous": "Alice has led the dripping crowd of animals to the shore, where the Mouse now begins to deliver the history he promised.",
+  "surface_mood": [
+    "whimsical",
+    "absurd",
+    "wistful"
+  ],
+  "narrative_undertone": "Beneath the gentle silliness lies a faint unease: the arbitrary rules, the prickly offence at a careless word and the sudden scattering of company hint at a world where nothing is stable and where authority is self-appointed.",
+  "tension": 0.15,
+  "intra_chapter_arc": "Cheerful, bustling nonsense in the Caucus-race gives way to quarrelsome bickering and then to Alice's quiet, tearful loneliness as everyone leaves.",
+  "setting": "The bank of the pool of tears, daytime, as the wet animals dry in the open air",
+  "narrative_pace": "brisk, dialogue-driven, with comic set pieces",
+  "characters_present": [
+    {
+      "id": "alice",
+      "importance": 1.0
+    },
+    {
+      "id": "mouse",
+      "importance": 0.85
+    },
+    {
+      "id": "dodo",
+      "importance": 0.7
+    }
+  ],
+  "chapter": 3,
+  "chapter_count": 12
+}

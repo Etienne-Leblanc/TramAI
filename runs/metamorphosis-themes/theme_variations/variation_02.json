@@ -1,0 +1,357 @@
+{
+  "reading": "A single humble, melancholy ache in a dim room: Gregor waits patiently while care arrives tentatively and strained, and the mother's fragile notes fade into the stillness.",
+  "beats_per_bar": 4,
+  "variations": [
+    {
+      "melody": "main_theme",
+      "state": "Gregor's dutiful voice is warmer and humbler, patient and a little wounded, waiting in the dark room.",
+      "style": "soft humble lament over sparse piano",
+      "kept": "The head 3-2-3-1 with its long-short-long rhythm and the falling shape of the two phrases.",
+      "techniques": [
+        "reharmonization",
+        "simplification",
+        "change_of_accompaniment",
+        "altered_notes"
+      ],
+      "instrument": "bass clarinet",
+      "articulation": "legato",
+      "accompaniment": {
+        "pattern": "sustained",
+        "instrument": "felt piano"
+      },
+      "chords": [
+        {
+          "degree": 1,
+          "alter": 0,
+          "quality": "minor_seventh",
+          "bass": 0,
+          "beats": 4.0
+        },
+        {
+          "degree": 7,
+          "alter": 0,
+          "quality": "major",
+          "bass": 0,
+          "beats": 4.0
+        },
+        {
+          "degree": 6,
+          "alter": 0,
+          "quality": "major_seventh",
+          "bass": 0,
+          "beats": 4.0
+        },
+        {
+          "degree": 4,
+          "alter": 0,
+          "quality": "minor",
+          "bass": 0,
+          "beats": 4.0
+        },
+        {
+          "degree": 1,
+          "alter": 0,
+          "quality": "minor",
+          "bass": 0,
+          "beats": 4.0
+        },
+        {
+          "degree": 3,
+          "alter": 0,
+          "quality": "major_seventh",
+          "bass": 0,
+          "beats": 4.0
+        },
+        {
+          "degree": 4,
+          "alter": 0,
+          "quality": "sus2",
+          "bass": 0,
+          "beats": 4.0
+        },
+        {
+          "degree": 5,
+          "alter": 0,
+          "quality": "minor",
+          "bass": 0,
+          "beats": 4.0
+        }
+      ],
+      "notes": [
+        {
+          "degree": 3,
+          "octave": 0,
+          "alter": 0,
+          "beats": 2.0
+        },
+        {
+          "degree": 2,
+          "octave": 0,
+          "alter": 0,
+          "beats": 1.0
+        },
+        {
+          "degree": 3,
+          "octave": 0,
+          "alter": 0,
+          "beats": 1.0
+        },
+        {
+          "degree": 1,
+          "octave": 0,
+          "alter": 0,
+          "beats": 2.0
+        },
+        {
+          "degree": 3,
+          "octave": 0,
+          "alter": 0,
+          "beats": 2.0
+        },
+        {
+          "degree": 5,
+          "octave": 0,
+          "alter": 0,
+          "beats": 2.0
+        },
+        {
+          "degree": 4,
+          "octave": 0,
+          "alter": 0,
+          "beats": 1.0
+        },
+        {
+          "degree": 3,
+          "octave": 0,
+          "alter": 0,
+          "beats": 1.0
+        },
+        {
+          "degree": 2,
+          "octave": 0,
+          "alter": 0,
+          "beats": 4.0
+        },
+        {
+          "degree": 3,
+          "octave": 0,
+          "alter": 0,
+          "beats": 2.0
+        },
+        {
+          "degree": 2,
+          "octave": 0,
+          "alter": 0,
+          "beats": 1.0
+        },
+        {
+          "degree": 3,
+          "octave": 0,
+          "alter": 0,
+          "beats": 1.0
+        },
+        {
+          "degree": 5,
+          "octave": 0,
+          "alter": 0,
+          "beats": 1.5
+        },
+        {
+          "degree": 6,
+          "octave": 0,
+          "alter": -1,
+          "beats": 0.5
+        },
+        {
+          "degree": 5,
+          "octave": 0,
+          "alter": 0,
+          "beats": 2.0
+        },
+        {
+          "degree": 4,
+          "octave": 0,
+          "alter": 0,
+          "beats": 2.0
+        },
+        {
+          "degree": 3,
+          "octave": 0,
+          "alter": 0,
+          "beats": 1.0
+        },
+        {
+          "degree": 2,
+          "octave": 0,
+          "alter": 0,
+          "beats": 1.0
+        },
+        {
+          "degree": 3,
+          "octave": 0,
+          "alter": 0,
+          "beats": 4.0
+        }
+      ]
+    },
+    {
+      "melody": "grete_samsa",
+      "state": "Grete tends Gregor with tender care that is tentative and strained.",
+      "style": "tentative close middle-register song",
+      "kept": "The rise from 5 up to 1 and the settling fall 7-6-5-3 in the quarter-half-quarter rhythm.",
+      "techniques": [
+        "change_of_register",
+        "altered_notes",
+        "broken_with_rests",
+        "change_of_accompaniment"
+      ],
+      "instrument": "solo violin",
+      "articulation": "tenuto",
+      "accompaniment": {
+        "pattern": "drone",
+        "instrument": "muted strings"
+      },
+      "chords": [
+        {
+          "degree": 1,
+          "alter": 0,
+          "quality": "minor",
+          "bass": 0,
+          "beats": 4.0
+        },
+        {
+          "degree": 6,
+          "alter": 0,
+          "quality": "major",
+          "bass": 0,
+          "beats": 4.0
+        }
+      ],
+      "notes": [
+        {
+          "degree": 5,
+          "octave": -1,
+          "alter": 0,
+          "beats": 1.0
+        },
+        {
+          "degree": 1,
+          "octave": 0,
+          "alter": 0,
+          "beats": 2.0
+        },
+        {
+          "degree": 7,
+          "octave": -1,
+          "alter": 0,
+          "beats": 1.0
+        },
+        {
+          "degree": 6,
+          "octave": -1,
+          "alter": 0,
+          "beats": 1.0
+        },
+        {
+          "degree": 0,
+          "octave": 0,
+          "alter": 0,
+          "beats": 0.5
+        },
+        {
+          "degree": 5,
+          "octave": -1,
+          "alter": 0,
+          "beats": 0.5
+        },
+        {
+          "degree": 3,
+          "octave": -1,
+          "alter": 0,
+          "beats": 2.0
+        }
+      ]
+    },
+    {
+      "melody": "mrs_samsa",
+      "state": "The mother is fragile, trembling, faint, and fades away.",
+      "style": "single trembling notes fading to silence",
+      "kept": "The repeated high 3 stutter followed by a rest and then the sinking to 2.",
+      "techniques": [
+        "fragmentation",
+        "augmentation",
+        "broken_with_rests",
+        "change_of_accompaniment"
+      ],
+      "instrument": "celesta",
+      "articulation": "detached",
+      "accompaniment": {
+        "pattern": "none",
+        "instrument": "warm synth pad"
+      },
+      "chords": [
+        {
+          "degree": 1,
+          "alter": 0,
+          "quality": "open_fifth",
+          "bass": 0,
+          "beats": 4.0
+        },
+        {
+          "degree": 4,
+          "alter": 0,
+          "quality": "sus2",
+          "bass": 0,
+          "beats": 4.0
+        }
+      ],
+      "notes": [
+        {
+          "degree": 3,
+          "octave": 1,
+          "alter": 0,
+          "beats": 0.5
+        },
+        {
+          "degree": 3,
+          "octave": 1,
+          "alter": 0,
+          "beats": 0.5
+        },
+        {
+          "degree": 0,
+          "octave": 0,
+          "alter": 0,
+          "beats": 1.0
+        },
+        {
+          "degree": 3,
+          "octave": 1,
+          "alter": 0,
+          "beats": 1.0
+        },
+        {
+          "degree": 0,
+          "octave": 0,
+          "alter": 0,
+          "beats": 1.0
+        },
+        {
+          "degree": 2,
+          "octave": 1,
+          "alter": 0,
+          "beats": 2.0
+        },
+        {
+          "degree": 0,
+          "octave": 0,
+          "alter": 0,
+          "beats": 2.0
+        }
+      ]
+    }
+  ],
+  "chapter": 2,
+  "key": "G minor",
+  "tempo_bpm": 62.0
+}

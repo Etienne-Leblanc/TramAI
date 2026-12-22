@@ -1,0 +1,120 @@
+{
+  "instrument": "solo violin",
+  "prompt": "TrackType: Instrument, a solo violin playing a slow, expressive melody, unaccompanied, natural acoustic tone, close-mic'd in a warm wooden room, soft natural reverb",
+  "noise": 0.64,
+  "seed": 42,
+  "duration_s": 163.71,
+  "cost_usd": 0.0417,
+  "takes": [
+    {
+      "passage": "5c556ac7bb20",
+      "chapter": 2,
+      "melody": "grete_samsa",
+      "part": "lead",
+      "take": 0,
+      "start_s": 0.0,
+      "length_s": 7.741935483870968,
+      "heard": 1.0,
+      "harmony": 0.95
+    },
+    {
+      "passage": "503b3a2cb435",
+      "chapter": 3,
+      "melody": "grete_samsa",
+      "part": "lead",
+      "take": 0,
+      "start_s": 10.241935483870968,
+      "length_s": 20.0,
+      "heard": 1.0,
+      "harmony": 0.8
+    },
+    {
+      "passage": "5c556ac7bb20",
+      "chapter": 2,
+      "melody": "grete_samsa",
+      "part": "lead",
+      "take": 1,
+      "start_s": 32.74193548387097,
+      "length_s": 7.741935483870968,
+      "heard": 1.0,
+      "harmony": 0.92
+    },
+    {
+      "passage": "503b3a2cb435",
+      "chapter": 3,
+      "melody": "grete_samsa",
+      "part": "lead",
+      "take": 1,
+      "start_s": 42.983870967741936,
+      "length_s": 20.0,
+      "heard": 1.0,
+      "harmony": 0.8
+    },
+    {
+      "passage": "5c556ac7bb20",
+      "chapter": 2,
+      "melody": "grete_samsa",
+      "part": "lead",
+      "take": 2,
+      "start_s": 65.48387096774194,
+      "length_s": 7.741935483870968,
+      "heard": 1.0,
+      "harmony": 0.91
+    },
+    {
+      "passage": "503b3a2cb435",
+      "chapter": 3,
+      "melody": "grete_samsa",
+      "part": "lead",
+      "take": 2,
+      "start_s": 75.7258064516129,
+      "length_s": 20.0,
+      "heard": 1.0,
+      "harmony": 0.81
+    },
+    {
+      "passage": "5c556ac7bb20",
+      "chapter": 2,
+      "melody": "grete_samsa",
+      "part": "lead",
+      "take": 3,
+      "start_s": 98.2258064516129,
+      "length_s": 7.741935483870968,
+      "heard": 1.0,
+      "harmony": 0.95
+    },
+    {
+      "passage": "503b3a2cb435",
+      "chapter": 3,
+      "melody": "grete_samsa",
+      "part": "lead",
+      "take": 3,
+      "start_s": 108.46774193548387,
+      "length_s": 20.0,
+      "heard": 1.0,
+      "harmony": 0.8
+    },
+    {
+      "passage": "5c556ac7bb20",
+      "chapter": 2,
+      "melody": "grete_samsa",
+      "part": "lead",
+      "take": 4,
+      "start_s": 130.96774193548387,
+      "length_s": 7.741935483870968,
+      "heard": 1.0,
+      "harmony": 0.91
+    },
+    {
+      "passage": "503b3a2cb435",
+      "chapter": 3,
+      "melody": "grete_samsa",
+      "part": "lead",
+      "take": 4,
+      "start_s": 141.20967741935485,
+      "length_s": 20.0,
+      "heard": 1.0,
+      "harmony": 0.8
+    }
+  ]
+}

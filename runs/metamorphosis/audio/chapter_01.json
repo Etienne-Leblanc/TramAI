@@ -1,0 +1,12 @@
+{
+  "chapter": 1,
+  "prompt": "Instrumental chamber ambient underscore in D minor, 60 BPM. A bass clarinet plays dry, hesitant small steps in its low register. Muted strings hold a low open drone. A solo cello sounds a soft, slow, low pulse. A celesta adds sparse, high, trembling notes. Uneasy, dim and melancholic, quietly uneasy. Sparse, close, slow-moving texture. Steady energy and constant texture from the first second to the last. Intimate, close-mic'd chamber recording in a small padded room, soft short reverb, warm analog tape tone.",
+  "negative_prompt": "vocals, singing, voice, choir, lyrics, drums, percussion, beat, intro, outro, fade in, fade out, build-up, crescendo, sudden hits, sound effects, insect buzzing, screeching strings, horror stingers, circus music, waltz, accordion, harpsichord, brass fanfare, vocal pads, cheerful pizzicato, sharp stingers, bright high strings",
+  "requested_bpm": 60,
+  "requested_duration_s": 170.0,
+  "requested_seed": 42,
+  "seed": 42,
+  "model": "stable-audio-3-medium",
+  "generation_time_s": 10.343000000000757,
+  "cost_usd": 0.0376
+}

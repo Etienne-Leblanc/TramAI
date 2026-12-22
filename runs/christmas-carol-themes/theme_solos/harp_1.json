@@ -1,0 +1,98 @@
+{
+  "instrument": "harp",
+  "prompt": "TrackType: Instrument, a solo harp playing a slow, expressive melody, unaccompanied, natural acoustic tone, close-mic'd in a warm wooden room, soft natural reverb",
+  "noise": 0.64,
+  "seed": 42,
+  "duration_s": 119.64,
+  "cost_usd": 0.0417,
+  "takes": [
+    {
+      "passage": "10c3526655ee",
+      "chapter": 1,
+      "melody": "christmas_warmth",
+      "part": "lead",
+      "take": 0,
+      "start_s": 0.0,
+      "length_s": 8.0,
+      "heard": 1.0,
+      "harmony": 0.45
+    },
+    {
+      "passage": "632bfc396280",
+      "chapter": 3,
+      "melody": "christmas_warmth",
+      "part": "lead",
+      "take": 0,
+      "start_s": 10.5,
+      "length_s": 12.972972972972974,
+      "heard": 0.5789473684210527,
+      "harmony": 0.49
+    },
+    {
+      "passage": "283a7301afbd",
+      "chapter": 3,
+      "melody": "tiny_tim",
+      "part": "backing",
+      "take": 0,
+      "start_s": 25.972972972972975,
+      "length_s": 16.216216216216218,
+      "heard": null,
+      "harmony": 0.12
+    },
+    {
+      "passage": "c2f9aa71d9ff",
+      "chapter": 5,
+      "melody": "christmas_warmth",
+      "part": "lead",
+      "take": 0,
+      "start_s": 44.68918918918919,
+      "length_s": 12.631578947368421,
+      "heard": 0.7272727272727273,
+      "harmony": 0.56
+    },
+    {
+      "passage": "10c3526655ee",
+      "chapter": 1,
+      "melody": "christmas_warmth",
+      "part": "lead",
+      "take": 1,
+      "start_s": 59.82076813655761,
+      "length_s": 8.0,
+      "heard": 1.0,
+      "harmony": 0.48
+    },
+    {
+      "passage": "632bfc396280",
+      "chapter": 3,
+      "melody": "christmas_warmth",
+      "part": "lead",
+      "take": 1,
+      "start_s": 70.3207681365576,
+      "length_s": 12.972972972972974,
+      "heard": 0.42105263157894735,
+      "harmony": 0.44
+    },
+    {
+      "passage": "283a7301afbd",
+      "chapter": 3,
+      "melody": "tiny_tim",
+      "part": "backing",
+      "take": 1,
+      "start_s": 85.79374110953057,
+      "length_s": 16.216216216216218,
+      "heard": null,
+      "harmony": 0.05
+    },
+    {
+      "passage": "c2f9aa71d9ff",
+      "chapter": 5,
+      "melody": "christmas_warmth",
+      "part": "lead",
+      "take": 1,
+      "start_s": 104.5099573257468,
+      "length_s": 12.631578947368421,
+      "heard": 0.8181818181818182,
+      "harmony": 0.58
+    }
+  ]
+}

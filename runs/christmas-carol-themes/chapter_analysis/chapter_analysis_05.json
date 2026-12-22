@@ -1,0 +1,34 @@
+{
+  "arc_role": "resolution",
+  "link_to_previous": "Scrooge wakes in his own bed, the Phantom having shrunk into a bedpost, and finds the future he begged to change is still open to him.",
+  "surface_mood": [
+    "joyful",
+    "exuberant",
+    "giddy"
+  ],
+  "narrative_undertone": "Beneath the jubilation lies a trace of gratitude and humility: the relief of a second chance bought by fear and sorrow, and a tender awareness of how fragile and precious that warmth is.",
+  "tension": 0.1,
+  "intra_chapter_arc": "Breathless, tearful elation on waking settles into playful generosity, nervous reconciliation, a mischievous prank on Bob, and a serene, benedictory close.",
+  "setting": "Scrooge's chambers, the bright streets of London, Fred's house, and the counting-house, from Christmas morning to the next morning",
+  "narrative_pace": "quick, bubbly and comic at first, then gently flowing and warm toward the epilogue",
+  "characters_present": [
+    {
+      "id": "ebenezer_scrooge",
+      "importance": 1.0
+    },
+    {
+      "id": "bob_cratchit",
+      "importance": 0.5
+    },
+    {
+      "id": "fred",
+      "importance": 0.4
+    },
+    {
+      "id": "topper",
+      "importance": 0.1
+    }
+  ],
+  "chapter": 5,
+  "chapter_count": 5
+}

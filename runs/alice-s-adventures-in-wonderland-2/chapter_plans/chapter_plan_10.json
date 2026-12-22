@@ -1,0 +1,60 @@
+{
+  "dramatic_function": "Provide a wistful, slow seaside reverie of faint ending, where a sighing cello deepens into its lowest register and Alice's weariness at being ordered about settles in quietly.",
+  "point_of_view": "Alice's inner world: a tired, polite child on the shore, patient with the mournful nonsense around her and quietly weary of being told what to do.",
+  "center_of_gravity": "Wistful, weary reverie: the mournful seaside lull held steady, with a faint sense of something ending.",
+  "surface_layer": "A solo cello leads with slow, sighing long bows, sinking into its low register in G minor. A sparse celesta line and soft harp harmonics keep a gentle whimsical sweetness on top of the melancholy.",
+  "undertone_layer": "A single soft muted-string note held low and steady, with a faint raised sixth that leans toward something more formal, a discreet shadow that only nuances the sorrow.",
+  "key": "G minor",
+  "tempo_bpm": 62,
+  "valence": -0.15,
+  "arousal": 0.2,
+  "voices": [
+    {
+      "instrument": "solo cello",
+      "role": "lead",
+      "motif_of": "mock_turtle",
+      "phrase": "A solo cello plays slow, sighing long bows in its low register."
+    },
+    {
+      "instrument": "celesta",
+      "role": "counterline",
+      "motif_of": "alice",
+      "phrase": "A celesta adds a few sparse, high notes."
+    },
+    {
+      "instrument": "harp",
+      "role": "color",
+      "motif_of": null,
+      "phrase": "A harp ripples soft, glassy harmonics."
+    },
+    {
+      "instrument": "muted strings",
+      "role": "drone",
+      "motif_of": null,
+      "phrase": "Muted strings hold one soft low note."
+    }
+  ],
+  "mood_words": [
+    "wistful",
+    "melancholy",
+    "weary"
+  ],
+  "energy": "quietly unhurried",
+  "texture": "Sparse, floating texture",
+  "continuity": {
+    "kept": "The solo cello sighing over soft harp harmonics, the sparse high celesta, and the small wooden room with soft natural reverb carry over from the previous cue.",
+    "changed": "The key darkens from D minor to G minor, the cello sinks lower and the tempo eases slightly, while a low muted-string drone replaces the faint sugary sweetness to mark a wistful ending."
+  },
+  "chapter_exclusions": [
+    "circus calliope",
+    "carnival organ",
+    "cartoon sound effects",
+    "xylophone slapstick",
+    "tuba",
+    "drums"
+  ],
+  "justification": "none",
+  "chapter": 10,
+  "prompt": "Dreamlike instrumental chamber ambient underscore in G minor, 62 BPM. A solo cello plays slow, sighing long bows in its low register. A celesta adds a few sparse, high notes. A harp ripples soft, glassy harmonics. Muted strings hold one soft low note. Wistful, melancholy and weary, quietly unhurried. Sparse, floating texture. Steady energy and constant texture from the first second to the last. Intimate, close-mic'd chamber recording in a small wooden room, soft natural reverb, warm analog tape tone.",
+  "negative_prompt": "vocals, singing, voice, choir, lyrics, drums, percussion, beat, intro, outro, fade in, fade out, build-up, crescendo, sudden hits, sound effects, music box cliché, toy piano, circus calliope, carnival organ, oom-pah waltz, harpsichord, cartoon sound effects, xylophone slapstick, ticking clock, tuba, bells chiming hours, children's choir, gothic organ, sleigh bells"
+}

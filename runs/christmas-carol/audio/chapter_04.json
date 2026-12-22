@@ -1,0 +1,12 @@
+{
+  "chapter": 4,
+  "prompt": "Instrumental chamber ambient underscore in G minor, 58 BPM. A solo cello plays hollow, trembling long notes, low register. A warm synth pad holds a deep, dark drone. Muted strings sustain tight dissonant intervals, slow tremolo. A felt piano adds a few fragile high notes. Bleak, ominous and fragile, quietly tense. Dark, dense, low texture. Steady energy and constant texture from the first second to the last. Intimate, close-mic'd chamber recording in a warm wooden room, soft natural reverb, gentle analog tape tone.",
+  "negative_prompt": "vocals, singing, voice, choir, lyrics, drums, percussion, beat, intro, outro, fade in, fade out, build-up, crescendo, sudden hits, sound effects, sleigh bells, jingle bells, Christmas carols, church organ, harpsichord, brass fanfare, waltz, music box, bagpipes, tubular bells, electric guitar, dramatic orchestral hits, harp arpeggios, bright celesta, sudden loud accents, dance rhythms",
+  "requested_bpm": 58,
+  "requested_duration_s": 170.0,
+  "requested_seed": 42,
+  "seed": 42,
+  "model": "stable-audio-3-medium",
+  "generation_time_s": 13.047000000020489,
+  "cost_usd": 0.0376
+}

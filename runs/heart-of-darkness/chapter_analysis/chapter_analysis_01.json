@@ -1,0 +1,46 @@
+{
+  "arc_role": "exposition",
+  "link_to_previous": "none",
+  "surface_mood": [
+    "brooding",
+    "hypnotic",
+    "ominous"
+  ],
+  "narrative_undertone": "Beneath the tranquil twilight and Marlow's wry irony runs a creeping unease: the 'darkness' he names on the Thames and the hollow, rapacious stations suggest a moral gloom that grows heavier, and the name Kurtz hovers as a quiet, magnetic promise.",
+  "tension": 0.35,
+  "intra_chapter_arc": "From serene dusk on the Thames it slides into Marlow's ironic, increasingly uneasy tale of Brussels omens, the death-grove and the greedy, unreal Central Station, ending in wary curiosity about Kurtz.",
+  "setting": "The yawl Nellie at dusk on the Thames, framing Marlow's tale of Brussels, the coastal stations and the Central Station on the Congo",
+  "narrative_pace": "slow, meditative, monologue-driven with vivid episodic digressions",
+  "characters_present": [
+    {
+      "id": "marlow",
+      "importance": 1.0
+    },
+    {
+      "id": "the_manager",
+      "importance": 0.5
+    },
+    {
+      "id": "the_brickmaker",
+      "importance": 0.5
+    },
+    {
+      "id": "the_chief_accountant",
+      "importance": 0.4
+    },
+    {
+      "id": "the_boiler_maker",
+      "importance": 0.3
+    },
+    {
+      "id": "the_uncle",
+      "importance": 0.25
+    },
+    {
+      "id": "the_aunt",
+      "importance": 0.3
+    }
+  ],
+  "chapter": 1,
+  "chapter_count": 3
+}

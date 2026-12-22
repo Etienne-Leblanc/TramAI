@@ -1,0 +1,30 @@
+{
+  "arc_role": "rising action",
+  "link_to_previous": "Alice, having just spotted the Caterpillar on its mushroom at the end of the last chapter, now speaks with it and learns the mushroom's secret of controlling her size.",
+  "surface_mood": [
+    "puzzled",
+    "irritable",
+    "whimsical"
+  ],
+  "narrative_undertone": "A faint unease runs beneath the comedy: Alice's sense of self is wearing thin, and the quarrelsome, contradicting creatures she meets hint at a world where authority and logic will grow ever more arbitrary.",
+  "tension": 0.3,
+  "intra_chapter_arc": "A prickly, stilted exchange gives way to alarm at her stretching neck and the Pigeon's attack, then settles into calm, hopeful resolve as she regains her size and sets out for the garden.",
+  "setting": "A wood and the mushroom clearing, treetops and a nest in daylight, ending before a small house",
+  "narrative_pace": "slow, dialogue-driven, with a brief burst of physical comedy",
+  "characters_present": [
+    {
+      "id": "alice",
+      "importance": 1.0
+    },
+    {
+      "id": "caterpillar",
+      "importance": 0.8
+    },
+    {
+      "id": "pigeon",
+      "importance": 0.7
+    }
+  ],
+  "chapter": 5,
+  "chapter_count": 12
+}

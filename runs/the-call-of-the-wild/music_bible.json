@@ -1,0 +1,120 @@
+{
+  "concept": "A cold, spacious chamber sound world heard through the senses of an animal: low bowed strings for weight and instinct, glassy plucked harp for frost and distance, and breathy flute for the pull of something far older. Warmth is rare and fragile, and the score slowly sheds its domesticity until the ensemble opens into wide, bare, open-fifth space.",
+  "point_of_view": "Buck's inner animal world: body, instinct, memory",
+  "style": "Instrumental chamber ambient underscore",
+  "production": "Spacious, close-mic'd chamber recording in a large wooden hall, soft natural reverb, warm analog tape tone",
+  "palette": [
+    "solo cello",
+    "felt piano",
+    "alto flute",
+    "muted strings",
+    "harp",
+    "warm synth pad",
+    "bowed double bass"
+  ],
+  "harmonic_language": "Mostly modal D minor and Dorian with open fifths and drones, consonant and slow-moving, with dissonance (added seconds, tritone shadows) allowed only in the low register during the harshest chapters, and D major arriving only as a brief warm light.",
+  "home_key": "D minor",
+  "tempo_min_bpm": 56,
+  "tempo_max_bpm": 80,
+  "motifs": [
+    {
+      "subject": "buck",
+      "instrument": "solo cello",
+      "sound": "Warm mid register, legato, gently bowed and civilised at first",
+      "transformation": "Starts round and sheltered over soft sustained strings, then turns dry and low with rough bow pressure as the trail hardens him. It gains a steady, grounded authority as leader, sings with full warmth beside the piano, and finally goes bare and open, sul tasto, in the low and high extremes with alto flute and drones around it as the strings fall away."
+    },
+    {
+      "subject": "john_thornton",
+      "instrument": "felt piano",
+      "sound": "Soft, slow, warm mid-register single notes and gentle open triads, long sustain",
+      "transformation": "Appears only when his chapter begins, as a quiet tender presence that settles over the strings. It becomes the warmest, most stable colour of the score. In the last chapter it thins out into sparse, lingering notes that fade into the surrounding space."
+    },
+    {
+      "subject": "spitz",
+      "instrument": "harp",
+      "sound": "Cold, dry, high plucked notes and glassy harmonics, sparse and precise",
+      "transformation": "Sharp, cold and watchful in the early chapters, circling above the strings. It grows more brittle and insistent as the rivalry peaks. It then vanishes entirely after the duel."
+    },
+    {
+      "subject": "dave",
+      "instrument": "bowed double bass",
+      "sound": "Very low, slow, patient sustained bowing, grave and steady",
+      "transformation": "A dependable low anchor that teaches the pulse of the labour. It grows heavier and slower as he weakens, then dissolves into a single low drone."
+    }
+  ],
+  "exclusions": [
+    "sleigh bells",
+    "jingle bells",
+    "bells",
+    "snow",
+    "winter",
+    "howling",
+    "barking",
+    "wolf",
+    "folk fiddle",
+    "banjo",
+    "accordion",
+    "acoustic guitar",
+    "saloon piano",
+    "western twang",
+    "Celtic",
+    "tribal drums",
+    "war drums",
+    "choir",
+    "vocals",
+    "brass fanfare",
+    "epic trailer percussion",
+    "drums"
+  ],
+  "score_arc": [
+    {
+      "chapter": 1,
+      "dramatic_function": "Give the reader Buck's sense of a fragile, borrowed comfort giving way to wary unease, felt through his senses rather than the plot.",
+      "valence": 0.1,
+      "arousal": 0.3,
+      "key": "F major"
+    },
+    {
+      "chapter": 2,
+      "dramatic_function": "Voice Buck's cold, watchful adaptation to a harsher world, with a faint low ancestral resonance stirring underneath.",
+      "valence": -0.5,
+      "arousal": 0.4,
+      "key": "D minor"
+    },
+    {
+      "chapter": 3,
+      "dramatic_function": "Carry the slow-building rivalry and rising instinct as Buck's inner pressure tightens, held at steady dynamics through density and low register.",
+      "valence": -0.55,
+      "arousal": 0.58,
+      "key": "G minor"
+    },
+    {
+      "chapter": 4,
+      "dramatic_function": "Let the reader feel Buck's weary mastery and a quiet elegiac ache, with older memories glimmering at the edges.",
+      "valence": -0.3,
+      "arousal": 0.25,
+      "key": "A minor"
+    },
+    {
+      "chapter": 5,
+      "dramatic_function": "Hold the grinding exhaustion and hollow desperation from Buck's depleted body, with a faint thread of warmth beneath.",
+      "valence": -0.7,
+      "arousal": 0.5,
+      "key": "C minor"
+    },
+    {
+      "chapter": 6,
+      "dramatic_function": "Give the book's emotional heart: devoted, warm, secure love in Buck's heart, with a faint restless pull far below.",
+      "valence": 0.65,
+      "arousal": 0.2,
+      "key": "D major"
+    },
+    {
+      "chapter": 7,
+      "dramatic_function": "Embody Buck's full communion with the wild, from languid wandering to a mythic, wide-open release and elegiac surrender, voiced from his own deepest instinct.",
+      "valence": -0.15,
+      "arousal": 0.7,
+      "key": "D minor"
+    }
+  ]
+}

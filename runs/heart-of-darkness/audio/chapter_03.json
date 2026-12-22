@@ -1,0 +1,12 @@
+{
+  "chapter": 3,
+  "prompt": "Instrumental dark chamber ambient underscore in D minor, 58 BPM. A solo cello plays thin, hollow phrases high on the string. A bass clarinet sustains a deep, breathy drone. A felt piano plays sparse, soft single notes. Desolate, mournful and ominous, quietly heavy. Dark, hollow, slowly swaying texture. Steady energy and constant texture from the first second to the last. Intimate chamber recording in a large dim stone hall, soft long natural reverb, warm analog tape tone, close and hushed.",
+  "negative_prompt": "vocals, singing, voice, choir, lyrics, drums, percussion, beat, intro, outro, fade in, fade out, build-up, crescendo, sudden hits, sound effects, tribal drums, African percussion, djembe, world music chants, jungle ambience, bird calls, sea shanty, accordion, brass fanfare, military snare, orchestral hits, vocal pads, bagpipes, pirate, bright bells, fast arpeggios, melodic resolution",
+  "requested_bpm": 58,
+  "requested_duration_s": 170.0,
+  "requested_seed": 42,
+  "seed": 42,
+  "model": "stable-audio-3-medium",
+  "generation_time_s": 7.10899999999674,
+  "cost_usd": 0.0376
+}

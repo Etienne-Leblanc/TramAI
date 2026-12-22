@@ -1,0 +1,51 @@
+{
+  "dramatic_function": "Establish a hazy, hypnotic dusk of memory, with a slow creeping unease and a faint pull toward the unknown, that settles the reader into a long reflective telling.",
+  "point_of_view": "Marlow's inner world, remembered at night: a reflective, wry voice speaking slowly in the dark.",
+  "center_of_gravity": "Brooding, hypnotic twilight reverie with a quiet unease just under the calm, the state the reader lives in for most of the chapter.",
+  "surface_layer": "A solo cello leads in its warm middle-low register with slow legato phrasing in D Aeolian, over a soft warm pad of open fifths, rendering a hazy, hypnotic and brooding dusk.",
+  "undertone_layer": "A faint bass clarinet tone in its lowest register, distant and breathy, swells almost imperceptibly beneath the pad as a single magnetic shadow.",
+  "key": "D minor",
+  "tempo_bpm": 60,
+  "valence": -0.25,
+  "arousal": 0.2,
+  "voices": [
+    {
+      "instrument": "solo cello",
+      "role": "lead",
+      "motif_of": "marlow",
+      "phrase": "A solo cello plays slow, legato, reflective phrases in its warm middle-low register."
+    },
+    {
+      "instrument": "warm synth pad",
+      "role": "pad",
+      "motif_of": null,
+      "phrase": "A warm synth pad holds soft, hazy open fifths on D."
+    },
+    {
+      "instrument": "bass clarinet",
+      "role": "drone",
+      "motif_of": "kurtz",
+      "phrase": "A bass clarinet breathes a faint, distant, hollow tone in its lowest register."
+    }
+  ],
+  "mood_words": [
+    "brooding",
+    "hypnotic",
+    "uneasy"
+  ],
+  "energy": "quietly uneasy, unhurried",
+  "texture": "sparse, hazy, slow-breathing texture",
+  "continuity": {
+    "kept": "First cue of the score: it sets the solo cello, the warm pad and the large, dim reverberant space as the anchors for the later cues.",
+    "changed": "Nothing yet; this cue establishes the baseline that later chapters will darken and thin."
+  },
+  "chapter_exclusions": [
+    "percussion",
+    "bright bells",
+    "fast arpeggios"
+  ],
+  "justification": "none",
+  "chapter": 1,
+  "prompt": "Instrumental dark chamber ambient underscore in D minor, 60 BPM. A solo cello plays slow, legato, reflective phrases in its warm middle-low register. A warm synth pad holds soft, hazy open fifths on D. A bass clarinet breathes a faint, distant, hollow tone in its lowest register. Brooding, hypnotic and uneasy, quietly uneasy, unhurried. Sparse, hazy, slow-breathing texture. Steady energy and constant texture from the first second to the last. Intimate chamber recording in a large dim stone hall, soft long natural reverb, warm analog tape tone, close and hushed.",
+  "negative_prompt": "vocals, singing, voice, choir, lyrics, drums, percussion, beat, intro, outro, fade in, fade out, build-up, crescendo, sudden hits, sound effects, tribal drums, African percussion, djembe, world music chants, jungle ambience, bird calls, sea shanty, accordion, brass fanfare, military snare, orchestral hits, vocal pads, bagpipes, pirate, bright bells, fast arpeggios"
+}

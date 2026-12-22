@@ -1,0 +1,12 @@
+{
+  "chapter": 2,
+  "prompt": "Instrumental chamber ambient underscore in G minor, 62 BPM. A bass clarinet sustains slow, warm, low tones with wavering pitch. A felt piano places sparse, gentle middle-register notes. Muted strings hold a low open drone. A solo violin sings a thin, tentative high line. Melancholy, anxious and tender, quietly strained. Sparse, slow-moving texture. Steady energy and constant texture from the first second to the last. Intimate, close-mic'd chamber recording in a small padded room, soft short reverb, warm analog tape tone.",
+  "negative_prompt": "vocals, singing, voice, choir, lyrics, drums, percussion, beat, intro, outro, fade in, fade out, build-up, crescendo, sudden hits, sound effects, insect buzzing, screeching strings, horror stingers, circus music, waltz, accordion, harpsichord, brass fanfare, vocal pads, cheerful pizzicato, sharp stingers, loud climaxes, fast ostinato",
+  "requested_bpm": 62,
+  "requested_duration_s": 170.0,
+  "requested_seed": 42,
+  "seed": 42,
+  "model": "stable-audio-3-medium",
+  "generation_time_s": 10.703000000001339,
+  "cost_usd": 0.0376
+}

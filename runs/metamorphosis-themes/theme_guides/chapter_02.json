@@ -1,0 +1,65 @@
+{
+  "chapter": 2,
+  "beats_per_bar": 4,
+  "bars": 45,
+  "cycles": 3,
+  "start_s": 4.0,
+  "loop_s": 174.19354838709677,
+  "duration_s": 187.69,
+  "lines": [
+    {
+      "melody": "main_theme",
+      "part": "lead",
+      "instrument": "bass clarinet",
+      "solo": "bass_clarinet_1.wav",
+      "take": 0,
+      "heard": 1.0,
+      "harmony": 0.98
+    },
+    {
+      "melody": "main_theme",
+      "part": "backing",
+      "instrument": "felt piano",
+      "solo": "felt_piano_1.wav",
+      "take": 0,
+      "heard": null,
+      "harmony": 0.58
+    },
+    {
+      "melody": "grete_samsa",
+      "part": "lead",
+      "instrument": "solo violin",
+      "solo": "solo_violin_2.wav",
+      "take": 13,
+      "heard": 1.0,
+      "harmony": 0.98
+    },
+    {
+      "melody": "grete_samsa",
+      "part": "backing",
+      "instrument": "muted strings",
+      "solo": "muted_strings_1.wav",
+      "take": 0,
+      "heard": null,
+      "harmony": 0.59
+    },
+    {
+      "melody": "mrs_samsa",
+      "part": "lead",
+      "instrument": "celesta",
+      "solo": "celesta_1.wav",
+      "take": 3,
+      "heard": 1.0,
+      "harmony": 0.73
+    },
+    {
+      "melody": "mrs_samsa",
+      "part": "backing",
+      "instrument": "warm synth pad",
+      "solo": null,
+      "take": null,
+      "heard": null,
+      "harmony": null
+    }
+  ]
+}

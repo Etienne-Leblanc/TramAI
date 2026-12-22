@@ -1,0 +1,78 @@
+{
+  "chapter": 3,
+  "prompt": "Instrumental chamber ambient underscore in B-flat minor, 60 BPM. A solo violin sings long, thin, clear high notes. A bass clarinet breathes a faint, airy low tone. A solo cello plays slow, steady, blunt low pulses. A warm synth pad holds pale, hollow open fifths. Melancholy, desolate and hollow, quietly weary. Slow, sparse, cool texture. Steady energy and constant texture from the first second to the last. Intimate, close-mic'd chamber recording in a small padded room, soft short reverb, warm analog tape tone.",
+  "negative_prompt": "vocals, singing, voice, choir, lyrics, drums, percussion, beat, intro, outro, fade in, fade out, build-up, crescendo, sudden hits, sound effects, insect buzzing, screeching strings, horror stingers, circus music, waltz, accordion, harpsichord, brass fanfare, vocal pads, cheerful pizzicato, loud climaxes, lush warm major harmony, fast ostinato",
+  "requested_bpm": 60,
+  "requested_duration_s": 149.5,
+  "requested_seed": 42,
+  "seed": 42,
+  "model": "stable-audio-3-medium",
+  "generation_time_s": 16.18700000003446,
+  "cost_usd": 0.0417,
+  "guide": {
+    "chapter": 3,
+    "beats_per_bar": 4,
+    "bars": 34,
+    "cycles": 2,
+    "start_s": 4.0,
+    "loop_s": 136.0,
+    "duration_s": 149.5,
+    "lines": [
+      {
+        "melody": "grete_samsa",
+        "part": "lead",
+        "instrument": "solo violin",
+        "solo": "solo_violin_1.wav",
+        "take": 2,
+        "heard": 1.0,
+        "harmony": 0.81
+      },
+      {
+        "melody": "grete_samsa",
+        "part": "backing",
+        "instrument": "warm synth pad",
+        "solo": null,
+        "take": null,
+        "heard": null,
+        "harmony": null
+      },
+      {
+        "melody": "mr_samsa",
+        "part": "lead",
+        "instrument": "solo cello",
+        "solo": "solo_cello_1.wav",
+        "take": 1,
+        "heard": 0.9166666666666666,
+        "harmony": 0.94
+      },
+      {
+        "melody": "mr_samsa",
+        "part": "backing",
+        "instrument": "warm synth pad",
+        "solo": null,
+        "take": null,
+        "heard": null,
+        "harmony": null
+      },
+      {
+        "melody": "main_theme",
+        "part": "lead",
+        "instrument": "bass clarinet",
+        "solo": "bass_clarinet_1.wav",
+        "take": 1,
+        "heard": 1.0,
+        "harmony": 0.47
+      },
+      {
+        "melody": "main_theme",
+        "part": "backing",
+        "instrument": "warm synth pad",
+        "solo": null,
+        "take": null,
+        "heard": null,
+        "harmony": null
+      }
+    ]
+  },
+  "guide_noise": 0.5
+}

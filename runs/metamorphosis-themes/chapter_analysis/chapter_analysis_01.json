@@ -1,0 +1,42 @@
+{
+  "arc_role": "exposition and inciting incident: the transformation is revealed and Gregor is violently confined to his room",
+  "link_to_previous": "none",
+  "surface_mood": [
+    "anxious",
+    "absurd",
+    "claustrophobic"
+  ],
+  "narrative_undertone": "Beneath the farcical bureaucratic panic lies a quiet sorrow and a sense of doors closing: Gregor's dutiful devotion is already met with incomprehension, and the family's fear and the father's hostility hint at a lasting estrangement.",
+  "tension": 0.6,
+  "intra_chapter_arc": "From dazed, comic bewilderment in bed to mounting social panic at the door, ending in a violent, bleeding expulsion into silence.",
+  "setting": "Gregor's bedroom and the family flat's living room and entrance hall, a rainy foggy morning around seven o'clock",
+  "narrative_pace": "slow, interior and methodical at first, then accelerating into frantic action in the final third",
+  "characters_present": [
+    {
+      "id": "gregor_samsa",
+      "importance": 1.0
+    },
+    {
+      "id": "the_chief_clerk",
+      "importance": 0.6
+    },
+    {
+      "id": "mr_samsa",
+      "importance": 0.6
+    },
+    {
+      "id": "mrs_samsa",
+      "importance": 0.5
+    },
+    {
+      "id": "grete_samsa",
+      "importance": 0.35
+    },
+    {
+      "id": "anna",
+      "importance": 0.15
+    }
+  ],
+  "chapter": 1,
+  "chapter_count": 3
+}

@@ -1,0 +1,58 @@
+{
+  "dramatic_function": "Hold the reader inside a dazed, sealed-in bewilderment with a quiet sorrow of doors closing, in a dim close room where a low pulse of unease keeps turning underneath.",
+  "point_of_view": "Gregor's inner world, heard from his closed room: dry, puzzled and close.",
+  "center_of_gravity": "Dazed, muffled bewilderment with a low steady unease, the state of lying awake in a shut room.",
+  "surface_layer": "A bass clarinet leads in its low register with dry, puzzled, awkward small steps in a Dorian-tinged D minor; the mood is dim, restrained and close, with a slow hesitant motion.",
+  "undertone_layer": "A faint, sparse, slightly trembling high celesta note rings now and then over the low drone, a quiet sorrow that only nuances the surface.",
+  "key": "D minor",
+  "tempo_bpm": 60,
+  "valence": -0.4,
+  "arousal": 0.3,
+  "voices": [
+    {
+      "instrument": "bass clarinet",
+      "role": "lead",
+      "motif_of": "gregor_samsa",
+      "phrase": "A bass clarinet plays dry, hesitant small steps in its low register."
+    },
+    {
+      "instrument": "muted strings",
+      "role": "drone",
+      "motif_of": null,
+      "phrase": "Muted strings hold a low open drone."
+    },
+    {
+      "instrument": "solo cello",
+      "role": "pulse",
+      "motif_of": null,
+      "phrase": "A solo cello sounds a soft, slow, low pulse."
+    },
+    {
+      "instrument": "celesta",
+      "role": "color",
+      "motif_of": "mrs_samsa",
+      "phrase": "A celesta adds sparse, high, trembling notes."
+    }
+  ],
+  "mood_words": [
+    "uneasy",
+    "dim",
+    "melancholic"
+  ],
+  "energy": "quietly uneasy",
+  "texture": "sparse, close, slow-moving texture",
+  "continuity": {
+    "kept": "This is the first chapter; it sets the dim, close chamber space and the low bass clarinet voice that the next cues will build on.",
+    "changed": "Nothing to change yet; the cue establishes the baseline."
+  },
+  "chapter_exclusions": [
+    "insect buzzing",
+    "sound effects",
+    "sharp stingers",
+    "bright high strings"
+  ],
+  "justification": "none",
+  "chapter": 1,
+  "prompt": "Instrumental chamber ambient underscore in D minor, 60 BPM. A bass clarinet plays dry, hesitant small steps in its low register. Muted strings hold a low open drone. A solo cello sounds a soft, slow, low pulse. A celesta adds sparse, high, trembling notes. Uneasy, dim and melancholic, quietly uneasy. Sparse, close, slow-moving texture. Steady energy and constant texture from the first second to the last. Intimate, close-mic'd chamber recording in a small padded room, soft short reverb, warm analog tape tone.",
+  "negative_prompt": "vocals, singing, voice, choir, lyrics, drums, percussion, beat, intro, outro, fade in, fade out, build-up, crescendo, sudden hits, sound effects, insect buzzing, screeching strings, horror stingers, circus music, waltz, accordion, harpsichord, brass fanfare, vocal pads, cheerful pizzicato, sharp stingers, bright high strings"
+}

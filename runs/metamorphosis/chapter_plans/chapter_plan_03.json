@@ -1,0 +1,59 @@
+{
+  "dramatic_function": "Hold the family's hardening weariness and Gregor's fading dimness in one pale, cold stillness, with a hollow brightness above it that sounds relieved but not warm.",
+  "point_of_view": "Gregor's inner world as it thins out, heard from the closed room while the family's firmer instruments take over the space.",
+  "center_of_gravity": "Weary, desolate stagnation edged with a cold, hollow relief: the dim exhaustion of a household wearing down and letting go.",
+  "surface_layer": "A solo violin leads in B-flat minor, thin, clear and cold in its high register over a steady, stern cello pulse, with a faint low bass clarinet barely audible beneath; the mood is melancholy, desolate and hollow.",
+  "undertone_layer": "A warm synth pad holds pale open fifths, a hollow brightness that sounds close to relief yet stays cool.",
+  "key": "B-flat minor",
+  "tempo_bpm": 60,
+  "valence": -0.3,
+  "arousal": 0.45,
+  "voices": [
+    {
+      "instrument": "solo violin",
+      "role": "lead",
+      "motif_of": "grete_samsa",
+      "phrase": "A solo violin sings long, thin, clear high notes."
+    },
+    {
+      "instrument": "bass clarinet",
+      "role": "counterline",
+      "motif_of": "gregor_samsa",
+      "phrase": "A bass clarinet breathes a faint, airy low tone."
+    },
+    {
+      "instrument": "solo cello",
+      "role": "pulse",
+      "motif_of": null,
+      "phrase": "A solo cello plays slow, steady, blunt low pulses."
+    },
+    {
+      "instrument": "warm synth pad",
+      "role": "pad",
+      "motif_of": null,
+      "phrase": "A warm synth pad holds pale, hollow open fifths."
+    }
+  ],
+  "mood_words": [
+    "melancholy",
+    "desolate",
+    "hollow"
+  ],
+  "energy": "quietly weary",
+  "texture": "Slow, sparse, cool texture",
+  "continuity": {
+    "kept": "The same close, padded chamber space and slow tempo, with the bass clarinet still present as Gregor's low, breathy voice.",
+    "changed": "The lead passes from the bass clarinet to a firmer, colder solo violin, and the cello pulse returns beneath it; the felt piano and muted strings give way to a hollow synth pad, and the key moves from G minor to B-flat minor."
+  },
+  "chapter_exclusions": [
+    "insect buzzing",
+    "sound effects",
+    "loud climaxes",
+    "lush warm major harmony",
+    "fast ostinato"
+  ],
+  "justification": "The key and valence follow the arc entry. Arousal is set to 0.45, a little below the arc's 0.5, so the loop stays restrained and hollow. The tempo of 60 BPM stays in the bible's range. The violin leads in place of the bass clarinet because the chapter ends in the family's firmer, colder sound while Gregor's voice thins to a faint line. Voice phrases are shortened to about nine words each so the assembled prompt stays near 83 words.",
+  "chapter": 3,
+  "prompt": "Instrumental chamber ambient underscore in B-flat minor, 60 BPM. A solo violin sings long, thin, clear high notes. A bass clarinet breathes a faint, airy low tone. A solo cello plays slow, steady, blunt low pulses. A warm synth pad holds pale, hollow open fifths. Melancholy, desolate and hollow, quietly weary. Slow, sparse, cool texture. Steady energy and constant texture from the first second to the last. Intimate, close-mic'd chamber recording in a small padded room, soft short reverb, warm analog tape tone.",
+  "negative_prompt": "vocals, singing, voice, choir, lyrics, drums, percussion, beat, intro, outro, fade in, fade out, build-up, crescendo, sudden hits, sound effects, insect buzzing, screeching strings, horror stingers, circus music, waltz, accordion, harpsichord, brass fanfare, vocal pads, cheerful pizzicato, loud climaxes, lush warm major harmony, fast ostinato"
+}

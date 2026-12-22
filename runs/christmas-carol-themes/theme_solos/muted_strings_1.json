@@ -1,0 +1,120 @@
+{
+  "instrument": "muted strings",
+  "prompt": "TrackType: Instrument, a small section of muted strings playing slow, hushed chords, nothing else, natural acoustic tone, close-mic'd in a warm wooden room, soft natural reverb",
+  "noise": 0.64,
+  "seed": 42,
+  "duration_s": 270.1,
+  "cost_usd": 0.0417,
+  "takes": [
+    {
+      "passage": "d0ae75c18d10",
+      "chapter": 2,
+      "melody": "main_theme",
+      "part": "backing",
+      "take": 0,
+      "start_s": 0.0,
+      "length_s": 32.72727272727273,
+      "heard": null,
+      "harmony": 0.64
+    },
+    {
+      "passage": "643d5cf4eed5",
+      "chapter": 2,
+      "melody": "christmas_warmth",
+      "part": "backing",
+      "take": 0,
+      "start_s": 35.22727272727273,
+      "length_s": 18.18181818181818,
+      "heard": null,
+      "harmony": 0.62
+    },
+    {
+      "passage": "3f6d46dec604",
+      "chapter": 3,
+      "melody": "christmas_warmth",
+      "part": "backing",
+      "take": 0,
+      "start_s": 55.90909090909091,
+      "length_s": 16.216216216216218,
+      "heard": null,
+      "harmony": 0.54
+    },
+    {
+      "passage": "3e31bea14cb2",
+      "chapter": 4,
+      "melody": "shadow_to_come",
+      "part": "backing",
+      "take": 0,
+      "start_s": 74.62530712530713,
+      "length_s": 20.689655172413794,
+      "heard": null,
+      "harmony": 0.4
+    },
+    {
+      "passage": "2d72104a011b",
+      "chapter": 5,
+      "melody": "main_theme",
+      "part": "backing",
+      "take": 0,
+      "start_s": 97.81496229772092,
+      "length_s": 34.73684210526316,
+      "heard": null,
+      "harmony": 0.42
+    },
+    {
+      "passage": "d0ae75c18d10",
+      "chapter": 2,
+      "melody": "main_theme",
+      "part": "backing",
+      "take": 1,
+      "start_s": 135.0518044029841,
+      "length_s": 32.72727272727273,
+      "heard": null,
+      "harmony": 0.69
+    },
+    {
+      "passage": "643d5cf4eed5",
+      "chapter": 2,
+      "melody": "christmas_warmth",
+      "part": "backing",
+      "take": 1,
+      "start_s": 170.2790771302568,
+      "length_s": 18.18181818181818,
+      "heard": null,
+      "harmony": 0.52
+    },
+    {
+      "passage": "3f6d46dec604",
+      "chapter": 3,
+      "melody": "christmas_warmth",
+      "part": "backing",
+      "take": 1,
+      "start_s": 190.960895312075,
+      "length_s": 16.216216216216218,
+      "heard": null,
+      "harmony": 0.26
+    },
+    {
+      "passage": "3e31bea14cb2",
+      "chapter": 4,
+      "melody": "shadow_to_come",
+      "part": "backing",
+      "take": 1,
+      "start_s": 209.67711152829122,
+      "length_s": 20.689655172413794,
+      "heard": null,
+      "harmony": 0.58
+    },
+    {
+      "passage": "2d72104a011b",
+      "chapter": 5,
+      "melody": "main_theme",
+      "part": "backing",
+      "take": 1,
+      "start_s": 232.866766700705,
+      "length_s": 34.73684210526316,
+      "heard": null,
+      "harmony": 0.47
+    }
+  ]
+}

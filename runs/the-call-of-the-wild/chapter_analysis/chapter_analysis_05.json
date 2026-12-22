@@ -1,0 +1,62 @@
+{
+  "arc_role": "turning point",
+  "link_to_previous": "After Dave's death and the long mail run, the worn-out team reaches Skaguay, is sold off, and passes into the hands of new, incompetent owners.",
+  "surface_mood": [
+    "desperate",
+    "grim",
+    "exhausted"
+  ],
+  "narrative_undertone": "A faint thread of hope and tenderness runs beneath the cruelty, as though the trail's ruin is clearing the way for something new and the final licked hand promises a different kind of bond.",
+  "tension": 0.8,
+  "intra_chapter_arc": "From weary dark comedy over the bungling newcomers it sinks into starvation and cruelty, then flares into rescue and ends in quiet, tender relief.",
+  "setting": "Skaguay and the spring trail along the Yukon to the mouth of White River, from morning through weeks of thaw, ending in the afternoon at Thornton's camp",
+  "narrative_pace": "steady and grinding, then sudden and action-driven at the rescue",
+  "characters_present": [
+    {
+      "id": "buck",
+      "importance": 1.0
+    },
+    {
+      "id": "hal",
+      "importance": 0.9
+    },
+    {
+      "id": "john_thornton",
+      "importance": 0.8
+    },
+    {
+      "id": "mercedes",
+      "importance": 0.7
+    },
+    {
+      "id": "charles",
+      "importance": 0.6
+    },
+    {
+      "id": "sol_leks",
+      "importance": 0.3
+    },
+    {
+      "id": "pike",
+      "importance": 0.3
+    },
+    {
+      "id": "joe",
+      "importance": 0.3
+    },
+    {
+      "id": "billee",
+      "importance": 0.25
+    },
+    {
+      "id": "dub",
+      "importance": 0.25
+    },
+    {
+      "id": "dave",
+      "importance": 0.0
+    }
+  ],
+  "chapter": 5,
+  "chapter_count": 7
+}

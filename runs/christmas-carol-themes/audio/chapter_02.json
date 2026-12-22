@@ -1,0 +1,60 @@
+{
+  "chapter": 2,
+  "prompt": "Instrumental chamber ambient underscore in F major, 66 BPM. A solo cello sings slow, rounded phrases with gentle vibrato in its low-middle register. A celesta plays high, glassy, sparse notes with long decay, repeating a simple figure. Muted strings hold soft sustained chords with an occasional borrowed minor colour. Nostalgic, wistful and tender, softly unhurried. Sparse, floating, veiled texture. Steady energy and constant texture from the first second to the last. Intimate, close-mic'd chamber recording in a warm wooden room, soft natural reverb, gentle analog tape tone.",
+  "negative_prompt": "vocals, singing, voice, choir, lyrics, drums, percussion, beat, intro, outro, fade in, fade out, build-up, crescendo, sudden hits, sound effects, sleigh bells, jingle bells, Christmas carols, church organ, harpsichord, brass fanfare, waltz, music box, bagpipes, tubular bells, electric guitar, dramatic orchestral hits, tremolo swells, sudden loud accents, festive dance rhythms",
+  "requested_bpm": 66,
+  "requested_duration_s": 166.23,
+  "requested_seed": 42,
+  "seed": 42,
+  "model": "stable-audio-3-medium",
+  "generation_time_s": 16.25,
+  "cost_usd": 0.0417,
+  "guide": {
+    "chapter": 2,
+    "beats_per_bar": 4,
+    "bars": 42,
+    "cycles": 3,
+    "start_s": 4.0,
+    "loop_s": 152.72727272727272,
+    "duration_s": 166.23,
+    "lines": [
+      {
+        "melody": "main_theme",
+        "part": "lead",
+        "instrument": "solo cello",
+        "solo": "solo_cello_1.wav",
+        "take": 0,
+        "heard": 0.875,
+        "harmony": 0.91
+      },
+      {
+        "melody": "main_theme",
+        "part": "backing",
+        "instrument": "muted strings",
+        "solo": "muted_strings_1.wav",
+        "take": 1,
+        "heard": null,
+        "harmony": 0.69
+      },
+      {
+        "melody": "christmas_warmth",
+        "part": "lead",
+        "instrument": "celesta",
+        "solo": "celesta_1.wav",
+        "take": 0,
+        "heard": 1.0,
+        "harmony": 0.91
+      },
+      {
+        "melody": "christmas_warmth",
+        "part": "backing",
+        "instrument": "muted strings",
+        "solo": "muted_strings_1.wav",
+        "take": 0,
+        "heard": null,
+        "harmony": 0.62
+      }
+    ]
+  },
+  "guide_noise": 0.5
+}

@@ -1,0 +1,46 @@
+{
+  "arc_role": "climax",
+  "link_to_previous": "The hooded phantom that approached at the close of the previous stave now arrives, and Scrooge follows it silently into the shadows of the future.",
+  "surface_mood": [
+    "dread",
+    "grim",
+    "desperate"
+  ],
+  "narrative_undertone": "A thread of fragile hope and pleading runs beneath the dread, as if the darkness still leaves room for a door to open and for redemption to be earned.",
+  "tension": 1.0,
+  "intra_chapter_arc": "Solemn dread deepens into cold disgust at the scavengers and the corpse, softens briefly into quiet grief in the Cratchit home, then breaks into terror and frantic pleading at the grave.",
+  "setting": "The 'Change, a squalid slum shop, a death chamber, the Cratchit house and a churchyard, by night and shadow",
+  "narrative_pace": "slow, ominous and dialogue-driven, with a rapid emotional crescendo at the graveside",
+  "characters_present": [
+    {
+      "id": "ebenezer_scrooge",
+      "importance": 1.0
+    },
+    {
+      "id": "ghost_of_christmas_yet_to_come",
+      "importance": 0.95
+    },
+    {
+      "id": "mrs_dilber",
+      "importance": 0.5
+    },
+    {
+      "id": "old_joe",
+      "importance": 0.5
+    },
+    {
+      "id": "bob_cratchit",
+      "importance": 0.5
+    },
+    {
+      "id": "mrs_cratchit",
+      "importance": 0.4
+    },
+    {
+      "id": "peter_cratchit",
+      "importance": 0.3
+    }
+  ],
+  "chapter": 4,
+  "chapter_count": 5
+}

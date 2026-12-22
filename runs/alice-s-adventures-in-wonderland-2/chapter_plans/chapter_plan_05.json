@@ -1,0 +1,53 @@
+{
+  "dramatic_function": "Give the languid, hazy, puzzling exchange on the mushroom a slow, hovering mood, so the reader feels a sense of self growing thin and drifting, in a pause after the crowded bustle.",
+  "point_of_view": "Alice's inner world: a puzzled, slightly prickly child in a hazy, drifting dream, searching for who she is.",
+  "center_of_gravity": "Languid, hazy puzzlement held in a slow suspended drift: the reader lives in the long, stilted, circling conversation rather than the brief alarm or the hopeful close.",
+  "surface_layer": "A solo clarinet in E-flat major sings a slow, reedy, circling line in its warm middle register, with a soft celesta thread floating above. Mood is hazy, puzzled and whimsical.",
+  "undertone_layer": "A single held bassoon note in the low register carries a faint, bent unease beneath the haze, only nuancing the surface with a slightly unresolved colour.",
+  "key": "E-flat major",
+  "tempo_bpm": 60,
+  "valence": 0.0,
+  "arousal": 0.18,
+  "voices": [
+    {
+      "instrument": "solo clarinet",
+      "role": "lead",
+      "motif_of": "hatter",
+      "phrase": "A solo clarinet plays a slow, reedy, circling line in its middle register."
+    },
+    {
+      "instrument": "celesta",
+      "role": "counterline",
+      "motif_of": "alice",
+      "phrase": "A celesta adds sparse, soft, high single notes."
+    },
+    {
+      "instrument": "bassoon",
+      "role": "drone",
+      "motif_of": null,
+      "phrase": "A bassoon holds a low, quiet, unresolved note."
+    }
+  ],
+  "mood_words": [
+    "hazy",
+    "puzzled",
+    "whimsical"
+  ],
+  "energy": "languid and softly hovering",
+  "texture": "Sparse, floating texture",
+  "continuity": {
+    "kept": "The celesta thread for the protagonist, the clarinet as a reedy mid-register voice, and the warm wooden room with soft natural reverb carry over from the previous cue.",
+    "changed": "The pizzicato bustle and tight muted-strings pressure give way to a slow, sustained texture at the bottom of the tempo range, with a low bassoon note as the new undertone and the key moving from D major to E-flat major."
+  },
+  "chapter_exclusions": [
+    "ticking clock",
+    "cartoon sound effects",
+    "xylophone slapstick",
+    "circus calliope",
+    "bells chiming hours"
+  ],
+  "justification": "none",
+  "chapter": 5,
+  "prompt": "Dreamlike instrumental chamber ambient underscore in E-flat major, 60 BPM. A solo clarinet plays a slow, reedy, circling line in its middle register. A celesta adds sparse, soft, high single notes. A bassoon holds a low, quiet, unresolved note. Hazy, puzzled and whimsical, languid and softly hovering. Sparse, floating texture. Steady energy and constant texture from the first second to the last. Intimate, close-mic'd chamber recording in a small wooden room, soft natural reverb, warm analog tape tone.",
+  "negative_prompt": "vocals, singing, voice, choir, lyrics, drums, percussion, beat, intro, outro, fade in, fade out, build-up, crescendo, sudden hits, sound effects, music box cliché, toy piano, circus calliope, carnival organ, oom-pah waltz, harpsichord, cartoon sound effects, xylophone slapstick, ticking clock, tuba, bells chiming hours, children's choir, gothic organ, sleigh bells"
+}

@@ -1,0 +1,553 @@
+{
+  "selection": "The story returns to Scrooge's own thaw, so the main theme carries it. The motifs are the warmth of Christmas, which is refused, seen and finally kept, the shadow of the future that fills the climax, Marley's chained warning, and Tiny Tim as the fragile life at stake. Marley and Tiny Tim are each heard in one chapter only, because they turn the story, and Christmas warmth and the shadow are not characters.",
+  "main_theme": {
+    "meaning": "Scrooge's inner journey from a closed heart to open warmth: a question that climbs, hesitates and finally resolves.",
+    "instrument": "solo cello",
+    "melody": {
+      "character": "A rising stepwise head (long-short-long: 1 2 3) that leaps up to 5 and falls back, answered by a second phrase that climbs higher to 6 before settling on 3.",
+      "chords": [
+        {
+          "degree": 1,
+          "alter": 0,
+          "quality": "diatonic",
+          "bass": 0,
+          "beats": 4.0
+        },
+        {
+          "degree": 3,
+          "alter": 0,
+          "quality": "diatonic",
+          "bass": 0,
+          "beats": 4.0
+        },
+        {
+          "degree": 1,
+          "alter": 0,
+          "quality": "diatonic",
+          "bass": 0,
+          "beats": 4.0
+        },
+        {
+          "degree": 5,
+          "alter": 0,
+          "quality": "diatonic",
+          "bass": 0,
+          "beats": 4.0
+        },
+        {
+          "degree": 1,
+          "alter": 0,
+          "quality": "diatonic",
+          "bass": 0,
+          "beats": 4.0
+        },
+        {
+          "degree": 3,
+          "alter": 0,
+          "quality": "diatonic",
+          "bass": 0,
+          "beats": 4.0
+        },
+        {
+          "degree": 4,
+          "alter": 0,
+          "quality": "diatonic",
+          "bass": 0,
+          "beats": 4.0
+        },
+        {
+          "degree": 1,
+          "alter": 0,
+          "quality": "diatonic",
+          "bass": 0,
+          "beats": 4.0
+        }
+      ],
+      "notes": [
+        {
+          "degree": 1,
+          "octave": 0,
+          "alter": 0,
+          "beats": 1.5
+        },
+        {
+          "degree": 2,
+          "octave": 0,
+          "alter": 0,
+          "beats": 0.5
+        },
+        {
+          "degree": 3,
+          "octave": 0,
+          "alter": 0,
+          "beats": 2.0
+        },
+        {
+          "degree": 5,
+          "octave": 0,
+          "alter": 0,
+          "beats": 3.0
+        },
+        {
+          "degree": 4,
+          "octave": 0,
+          "alter": 0,
+          "beats": 1.0
+        },
+        {
+          "degree": 3,
+          "octave": 0,
+          "alter": 0,
+          "beats": 1.5
+        },
+        {
+          "degree": 2,
+          "octave": 0,
+          "alter": 0,
+          "beats": 0.5
+        },
+        {
+          "degree": 3,
+          "octave": 0,
+          "alter": 0,
+          "beats": 2.0
+        },
+        {
+          "degree": 2,
+          "octave": 0,
+          "alter": 0,
+          "beats": 4.0
+        },
+        {
+          "degree": 1,
+          "octave": 0,
+          "alter": 0,
+          "beats": 1.5
+        },
+        {
+          "degree": 2,
+          "octave": 0,
+          "alter": 0,
+          "beats": 0.5
+        },
+        {
+          "degree": 3,
+          "octave": 0,
+          "alter": 0,
+          "beats": 2.0
+        },
+        {
+          "degree": 5,
+          "octave": 0,
+          "alter": 0,
+          "beats": 2.0
+        },
+        {
+          "degree": 6,
+          "octave": 0,
+          "alter": 0,
+          "beats": 1.0
+        },
+        {
+          "degree": 5,
+          "octave": 0,
+          "alter": 0,
+          "beats": 1.0
+        },
+        {
+          "degree": 4,
+          "octave": 0,
+          "alter": 0,
+          "beats": 2.0
+        },
+        {
+          "degree": 3,
+          "octave": 0,
+          "alter": 0,
+          "beats": 1.0
+        },
+        {
+          "degree": 2,
+          "octave": 0,
+          "alter": 0,
+          "beats": 1.0
+        },
+        {
+          "degree": 2,
+          "octave": 0,
+          "alter": 0,
+          "beats": 2.0
+        },
+        {
+          "degree": 3,
+          "octave": 0,
+          "alter": 0,
+          "beats": 2.0
+        }
+      ]
+    },
+    "evolution": "Dry, low and unaccompanied in the first chapter, with the head broken off and left unanswered. It gains warmth and vibrato in memory, becomes hollow and fragmentary in the darkest chapter, and sings whole in the upper-middle register in the major at the end, with strings, harp and piano around it."
+  },
+  "motifs": [
+    {
+      "id": "christmas_warmth",
+      "name": "The warmth of Christmas",
+      "kind": "idea",
+      "meaning": "The generous, open joy of Christmas that Scrooge first refuses in Fred's invitation, glimpses at Fezziwig's, the Cratchit and Fred tables, and finally keeps himself.",
+      "instrument": "harp",
+      "melody": {
+        "character": "A rolling arpeggio that rises 1-3-5 in a quick short-short-long cell and falls back, then repeats a step higher.",
+        "chords": [
+          {
+            "degree": 1,
+            "alter": 0,
+            "quality": "diatonic",
+            "bass": 0,
+            "beats": 4.0
+          },
+          {
+            "degree": 2,
+            "alter": 0,
+            "quality": "diatonic",
+            "bass": 0,
+            "beats": 4.0
+          }
+        ],
+        "notes": [
+          {
+            "degree": 1,
+            "octave": 0,
+            "alter": 0,
+            "beats": 0.5
+          },
+          {
+            "degree": 3,
+            "octave": 0,
+            "alter": 0,
+            "beats": 0.5
+          },
+          {
+            "degree": 5,
+            "octave": 0,
+            "alter": 0,
+            "beats": 1.0
+          },
+          {
+            "degree": 3,
+            "octave": 0,
+            "alter": 0,
+            "beats": 1.0
+          },
+          {
+            "degree": 1,
+            "octave": 0,
+            "alter": 0,
+            "beats": 1.0
+          },
+          {
+            "degree": 2,
+            "octave": 0,
+            "alter": 0,
+            "beats": 0.5
+          },
+          {
+            "degree": 4,
+            "octave": 0,
+            "alter": 0,
+            "beats": 0.5
+          },
+          {
+            "degree": 6,
+            "octave": 0,
+            "alter": 0,
+            "beats": 1.0
+          },
+          {
+            "degree": 4,
+            "octave": 0,
+            "alter": 0,
+            "beats": 1.0
+          },
+          {
+            "degree": 2,
+            "octave": 0,
+            "alter": 0,
+            "beats": 1.0
+          }
+        ]
+      },
+      "evolution": "Faint and kept at a distance in the cold chapter, as an offer that is refused. It glows in memory, grows broad and abundant in the Present, and returns relaxed and flowing, fully embraced, in the last chapter."
+    },
+    {
+      "id": "tiny_tim",
+      "name": "Tiny Tim",
+      "kind": "character",
+      "meaning": "The fragile, cheerful child whose threatened death turns Scrooge's heart.",
+      "instrument": "felt piano",
+      "melody": {
+        "character": "A narrow, tender turn around 5 in even quarter notes (5 6 5), then a gentle fall through 3 and 4 to rest on 2.",
+        "chords": [
+          {
+            "degree": 1,
+            "alter": 0,
+            "quality": "diatonic",
+            "bass": 0,
+            "beats": 4.0
+          },
+          {
+            "degree": 4,
+            "alter": 0,
+            "quality": "diatonic",
+            "bass": 0,
+            "beats": 4.0
+          },
+          {
+            "degree": 5,
+            "alter": 0,
+            "quality": "diatonic",
+            "bass": 0,
+            "beats": 4.0
+          }
+        ],
+        "notes": [
+          {
+            "degree": 5,
+            "octave": 0,
+            "alter": 0,
+            "beats": 1.0
+          },
+          {
+            "degree": 6,
+            "octave": 0,
+            "alter": 0,
+            "beats": 1.0
+          },
+          {
+            "degree": 5,
+            "octave": 0,
+            "alter": 0,
+            "beats": 2.0
+          },
+          {
+            "degree": 3,
+            "octave": 0,
+            "alter": 0,
+            "beats": 1.0
+          },
+          {
+            "degree": 5,
+            "octave": 0,
+            "alter": 0,
+            "beats": 1.0
+          },
+          {
+            "degree": 4,
+            "octave": 0,
+            "alter": 0,
+            "beats": 2.0
+          },
+          {
+            "degree": 3,
+            "octave": 0,
+            "alter": 0,
+            "beats": 2.0
+          },
+          {
+            "degree": 2,
+            "octave": 0,
+            "alter": 0,
+            "beats": 2.0
+          }
+        ]
+      },
+      "evolution": "A modest sweet figure among the family sounds, tender and a little fragile, with the hint of a vacant chair."
+    },
+    {
+      "id": "jacob_marley",
+      "name": "Marley's chained warning",
+      "kind": "character",
+      "meaning": "The dead partner's heavy, cold warning that opens the story.",
+      "instrument": "solo clarinet",
+      "melody": {
+        "character": "A low, nearly static figure that sags by a half-step: a long low 1, a flattened 2 pressing back to 1, then a long held 5 above, like a dragged chain.",
+        "chords": [
+          {
+            "degree": 1,
+            "alter": 0,
+            "quality": "open_fifth",
+            "bass": 0,
+            "beats": 4.0
+          },
+          {
+            "degree": 1,
+            "alter": 0,
+            "quality": "open_fifth",
+            "bass": 0,
+            "beats": 4.0
+          }
+        ],
+        "notes": [
+          {
+            "degree": 1,
+            "octave": -1,
+            "alter": 0,
+            "beats": 2.0
+          },
+          {
+            "degree": 2,
+            "octave": -1,
+            "alter": -1,
+            "beats": 1.0
+          },
+          {
+            "degree": 1,
+            "octave": -1,
+            "alter": 0,
+            "beats": 1.0
+          },
+          {
+            "degree": 5,
+            "octave": -1,
+            "alter": 0,
+            "beats": 4.0
+          }
+        ]
+      },
+      "evolution": "A heavy, hollow voice in the first chapter, then it recedes completely."
+    },
+    {
+      "id": "shadow_to_come",
+      "name": "The shadow of the future",
+      "kind": "idea",
+      "meaning": "The silent, hooded future that approaches at the end of the Present and fills the climax; it is gone once the future has been changed.",
+      "instrument": "warm synth pad",
+      "melody": {
+        "character": "A low, nearly motionless drone on 3 that is pressed by a lowered second, a dissonant grinding half-step.",
+        "chords": [
+          {
+            "degree": 1,
+            "alter": 0,
+            "quality": "open_fifth",
+            "bass": 0,
+            "beats": 4.0
+          },
+          {
+            "degree": 2,
+            "alter": 0,
+            "quality": "diminished",
+            "bass": 0,
+            "beats": 4.0
+          }
+        ],
+        "notes": [
+          {
+            "degree": 3,
+            "octave": -1,
+            "alter": 0,
+            "beats": 4.0
+          },
+          {
+            "degree": 2,
+            "octave": -1,
+            "alter": -1,
+            "beats": 2.0
+          },
+          {
+            "degree": 2,
+            "octave": -1,
+            "alter": 0,
+            "beats": 2.0
+          }
+        ]
+      },
+      "evolution": "A quiet shadow at the edge of the Present, a deep drone in the climax, and absent once the future has been changed."
+    }
+  ],
+  "chapters": [
+    {
+      "chapter": 1,
+      "uses": [
+        {
+          "melody": "main_theme",
+          "reason": "Scrooge sits closed and alone in his counting-house and chambers.",
+          "direction": "Low, dry and alone, the head stated but never answered, closed and guarded."
+        },
+        {
+          "melody": "jacob_marley",
+          "reason": "Marley's ghost enters in chains and announces the Three Spirits.",
+          "direction": "Heavy, hollow and breathy over a low pad, slow and cold, growing near at the door-knocker and the bells."
+        },
+        {
+          "melody": "christmas_warmth",
+          "reason": "Fred's cheerful visit and invitation are refused.",
+          "direction": "Only a few harp notes, brief and polite, snuffed out by the cold as the offer is rejected."
+        }
+      ]
+    },
+    {
+      "chapter": 2,
+      "uses": [
+        {
+          "melody": "main_theme",
+          "reason": "Scrooge's heart begins to loosen as he watches his younger self, Fan and Belle.",
+          "direction": "Softened and rounder, with vibrato, quoting the head in fragments and thinning to single notes at Belle's parting."
+        },
+        {
+          "melody": "christmas_warmth",
+          "reason": "Fezziwig's Christmas Eve dance is the first warmth Scrooge sees.",
+          "direction": "Light and glowing, a small dance-like lilt over muted strings, a distant echo of what he later keeps."
+        }
+      ]
+    },
+    {
+      "chapter": 3,
+      "uses": [
+        {
+          "melody": "christmas_warmth",
+          "reason": "The Spirit brings the feast, the city's cheer, the Cratchit table and Fred's party.",
+          "direction": "Broad, abundant and rolling, with strings beneath, generous and communal, thinning at the end as the Spirit ages."
+        },
+        {
+          "melody": "tiny_tim",
+          "reason": "Tiny Tim is at the Cratchit table, and the Spirit warns he will die.",
+          "direction": "Tender and unhurried, with an empty pause that leaves a hint of the vacant chair."
+        },
+        {
+          "melody": "shadow_to_come",
+          "reason": "At the end of the chapter the hooded phantom approaches.",
+          "direction": "Barely audible, a low shadow at the edge of the warm sound."
+        }
+      ]
+    },
+    {
+      "chapter": 4,
+      "uses": [
+        {
+          "melody": "shadow_to_come",
+          "reason": "The silent phantom shows Scrooge his unmourned death and grave.",
+          "direction": "A deep, nearly motionless drone with tight muted strings, cold and grinding, filling the whole chapter."
+        },
+        {
+          "melody": "main_theme",
+          "reason": "Scrooge begs to change his fate.",
+          "direction": "Hollow, exposed and trembling in the low cello, only the head, pleading and unresolved, with one thread of hope."
+        }
+      ]
+    },
+    {
+      "chapter": 5,
+      "uses": [
+        {
+          "melody": "main_theme",
+          "reason": "Scrooge wakes transformed and gives his gifts.",
+          "direction": "Sung whole and in the major in the upper-middle register, giddy and then serene, answered fully by strings."
+        },
+        {
+          "melody": "christmas_warmth",
+          "reason": "Scrooge joins Fred's table and keeps Christmas.",
+          "direction": "Relaxed, flowing arpeggios, open and unforced, with a major added sixth."
+        }
+      ]
+    }
+  ]
+}

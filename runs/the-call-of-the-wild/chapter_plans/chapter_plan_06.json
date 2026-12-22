@@ -1,0 +1,53 @@
+{
+  "dramatic_function": "Give the reader the book's emotional heart: a devoted, secure, warm love settling over the score like shelter, with a faint restless pull felt far below.",
+  "point_of_view": "Buck's inner animal world: a body at rest and a heart full of devotion, with a distant instinctive stirring underneath.",
+  "center_of_gravity": "Devoted, secure tenderness: the quiet, total warmth of belonging, held steady with a faint longing far beneath.",
+  "surface_layer": "A solo cello in D major sings full, warm, legato phrases in its middle register, joined by felt piano playing soft, slow notes and gentle open triads. The mood words are tender, warm and devoted.",
+  "undertone_layer": "A single alto flute holds one low, breathy, slowly wavering note far behind, a faint restless pull beneath the warmth.",
+  "key": "D major",
+  "tempo_bpm": 60,
+  "valence": 0.65,
+  "arousal": 0.2,
+  "voices": [
+    {
+      "instrument": "solo cello",
+      "role": "lead",
+      "motif_of": "buck",
+      "phrase": "A solo cello sings full, warm, legato phrases in its middle register."
+    },
+    {
+      "instrument": "felt piano",
+      "role": "counterline",
+      "motif_of": "john_thornton",
+      "phrase": "A felt piano plays soft, slow single notes and gentle open triads with long sustain."
+    },
+    {
+      "instrument": "alto flute",
+      "role": "color",
+      "motif_of": null,
+      "phrase": "An alto flute holds one low, breathy note that wavers softly far behind."
+    }
+  ],
+  "mood_words": [
+    "tender",
+    "warm",
+    "devoted"
+  ],
+  "energy": "quietly glowing and unhurried",
+  "texture": "sparse, warm, gently sustained texture",
+  "continuity": {
+    "kept": "The solo cello as lead, bowed and legato, and the spacious wooden-hall sound with its soft natural reverb.",
+    "changed": "The key opens from C minor to D major and the cello turns round and full-voiced. A felt piano enters as the warm new colour, while the tremolo strings fall away and a low breathy flute replaces the pad as the hidden undertone."
+  },
+  "chapter_exclusions": [
+    "harp",
+    "tremolo",
+    "dissonant clusters",
+    "percussion",
+    "bowed double bass"
+  ],
+  "justification": "Key follows the arc entry's D major, the bible's brief warm light. Tempo of 60 BPM sits low in the range for tender security. Arousal matches the arc's 0.2. The piano enters here as the bible says its motif appears only when this mentor's chapter begins. The harp stays out as the rival's motif has vanished. A faint flute carries the restless pull of the undertone without revealing later events.",
+  "chapter": 6,
+  "prompt": "Instrumental chamber ambient underscore in D major, 60 BPM. A solo cello sings full, warm, legato phrases in its middle register. A felt piano plays soft, slow single notes and gentle open triads with long sustain. An alto flute holds one low, breathy note that wavers softly far behind. Tender, warm and devoted, quietly glowing and unhurried. Sparse, warm, gently sustained texture. Steady energy and constant texture from the first second to the last. Spacious, close-mic'd chamber recording in a large wooden hall, soft natural reverb, warm analog tape tone.",
+  "negative_prompt": "vocals, singing, voice, choir, lyrics, drums, percussion, beat, intro, outro, fade in, fade out, build-up, crescendo, sudden hits, sound effects, sleigh bells, jingle bells, bells, snow, winter, howling, barking, wolf, folk fiddle, banjo, accordion, acoustic guitar, saloon piano, western twang, Celtic, tribal drums, war drums, brass fanfare, epic trailer percussion, harp, tremolo, dissonant clusters, bowed double bass"
+}

@@ -1,0 +1,51 @@
+{
+  "dramatic_function": "Give the reader a fragile, borrowed comfort that slowly gives way to wary unease, felt through the body and senses rather than the events.",
+  "point_of_view": "Buck's inner animal world: body, instinct, the first dim sense that the sheltered life is thin.",
+  "center_of_gravity": "Wary unease beneath a thin layer of remembered warmth, alert and watchful, neither calm nor panicked.",
+  "surface_layer": "A solo cello sings warm, round, legato phrases in its middle register over soft sustained strings, in F major with a hesitant, listening quality.",
+  "undertone_layer": "A very low bowed drone on D sits under the major harmony, so a faint minor shadow shades the warmth without ever stepping forward.",
+  "key": "F major",
+  "tempo_bpm": 66,
+  "valence": 0.1,
+  "arousal": 0.3,
+  "voices": [
+    {
+      "instrument": "solo cello",
+      "role": "lead",
+      "motif_of": "buck",
+      "phrase": "A solo cello plays warm, legato phrases in its middle register, pausing hesitantly."
+    },
+    {
+      "instrument": "muted strings",
+      "role": "pad",
+      "motif_of": null,
+      "phrase": "Muted strings hold soft sustained chords with an occasional borrowed minor chord."
+    },
+    {
+      "instrument": "bowed double bass",
+      "role": "drone",
+      "motif_of": null,
+      "phrase": "A bowed double bass holds a very low, slow drone."
+    }
+  ],
+  "mood_words": [
+    "wary",
+    "tender",
+    "uneasy"
+  ],
+  "energy": "quietly uneasy and unhurried",
+  "texture": "sparse, softly layered texture",
+  "continuity": {
+    "kept": "Nothing yet; this first cue establishes the solo cello and the spacious wooden-hall sound that the score will carry forward.",
+    "changed": "Nothing to change; this is the opening cue."
+  },
+  "chapter_exclusions": [
+    "harp",
+    "bright arpeggios",
+    "percussion"
+  ],
+  "justification": "none",
+  "chapter": 1,
+  "prompt": "Instrumental chamber ambient underscore in F major, 66 BPM. A solo cello plays warm, legato phrases in its middle register, pausing hesitantly. Muted strings hold soft sustained chords with an occasional borrowed minor chord. A bowed double bass holds a very low, slow drone. Wary, tender and uneasy, quietly uneasy and unhurried. Sparse, softly layered texture. Steady energy and constant texture from the first second to the last. Spacious, close-mic'd chamber recording in a large wooden hall, soft natural reverb, warm analog tape tone.",
+  "negative_prompt": "vocals, singing, voice, choir, lyrics, drums, percussion, beat, intro, outro, fade in, fade out, build-up, crescendo, sudden hits, sound effects, sleigh bells, jingle bells, bells, snow, winter, howling, barking, wolf, folk fiddle, banjo, accordion, acoustic guitar, saloon piano, western twang, Celtic, tribal drums, war drums, brass fanfare, epic trailer percussion, harp, bright arpeggios"
+}

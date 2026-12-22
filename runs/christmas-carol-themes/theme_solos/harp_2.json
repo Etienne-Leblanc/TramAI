@@ -1,0 +1,120 @@
+{
+  "instrument": "harp",
+  "prompt": "TrackType: Instrument, a solo harp playing a slow, expressive melody, unaccompanied, natural acoustic tone, close-mic'd in a warm wooden room, soft natural reverb",
+  "noise": 0.64,
+  "seed": 43,
+  "duration_s": 170.95,
+  "cost_usd": 0.0417,
+  "takes": [
+    {
+      "passage": "632bfc396280",
+      "chapter": 3,
+      "melody": "christmas_warmth",
+      "part": "lead",
+      "take": 0,
+      "start_s": 0.0,
+      "length_s": 12.972972972972974,
+      "heard": 0.7894736842105263,
+      "harmony": 0.66
+    },
+    {
+      "passage": "283a7301afbd",
+      "chapter": 3,
+      "melody": "tiny_tim",
+      "part": "backing",
+      "take": 0,
+      "start_s": 15.472972972972974,
+      "length_s": 16.216216216216218,
+      "heard": null,
+      "harmony": 0.43
+    },
+    {
+      "passage": "632bfc396280",
+      "chapter": 3,
+      "melody": "christmas_warmth",
+      "part": "lead",
+      "take": 1,
+      "start_s": 34.18918918918919,
+      "length_s": 12.972972972972974,
+      "heard": 0.7894736842105263,
+      "harmony": 0.81
+    },
+    {
+      "passage": "283a7301afbd",
+      "chapter": 3,
+      "melody": "tiny_tim",
+      "part": "backing",
+      "take": 1,
+      "start_s": 49.66216216216217,
+      "length_s": 16.216216216216218,
+      "heard": null,
+      "harmony": 0.46
+    },
+    {
+      "passage": "632bfc396280",
+      "chapter": 3,
+      "melody": "christmas_warmth",
+      "part": "lead",
+      "take": 2,
+      "start_s": 68.37837837837839,
+      "length_s": 12.972972972972974,
+      "heard": 0.8947368421052632,
+      "harmony": 0.84
+    },
+    {
+      "passage": "283a7301afbd",
+      "chapter": 3,
+      "melody": "tiny_tim",
+      "part": "backing",
+      "take": 2,
+      "start_s": 83.85135135135135,
+      "length_s": 16.216216216216218,
+      "heard": null,
+      "harmony": 0.35
+    },
+    {
+      "passage": "632bfc396280",
+      "chapter": 3,
+      "melody": "christmas_warmth",
+      "part": "lead",
+      "take": 3,
+      "start_s": 102.56756756756758,
+      "length_s": 12.972972972972974,
+      "heard": 0.7894736842105263,
+      "harmony": 0.78
+    },
+    {
+      "passage": "283a7301afbd",
+      "chapter": 3,
+      "melody": "tiny_tim",
+      "part": "backing",
+      "take": 3,
+      "start_s": 118.04054054054055,
+      "length_s": 16.216216216216218,
+      "heard": null,
+      "harmony": 0.25
+    },
+    {
+      "passage": "632bfc396280",
+      "chapter": 3,
+      "melody": "christmas_warmth",
+      "part": "lead",
+      "take": 4,
+      "start_s": 136.75675675675677,
+      "length_s": 12.972972972972974,
+      "heard": 0.8947368421052632,
+      "harmony": 0.83
+    },
+    {
+      "passage": "283a7301afbd",
+      "chapter": 3,
+      "melody": "tiny_tim",
+      "part": "backing",
+      "take": 4,
+      "start_s": 152.22972972972974,
+      "length_s": 16.216216216216218,
+      "heard": null,
+      "harmony": 0.42
+    }
+  ]
+}

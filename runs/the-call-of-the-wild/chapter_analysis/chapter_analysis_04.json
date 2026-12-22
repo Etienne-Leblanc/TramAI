@@ -1,0 +1,50 @@
+{
+  "arc_role": "rising action: Buck's mastery is consolidated and the last bonds with his early trail life fall away, deepening the ancestral pull before the story turns to its central relationship",
+  "link_to_previous": "Straight after Buck kills Spitz, he claims the lead-dog place by force of will, then proves himself a master leader on a record run before the team passes to new drivers.",
+  "surface_mood": [
+    "triumphant",
+    "weary",
+    "elegiac"
+  ],
+  "narrative_undertone": "A quiet, primal ache runs beneath the triumph: Buck's dream-visions of the hairy firelit man and the watching eyes suggest an older world pulling at him, and the loss of companions and masters hints that human ties in this land are fragile and fleeting.",
+  "tension": 0.45,
+  "intra_chapter_arc": "Playful defiance and exhilarating speed give way to grinding toil, then to the slow, heartbreaking decline and death of Dave.",
+  "setting": "The Yukon trail from Dawson to Skaguay and back, by day on the trail and by firelit camps at night, in deep winter",
+  "narrative_pace": "brisk and summary-driven at first, then slow and contemplative, ending in a restrained, poignant scene",
+  "characters_present": [
+    {
+      "id": "buck",
+      "importance": 1.0
+    },
+    {
+      "id": "dave",
+      "importance": 0.85
+    },
+    {
+      "id": "francois",
+      "importance": 0.7
+    },
+    {
+      "id": "perrault",
+      "importance": 0.55
+    },
+    {
+      "id": "sol_leks",
+      "importance": 0.5
+    },
+    {
+      "id": "pike",
+      "importance": 0.2
+    },
+    {
+      "id": "joe",
+      "importance": 0.2
+    },
+    {
+      "id": "billee",
+      "importance": 0.2
+    }
+  ],
+  "chapter": 4,
+  "chapter_count": 7
+}

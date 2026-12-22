@@ -1,0 +1,1 @@
+$style in $key, $tempo BPM. $voices $mood $texture Steady energy and constant texture from the first second to the last. $production

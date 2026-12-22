@@ -1,0 +1,17 @@
+{
+  "chapter": 1,
+  "source": "audio/chapter_01.wav",
+  "bpm": 60.0,
+  "detected_bpm": 63.0,
+  "beats_per_bar": 4,
+  "bars": 42,
+  "start_s": 4.0,
+  "duration_s": 168.0,
+  "crossfade_s": 1.5,
+  "trim_end_s": 8.0,
+  "snapped_to_beat": false,
+  "sample_rate": 44100,
+  "channels": 2,
+  "melody_heard": 1.0,
+  "melody_chance": 0.16
+}

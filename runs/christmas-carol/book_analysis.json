@@ -1,0 +1,216 @@
+{
+  "title": "A Christmas Carol in Prose; Being a Ghost Story of Christmas",
+  "author": "Charles Dickens",
+  "genre": "ghost story, moral fable",
+  "era": "London, 1840s (Victorian era), Christmas Eve to Christmas Day and the day after",
+  "settings": [
+    "Scrooge and Marley's counting-house",
+    "Scrooge's chambers",
+    "Scrooge's boyhood school and countryside",
+    "Fezziwig's warehouse",
+    "The Cratchit home",
+    "Fred's home",
+    "The streets and Exchange of London",
+    "Old Joe's shop",
+    "A churchyard",
+    "A moor, lighthouse and ship"
+  ],
+  "tone": "warm, eerie, humorous, moralizing, ultimately joyful",
+  "global_arc": "The miserly Scrooge, cold and dismissive of Christmas, charity and family, is visited by the ghost of his partner Marley and three Spirits. Past, Present and Future show him his lost love and loneliness, the warmth of the Cratchits and his nephew, and finally his own unmourned death and Tiny Tim's. Terrified and remorseful, he wakes on Christmas morning transformed, and gives generously and joyfully to those he once scorned.",
+  "characters": [
+    {
+      "id": "ebenezer_scrooge",
+      "name": "Ebenezer Scrooge",
+      "aliases": [
+        "Scrooge",
+        "Mr. Scrooge",
+        "Ebenezer"
+      ],
+      "role": "protagonist",
+      "description": "A miserly, solitary old moneylender who is shown his past, present and possible future and is reborn as a generous, Christmas-keeping man."
+    },
+    {
+      "id": "jacob_marley",
+      "name": "Jacob Marley",
+      "aliases": [
+        "Marley",
+        "Marley's Ghost",
+        "the ghost of Marley"
+      ],
+      "role": "mentor",
+      "description": "Scrooge's dead partner, who returns in heavy chains to warn him and announce the three Spirits."
+    },
+    {
+      "id": "ghost_of_christmas_past",
+      "name": "Ghost of Christmas Past",
+      "aliases": [
+        "the first of the Three Spirits",
+        "the Spirit",
+        "the Ghost"
+      ],
+      "role": "mentor",
+      "description": "A strange childlike, light-emitting Spirit who shows Scrooge his lonely boyhood, apprenticeship and lost love."
+    },
+    {
+      "id": "ghost_of_christmas_present",
+      "name": "Ghost of Christmas Present",
+      "aliases": [
+        "the second of the Three Spirits",
+        "the Spirit",
+        "the Ghost"
+      ],
+      "role": "mentor",
+      "description": "A jolly giant in a holly wreath who shows Scrooge the generous joy of Christmas among the poor and in Fred's home, and reveals Ignorance and Want."
+    },
+    {
+      "id": "ghost_of_christmas_yet_to_come",
+      "name": "Ghost of Christmas Yet To Come",
+      "aliases": [
+        "the last of the Spirits",
+        "the Phantom",
+        "the hooded phantom",
+        "the Spirit"
+      ],
+      "role": "mentor",
+      "description": "A silent, hooded phantom who shows Scrooge his unmourned death and the grief over Tiny Tim, driving him to repent."
+    },
+    {
+      "id": "bob_cratchit",
+      "name": "Bob Cratchit",
+      "aliases": [
+        "Cratchit",
+        "Bob",
+        "the clerk"
+      ],
+      "role": "supporting",
+      "description": "Scrooge's poor, patient, kind clerk and devoted father, whose family becomes the beneficiary of Scrooge's change."
+    },
+    {
+      "id": "tiny_tim",
+      "name": "Tiny Tim",
+      "aliases": [
+        "Tim"
+      ],
+      "role": "supporting",
+      "description": "Bob Cratchit's frail, cheerful youngest son, whose threatened death moves Scrooge deeply."
+    },
+    {
+      "id": "fred",
+      "name": "Fred",
+      "aliases": [
+        "Scrooge's nephew",
+        "the nephew"
+      ],
+      "role": "supporting",
+      "description": "Scrooge's good-humoured nephew, who keeps inviting his uncle to Christmas dinner and welcomes him in the end."
+    },
+    {
+      "id": "mrs_cratchit",
+      "name": "Mrs. Cratchit",
+      "aliases": [
+        "Mrs. Cratchit"
+      ],
+      "role": "supporting",
+      "description": "Bob's wife, who holds the Cratchit family together at the modest Christmas dinner and in mourning."
+    },
+    {
+      "id": "belle",
+      "name": "Belle",
+      "aliases": [
+        "the fiancée",
+        "Scrooge's fiancée"
+      ],
+      "role": "supporting",
+      "description": "Scrooge's former fiancée, who releases him because his love of gain has replaced his love for her."
+    },
+    {
+      "id": "fezziwig",
+      "name": "Fezziwig",
+      "aliases": [
+        "old Fezziwig",
+        "Mr. Fezziwig"
+      ],
+      "role": "supporting",
+      "description": "Scrooge's jovial former master, whose generous Christmas Eve party shows the power of kindness."
+    },
+    {
+      "id": "fan",
+      "name": "Fan",
+      "aliases": [
+        "little Fan",
+        "Scrooge's sister"
+      ],
+      "role": "minor",
+      "description": "Scrooge's loving little sister, who comes to bring him home from school and is Fred's mother."
+    },
+    {
+      "id": "mrs_dilber",
+      "name": "Mrs. Dilber",
+      "aliases": [
+        "the laundress",
+        "the charwoman"
+      ],
+      "role": "minor",
+      "description": "A charwoman who sells the dead man's belongings, showing how little he is mourned."
+    },
+    {
+      "id": "old_joe",
+      "name": "Old Joe",
+      "aliases": [
+        "Joe"
+      ],
+      "role": "minor",
+      "description": "The squalid shopkeeper who buys the stolen possessions of the dead man."
+    },
+    {
+      "id": "mrs_fezziwig",
+      "name": "Mrs. Fezziwig",
+      "aliases": [],
+      "role": "minor",
+      "description": "Fezziwig's cheerful wife, who joins the dance at the Christmas Eve ball."
+    },
+    {
+      "id": "dick_wilkins",
+      "name": "Dick Wilkins",
+      "aliases": [
+        "Dick"
+      ],
+      "role": "minor",
+      "description": "Scrooge's fellow apprentice at Fezziwig's."
+    },
+    {
+      "id": "martha_cratchit",
+      "name": "Martha Cratchit",
+      "aliases": [
+        "Martha"
+      ],
+      "role": "minor",
+      "description": "The Cratchits' eldest daughter, who surprises the family by arriving home for Christmas."
+    },
+    {
+      "id": "peter_cratchit",
+      "name": "Peter Cratchit",
+      "aliases": [
+        "Peter"
+      ],
+      "role": "minor",
+      "description": "The Cratchits' eldest son, present at the dinner and in the family's mourning."
+    },
+    {
+      "id": "belinda_cratchit",
+      "name": "Belinda Cratchit",
+      "aliases": [
+        "Belinda"
+      ],
+      "role": "minor",
+      "description": "A Cratchit daughter who helps at the family's Christmas dinner."
+    },
+    {
+      "id": "topper",
+      "name": "Topper",
+      "aliases": [],
+      "role": "minor",
+      "description": "A guest at Fred's party who takes part in the games."
+    }
+  ]
+}

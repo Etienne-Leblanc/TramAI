@@ -1,0 +1,59 @@
+{
+  "dramatic_function": "Release the reader into bright, grateful, open joy: relief and renewal that begins giddy and settles into a warm, serene resolution in the major home key.",
+  "point_of_view": "Scrooge's inner world, now open, grateful and light.",
+  "center_of_gravity": "Warm, grateful, gently joyful elation, buoyant but unhurried, the state the reader lives in for most of the chapter.",
+  "surface_layer": "A solo cello sings in the upper register in D major, round and legato with warm vibrato, over flowing harp arpeggios and soft strings. Joyful, bright and open.",
+  "undertone_layer": "A faint celesta sparkle high above the ensemble, a few soft single notes with long decay, adds a trace of tender gratitude and fragile preciousness.",
+  "key": "D major",
+  "tempo_bpm": 76,
+  "valence": 0.9,
+  "arousal": 0.42,
+  "voices": [
+    {
+      "instrument": "solo cello",
+      "role": "lead",
+      "motif_of": "ebenezer_scrooge",
+      "phrase": "A solo cello sings a warm, rounded melody in its upper register."
+    },
+    {
+      "instrument": "harp",
+      "role": "counterline",
+      "motif_of": "ghost_of_christmas_present",
+      "phrase": "A harp plays flowing, relaxed arpeggios in the middle register."
+    },
+    {
+      "instrument": "muted strings",
+      "role": "pad",
+      "motif_of": null,
+      "phrase": "Soft strings sustain bright major chords."
+    },
+    {
+      "instrument": "celesta",
+      "role": "color",
+      "motif_of": "ghost_of_christmas_past",
+      "phrase": "A celesta adds a few faint, glassy high notes."
+    }
+  ],
+  "mood_words": [
+    "joyful",
+    "grateful",
+    "warm"
+  ],
+  "energy": "lightly buoyant",
+  "texture": "Open, flowing texture",
+  "continuity": {
+    "kept": "The solo cello remains the protagonist's voice, the felt-piano tenderness lives on in the soft sparse color, and the same close wooden room with tape-warmed reverb holds the sound.",
+    "changed": "The dark G minor, deep drone and tight dissonances give way to D major, with the cello now singing high and round beside flowing harp arpeggios, and a faint celesta sparkle replaces the fragile piano."
+  },
+  "chapter_exclusions": [
+    "deep drone",
+    "dissonant clusters",
+    "tremolo",
+    "sleigh-bell sparkle",
+    "dance rhythms"
+  ],
+  "justification": "Tempo is set to 76 BPM, near the upper range but unhurried, and arousal to 0.42, just under the arc's 0.45, so the joy stays soft and steady for a loop. The giddy opening and the serene close are merged into one grateful, buoyant state. Voice phrases are shortened so the assembled prompt stays within about 82 words. The warm synth pad is left out because the strings carry the pad role.",
+  "chapter": 5,
+  "prompt": "Instrumental chamber ambient underscore in D major, 76 BPM. A solo cello sings a warm, rounded melody in its upper register. A harp plays flowing, relaxed arpeggios in the middle register. Soft strings sustain bright major chords. A celesta adds a few faint, glassy high notes. Joyful, grateful and warm, lightly buoyant. Open, flowing texture. Steady energy and constant texture from the first second to the last. Intimate, close-mic'd chamber recording in a warm wooden room, soft natural reverb, gentle analog tape tone.",
+  "negative_prompt": "vocals, singing, voice, choir, lyrics, drums, percussion, beat, intro, outro, fade in, fade out, build-up, crescendo, sudden hits, sound effects, sleigh bells, jingle bells, Christmas carols, church organ, harpsichord, brass fanfare, waltz, music box, bagpipes, tubular bells, electric guitar, dramatic orchestral hits, deep drone, dissonant clusters, tremolo, sleigh-bell sparkle, dance rhythms"
+}

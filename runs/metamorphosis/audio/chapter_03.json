@@ -1,0 +1,12 @@
+{
+  "chapter": 3,
+  "prompt": "Instrumental chamber ambient underscore in B-flat minor, 60 BPM. A solo violin sings long, thin, clear high notes. A bass clarinet breathes a faint, airy low tone. A solo cello plays slow, steady, blunt low pulses. A warm synth pad holds pale, hollow open fifths. Melancholy, desolate and hollow, quietly weary. Slow, sparse, cool texture. Steady energy and constant texture from the first second to the last. Intimate, close-mic'd chamber recording in a small padded room, soft short reverb, warm analog tape tone.",
+  "negative_prompt": "vocals, singing, voice, choir, lyrics, drums, percussion, beat, intro, outro, fade in, fade out, build-up, crescendo, sudden hits, sound effects, insect buzzing, screeching strings, horror stingers, circus music, waltz, accordion, harpsichord, brass fanfare, vocal pads, cheerful pizzicato, loud climaxes, lush warm major harmony, fast ostinato",
+  "requested_bpm": 60,
+  "requested_duration_s": 170.0,
+  "requested_seed": 42,
+  "seed": 42,
+  "model": "stable-audio-3-medium",
+  "generation_time_s": 10.078000000001339,
+  "cost_usd": 0.0376
+}

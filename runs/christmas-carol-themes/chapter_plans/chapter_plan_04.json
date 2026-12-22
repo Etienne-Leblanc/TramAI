@@ -1,0 +1,58 @@
+{
+  "dramatic_function": "Hold the heaviest dread and desperate stillness of a deep shadowed world, with one fragile thread of hope still audible.",
+  "point_of_view": "Scrooge's frightened, pleading inner world, closed and exposed in the dark.",
+  "center_of_gravity": "Heavy, hushed dread with a trembling, pleading edge, the state the reader lives in for most of the chapter.",
+  "surface_layer": "A hollow solo cello leads in G minor with long exposed bow strokes and a faint tremor in the low register, over a deep drone and muted strings in tight, dissonant intervals. Bleak, ominous and slow.",
+  "undertone_layer": "A few fragile felt piano notes high in the register, spaced far apart, carry a thin thread of pleading hope above the dark.",
+  "key": "G minor",
+  "tempo_bpm": 58,
+  "valence": -0.85,
+  "arousal": 0.6,
+  "voices": [
+    {
+      "instrument": "solo cello",
+      "role": "lead",
+      "motif_of": "ebenezer_scrooge",
+      "phrase": "A solo cello plays hollow, trembling long notes, low register."
+    },
+    {
+      "instrument": "warm synth pad",
+      "role": "drone",
+      "motif_of": "ghost_of_christmas_yet_to_come",
+      "phrase": "A warm synth pad holds a deep, dark drone."
+    },
+    {
+      "instrument": "muted strings",
+      "role": "pad",
+      "motif_of": null,
+      "phrase": "Muted strings sustain tight dissonant intervals, slow tremolo."
+    },
+    {
+      "instrument": "felt piano",
+      "role": "color",
+      "motif_of": null,
+      "phrase": "A felt piano adds a few fragile high notes."
+    }
+  ],
+  "mood_words": [
+    "bleak",
+    "ominous",
+    "fragile"
+  ],
+  "energy": "quietly tense",
+  "texture": "dark, dense, low texture",
+  "continuity": {
+    "kept": "The solo cello remains the protagonist's voice, and the felt piano stays as a sparse, tender color, in the same close wooden room with soft tape-warmed reverb.",
+    "changed": "The harp's glow and the major key give way to G minor, a deep drone and tight muted strings. The cello turns hollow and exposed with a faint tremor, and the piano thins to a few fragile notes."
+  },
+  "chapter_exclusions": [
+    "harp arpeggios",
+    "bright celesta",
+    "sudden loud accents",
+    "dance rhythms"
+  ],
+  "justification": "Arousal is set to 0.6, below the arc's 0.7, and tempo to 58 BPM, the bible's lowest, so the dread comes from dissonance and the low drone, which suits a steady loop. Voice phrases are shortened to keep the assembled prompt under the length limit. The cold disgust, the grief and the terror at the graveside are left out because a loop holds one state.",
+  "chapter": 4,
+  "prompt": "Instrumental chamber ambient underscore in G minor, 58 BPM. A solo cello plays hollow, trembling long notes, low register. A warm synth pad holds a deep, dark drone. Muted strings sustain tight dissonant intervals, slow tremolo. A felt piano adds a few fragile high notes. Bleak, ominous and fragile, quietly tense. Dark, dense, low texture. Steady energy and constant texture from the first second to the last. Intimate, close-mic'd chamber recording in a warm wooden room, soft natural reverb, gentle analog tape tone.",
+  "negative_prompt": "vocals, singing, voice, choir, lyrics, drums, percussion, beat, intro, outro, fade in, fade out, build-up, crescendo, sudden hits, sound effects, sleigh bells, jingle bells, Christmas carols, church organ, harpsichord, brass fanfare, waltz, music box, bagpipes, tubular bells, electric guitar, dramatic orchestral hits, harp arpeggios, bright celesta, sudden loud accents, dance rhythms"
+}

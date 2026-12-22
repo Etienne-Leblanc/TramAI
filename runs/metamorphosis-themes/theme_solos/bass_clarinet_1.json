@@ -1,0 +1,76 @@
+{
+  "instrument": "bass clarinet",
+  "prompt": "TrackType: Instrument, a solo bass clarinet playing a slow, expressive melody, unaccompanied, natural acoustic tone, close-mic'd in a warm wooden room, soft natural reverb",
+  "noise": 0.64,
+  "seed": 42,
+  "duration_s": 148.94,
+  "cost_usd": 0.0417,
+  "takes": [
+    {
+      "passage": "1c92304e5692",
+      "chapter": 1,
+      "melody": "main_theme",
+      "part": "lead",
+      "take": 0,
+      "start_s": 0.0,
+      "length_s": 16.0,
+      "heard": 1.0,
+      "harmony": 0.85
+    },
+    {
+      "passage": "3b9eff0cd6ac",
+      "chapter": 2,
+      "melody": "main_theme",
+      "part": "lead",
+      "take": 0,
+      "start_s": 18.5,
+      "length_s": 30.967741935483872,
+      "heard": 1.0,
+      "harmony": 0.98
+    },
+    {
+      "passage": "c7f6aeb70e24",
+      "chapter": 3,
+      "melody": "main_theme",
+      "part": "lead",
+      "take": 0,
+      "start_s": 51.96774193548387,
+      "length_s": 20.0,
+      "heard": 1.0,
+      "harmony": 0.46
+    },
+    {
+      "passage": "1c92304e5692",
+      "chapter": 1,
+      "melody": "main_theme",
+      "part": "lead",
+      "take": 1,
+      "start_s": 74.46774193548387,
+      "length_s": 16.0,
+      "heard": 1.0,
+      "harmony": 0.87
+    },
+    {
+      "passage": "3b9eff0cd6ac",
+      "chapter": 2,
+      "melody": "main_theme",
+      "part": "lead",
+      "take": 1,
+      "start_s": 92.96774193548387,
+      "length_s": 30.967741935483872,
+      "heard": 1.0,
+      "harmony": 0.97
+    },
+    {
+      "passage": "c7f6aeb70e24",
+      "chapter": 3,
+      "melody": "main_theme",
+      "part": "lead",
+      "take": 1,
+      "start_s": 126.43548387096774,
+      "length_s": 20.0,
+      "heard": 1.0,
+      "harmony": 0.47
+    }
+  ]
+}

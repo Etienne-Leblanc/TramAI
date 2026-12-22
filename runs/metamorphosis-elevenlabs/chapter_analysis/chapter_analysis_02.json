@@ -1,0 +1,34 @@
+{
+  "arc_role": "rising action",
+  "link_to_previous": "After the violent confinement of Chapter 1, Gregor wakes in his dark room, adapts to his new life as his family hesitantly cares for him, until the furniture-moving episode brings a fresh crisis and injury at his father's hands.",
+  "surface_mood": [
+    "claustrophobic",
+    "anxious",
+    "melancholy"
+  ],
+  "narrative_undertone": "Beneath the dutiful tenderness and Gregor's self-sacrificing humility runs a quiet fragility: the family's care feels provisional and strained, and the lasting wound and growing distance hint that patience and affection are wearing thin.",
+  "tension": 0.7,
+  "intra_chapter_arc": "Quiet, hungry loneliness and fragile routines of care build slowly into panic and chaos during the furniture removal, ending in a violent, painful climax of apples and a mother's plea.",
+  "setting": "Gregor's bedroom and the adjoining living room of the Samsa flat, from one evening through weeks of days and nights",
+  "narrative_pace": "slow and reflective, with long stretches of interior observation, then fast, frantic action in the final third",
+  "characters_present": [
+    {
+      "id": "gregor_samsa",
+      "importance": 1.0
+    },
+    {
+      "id": "grete_samsa",
+      "importance": 0.85
+    },
+    {
+      "id": "mrs_samsa",
+      "importance": 0.6
+    },
+    {
+      "id": "mr_samsa",
+      "importance": 0.55
+    }
+  ],
+  "chapter": 2,
+  "chapter_count": 3
+}

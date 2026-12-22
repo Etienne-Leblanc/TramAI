@@ -1,0 +1,174 @@
+{
+  "reading": "Heavy, hushed dread with a trembling, pleading edge: the drone of the unseen future fills the loop while Scrooge's question rises low and broken, and one raised note leaves a door ajar.",
+  "beats_per_bar": 4,
+  "variations": [
+    {
+      "melody": "shadow_to_come",
+      "state": "The hooded future is fully present, a motionless grinding weight over Scrooge's grave.",
+      "style": "deep motionless drone, grinding half-step",
+      "kept": "The low drone on 3 pressed by the lowered second, falling back to 2, and the open fifth then diminished chords.",
+      "techniques": [
+        "pedal_point",
+        "augmentation",
+        "harmonic_corruption",
+        "change_of_register"
+      ],
+      "instrument": "warm synth pad",
+      "articulation": "legato",
+      "accompaniment": {
+        "pattern": "tremolo",
+        "instrument": "muted strings"
+      },
+      "chords": [
+        {
+          "degree": 1,
+          "alter": 0,
+          "quality": "open_fifth",
+          "bass": 0,
+          "beats": 8.0
+        },
+        {
+          "degree": 2,
+          "alter": 0,
+          "quality": "diminished",
+          "bass": 1,
+          "beats": 8.0
+        }
+      ],
+      "notes": [
+        {
+          "degree": 3,
+          "octave": -1,
+          "alter": 0,
+          "beats": 8.0
+        },
+        {
+          "degree": 2,
+          "octave": -1,
+          "alter": -1,
+          "beats": 4.0
+        },
+        {
+          "degree": 2,
+          "octave": -1,
+          "alter": 0,
+          "beats": 4.0
+        }
+      ]
+    },
+    {
+      "melody": "main_theme",
+      "state": "Scrooge pleads before his own grave; the question climbs, falters and stays unanswered, with one thread of hope.",
+      "style": "hollow, trembling, pleading low recitative",
+      "kept": "The head 1 2 3 with its long-short-long rhythm and the leap up to 5; the hope note is the raised seventh.",
+      "techniques": [
+        "fragmentation",
+        "truncation",
+        "broken_with_rests",
+        "altered_notes",
+        "change_of_register"
+      ],
+      "instrument": "solo cello",
+      "articulation": "tenuto",
+      "accompaniment": {
+        "pattern": "drone",
+        "instrument": "warm synth pad"
+      },
+      "chords": [
+        {
+          "degree": 1,
+          "alter": 0,
+          "quality": "open_fifth",
+          "bass": 0,
+          "beats": 4.0
+        },
+        {
+          "degree": 6,
+          "alter": 0,
+          "quality": "diatonic",
+          "bass": 0,
+          "beats": 4.0
+        },
+        {
+          "degree": 4,
+          "alter": 0,
+          "quality": "minor",
+          "bass": 0,
+          "beats": 4.0
+        },
+        {
+          "degree": 5,
+          "alter": 0,
+          "quality": "dominant_seventh",
+          "bass": 0,
+          "beats": 4.0
+        }
+      ],
+      "notes": [
+        {
+          "degree": 1,
+          "octave": -1,
+          "alter": 0,
+          "beats": 1.5
+        },
+        {
+          "degree": 2,
+          "octave": -1,
+          "alter": 0,
+          "beats": 0.5
+        },
+        {
+          "degree": 3,
+          "octave": -1,
+          "alter": 0,
+          "beats": 2.0
+        },
+        {
+          "degree": 5,
+          "octave": -1,
+          "alter": 0,
+          "beats": 2.0
+        },
+        {
+          "degree": 0,
+          "octave": 0,
+          "alter": 0,
+          "beats": 2.0
+        },
+        {
+          "degree": 1,
+          "octave": -1,
+          "alter": 0,
+          "beats": 1.5
+        },
+        {
+          "degree": 2,
+          "octave": -1,
+          "alter": 0,
+          "beats": 0.5
+        },
+        {
+          "degree": 3,
+          "octave": -1,
+          "alter": 0,
+          "beats": 1.0
+        },
+        {
+          "degree": 0,
+          "octave": 0,
+          "alter": 0,
+          "beats": 1.0
+        },
+        {
+          "degree": 7,
+          "octave": -1,
+          "alter": 1,
+          "beats": 4.0
+        }
+      ]
+    }
+  ],
+  "chapter": 4,
+  "key": "G minor",
+  "tempo_bpm": 58.0
+}

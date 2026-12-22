@@ -1,0 +1,54 @@
+{
+  "dramatic_function": "Suspend the reader in a stuck, circular, faintly melancholy tea-time that goes nowhere, where a looping clarinet turns around itself over a plain plucked pulse while a quiet indignant bewilderment builds.",
+  "point_of_view": "Alice's inner world: a curious child growing indignant and bewildered at a table where nothing moves forward.",
+  "center_of_gravity": "Stuck, circular, faintly melancholy whimsy: gentle and slightly absurd on top, going round and round, held steady as the state the reader lives in for most of the chapter rather than the brisk hopeful ending.",
+  "surface_layer": "A warm solo clarinet in B-flat major circles a looping phrase that keeps returning to its start, over an even, plain pizzicato pulse. Mood is whimsical, wistful and a little weary.",
+  "undertone_layer": "A single low bassoon note is held beneath the loop, with a faint minor colour in its sustain, a quiet shadow of melancholy under the playful circling that only nuances.",
+  "key": "B-flat major",
+  "tempo_bpm": 66,
+  "valence": 0.15,
+  "arousal": 0.28,
+  "voices": [
+    {
+      "instrument": "solo clarinet",
+      "role": "lead",
+      "motif_of": "hatter",
+      "phrase": "A solo clarinet circles a warm, reedy, looping phrase in its middle register."
+    },
+    {
+      "instrument": "pizzicato strings",
+      "role": "pulse",
+      "motif_of": "white_rabbit",
+      "phrase": "Pizzicato strings pluck a soft, even pulse in a middle register."
+    },
+    {
+      "instrument": "bassoon",
+      "role": "drone",
+      "motif_of": null,
+      "phrase": "A bassoon holds one low, soft, sustained note."
+    }
+  ],
+  "mood_words": [
+    "whimsical",
+    "wistful",
+    "weary"
+  ],
+  "energy": "gently circling",
+  "texture": "Sparse, looping texture",
+  "continuity": {
+    "kept": "The warm wooden room with soft natural reverb, the reedy clarinet in the middle register and the plain pizzicato strings carry over from the previous cue.",
+    "changed": "The brisk, crowded minor-key bustle gives way to a slower, steadier B-flat major loop, with the clarinet now leading in a circling phrase and a low bassoon note replacing the floating harp as the undertone."
+  },
+  "chapter_exclusions": [
+    "cartoon sound effects",
+    "xylophone slapstick",
+    "circus calliope",
+    "ticking clock",
+    "bells chiming hours",
+    "drums"
+  ],
+  "justification": "The tempo sits at 66 BPM, slower than the previous cue, to give the stuck, unhurried circling; the key, valence and arousal follow the arc entry, the celesta and harp are left out so the clarinet loop and plain pulse stay clear, and the voice phrases are shortened to keep the prompt near 80 words.",
+  "chapter": 7,
+  "prompt": "Dreamlike instrumental chamber ambient underscore in B-flat major, 66 BPM. A solo clarinet circles a warm, reedy, looping phrase in its middle register. Pizzicato strings pluck a soft, even pulse in a middle register. A bassoon holds one low, soft, sustained note. Whimsical, wistful and weary, gently circling. Sparse, looping texture. Steady energy and constant texture from the first second to the last. Intimate, close-mic'd chamber recording in a small wooden room, soft natural reverb, warm analog tape tone.",
+  "negative_prompt": "vocals, singing, voice, choir, lyrics, drums, percussion, beat, intro, outro, fade in, fade out, build-up, crescendo, sudden hits, sound effects, music box cliché, toy piano, circus calliope, carnival organ, oom-pah waltz, harpsichord, cartoon sound effects, xylophone slapstick, ticking clock, tuba, bells chiming hours, children's choir, gothic organ, sleigh bells"
+}

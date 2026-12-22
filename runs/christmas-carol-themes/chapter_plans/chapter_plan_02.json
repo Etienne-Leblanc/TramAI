@@ -1,0 +1,51 @@
+{
+  "dramatic_function": "Hold a tender, dreamlike nostalgia as the closed heart begins to loosen, wistful and bittersweet, with the cello rounder and warmer than before and the celesta arriving as the memory voice.",
+  "point_of_view": "Scrooge's inner world gazing back, softened by memory and starting to open",
+  "center_of_gravity": "Tender, wistful nostalgia: a veiled warmth looking back, bittersweet rather than joyful",
+  "surface_layer": "A solo cello leads in F major with gentle vibrato and a rounder tone in its low-middle register, while a celesta adds sparse glassy notes over muted strings; nostalgic, wistful and bittersweet, with a simple repeated figure and borrowed minor colour.",
+  "undertone_layer": "A single borrowed minor chord in the muted strings, soft and low beneath the glow, carries a faint ache and fragile hope.",
+  "key": "F major",
+  "tempo_bpm": 66,
+  "valence": 0.15,
+  "arousal": 0.25,
+  "voices": [
+    {
+      "instrument": "solo cello",
+      "role": "lead",
+      "motif_of": "ebenezer_scrooge",
+      "phrase": "A solo cello sings slow, rounded phrases with gentle vibrato in its low-middle register."
+    },
+    {
+      "instrument": "celesta",
+      "role": "counterline",
+      "motif_of": "ghost_of_christmas_past",
+      "phrase": "A celesta plays high, glassy, sparse notes with long decay, repeating a simple figure."
+    },
+    {
+      "instrument": "muted strings",
+      "role": "pad",
+      "motif_of": null,
+      "phrase": "Muted strings hold soft sustained chords with an occasional borrowed minor colour."
+    }
+  ],
+  "mood_words": [
+    "nostalgic",
+    "wistful",
+    "tender"
+  ],
+  "energy": "softly unhurried",
+  "texture": "sparse, floating, veiled texture",
+  "continuity": {
+    "kept": "The solo cello remains the protagonist's voice, in the same close wooden room with soft tape-warmed reverb and an unhurried pace.",
+    "changed": "The cello moves from dry and isolated to rounded with vibrato, and the mode turns from D minor to F major as celesta and muted strings join it."
+  },
+  "chapter_exclusions": [
+    "tremolo swells",
+    "sudden loud accents",
+    "festive dance rhythms"
+  ],
+  "justification": "Tempo lifted slightly from 60 to 66 BPM to give a gentle, dreamlike lilt of memory; otherwise follows the bible's arc entry.",
+  "chapter": 2,
+  "prompt": "Instrumental chamber ambient underscore in F major, 66 BPM. A solo cello sings slow, rounded phrases with gentle vibrato in its low-middle register. A celesta plays high, glassy, sparse notes with long decay, repeating a simple figure. Muted strings hold soft sustained chords with an occasional borrowed minor colour. Nostalgic, wistful and tender, softly unhurried. Sparse, floating, veiled texture. Steady energy and constant texture from the first second to the last. Intimate, close-mic'd chamber recording in a warm wooden room, soft natural reverb, gentle analog tape tone.",
+  "negative_prompt": "vocals, singing, voice, choir, lyrics, drums, percussion, beat, intro, outro, fade in, fade out, build-up, crescendo, sudden hits, sound effects, sleigh bells, jingle bells, Christmas carols, church organ, harpsichord, brass fanfare, waltz, music box, bagpipes, tubular bells, electric guitar, dramatic orchestral hits, tremolo swells, sudden loud accents, festive dance rhythms"
+}

@@ -1,0 +1,53 @@
+{
+  "dramatic_function": "Hold a heavy, drained stillness in which grief, dread and a faint false tenderness hang together in one dark, hollow space, with no release and no comfort.",
+  "point_of_view": "Marlow's numbed inner world, remembered at night: a hushed, emptied voice looking back from a long way off.",
+  "center_of_gravity": "Heavy, desolate numbness, a hollow suspended grief that the reader lives in for most of the chapter.",
+  "surface_layer": "A solo cello leads thin and hollow, high on the string in D Aeolian, over a heavy bass clarinet drone, rendering a mournful, desolate, drained stillness.",
+  "undertone_layer": "A felt piano places sparse, soft single notes whose faint major third over the minor pedal makes a hollow major-minor ambiguity, a pale tender colour that sounds slightly false.",
+  "key": "D minor",
+  "tempo_bpm": 58,
+  "valence": -0.8,
+  "arousal": 0.65,
+  "voices": [
+    {
+      "instrument": "solo cello",
+      "role": "lead",
+      "motif_of": "marlow",
+      "phrase": "A solo cello plays thin, hollow phrases high on the string."
+    },
+    {
+      "instrument": "bass clarinet",
+      "role": "drone",
+      "motif_of": "kurtz",
+      "phrase": "A bass clarinet sustains a deep, breathy drone."
+    },
+    {
+      "instrument": "felt piano",
+      "role": "color",
+      "motif_of": null,
+      "phrase": "A felt piano plays sparse, soft single notes."
+    }
+  ],
+  "mood_words": [
+    "desolate",
+    "mournful",
+    "ominous"
+  ],
+  "energy": "quietly heavy",
+  "texture": "Dark, hollow, slowly swaying texture.",
+  "continuity": {
+    "kept": "The solo cello as lead, the large dim reverberant space, the warm tape tone and the bass clarinet's deep breath.",
+    "changed": "The cello moves from the dry low register to a thin, hollow high one, and the muted strings' cold tremolo gives way to sparse felt piano notes, returning the harmony to D minor with a hollow major-minor ambiguity."
+  },
+  "chapter_exclusions": [
+    "percussion",
+    "bright bells",
+    "sudden hits",
+    "fast arpeggios",
+    "melodic resolution"
+  ],
+  "justification": "none",
+  "chapter": 3,
+  "prompt": "Instrumental dark chamber ambient underscore in D minor, 58 BPM. A solo cello plays thin, hollow phrases high on the string. A bass clarinet sustains a deep, breathy drone. A felt piano plays sparse, soft single notes. Desolate, mournful and ominous, quietly heavy. Dark, hollow, slowly swaying texture. Steady energy and constant texture from the first second to the last. Intimate chamber recording in a large dim stone hall, soft long natural reverb, warm analog tape tone, close and hushed.",
+  "negative_prompt": "vocals, singing, voice, choir, lyrics, drums, percussion, beat, intro, outro, fade in, fade out, build-up, crescendo, sudden hits, sound effects, tribal drums, African percussion, djembe, world music chants, jungle ambience, bird calls, sea shanty, accordion, brass fanfare, military snare, orchestral hits, vocal pads, bagpipes, pirate, bright bells, fast arpeggios, melodic resolution"
+}

@@ -1,0 +1,58 @@
+{
+  "dramatic_function": "Give the reader generous, abundant, communal warmth that glows and rolls forward, with a quiet fragility underneath, as the closed heart watches it with growing feeling.",
+  "point_of_view": "Scrooge's inner world opening, watching warmth that is not yet his and feeling it with growing tenderness",
+  "center_of_gravity": "Generous, glowing communal warmth, joyful but gentle, with a thin edge of tenderness that keeps it from being carefree",
+  "surface_layer": "A harp leads in B-flat major with rolling middle-register arpeggios and added sixths, while a solo cello sings warmly in its upper-middle register over muted strings; warm, joyful and tender at an easy, unhurried lilt.",
+  "undertone_layer": "A few sparse, fragile felt piano notes high in the register carry a quiet poignancy beneath the glow.",
+  "key": "B-flat major",
+  "tempo_bpm": 74,
+  "valence": 0.6,
+  "arousal": 0.35,
+  "voices": [
+    {
+      "instrument": "harp",
+      "role": "lead",
+      "motif_of": "ghost_of_christmas_present",
+      "phrase": "A harp plays full, rolling arpeggios in its middle register."
+    },
+    {
+      "instrument": "solo cello",
+      "role": "counterline",
+      "motif_of": "ebenezer_scrooge",
+      "phrase": "A solo cello sings warm legato phrases in its upper-middle register."
+    },
+    {
+      "instrument": "muted strings",
+      "role": "pad",
+      "motif_of": null,
+      "phrase": "Muted strings hold soft, wide chords with added sixths."
+    },
+    {
+      "instrument": "felt piano",
+      "role": "color",
+      "motif_of": null,
+      "phrase": "A felt piano adds sparse, tender high notes."
+    }
+  ],
+  "mood_words": [
+    "warm",
+    "joyful",
+    "tender"
+  ],
+  "energy": "gently unhurried",
+  "texture": "full, glowing texture",
+  "continuity": {
+    "kept": "The solo cello stays as the protagonist's voice over muted strings, in the same close wooden room with soft tape-warmed reverb.",
+    "changed": "The harp takes the lead with open rolling arpeggios, the cello lifts from low-middle to upper-middle and the key brightens to B-flat major, while a sparse felt piano adds a hint of fragility."
+  },
+  "chapter_exclusions": [
+    "dance rhythms",
+    "tremolo swells",
+    "sudden loud accents",
+    "percussive strumming"
+  ],
+  "justification": "Tempo set at 74 BPM, in the upper part of the bible's range, for a flowing, abundant lilt; phrases shortened so the assembled prompt stays within the length limit. The darker close of the chapter is left out because a loop holds one state.",
+  "chapter": 3,
+  "prompt": "Instrumental chamber ambient underscore in B-flat major, 74 BPM. A harp plays full, rolling arpeggios in its middle register. A solo cello sings warm legato phrases in its upper-middle register. Muted strings hold soft, wide chords with added sixths. A felt piano adds sparse, tender high notes. Warm, joyful and tender, gently unhurried. Full, glowing texture. Steady energy and constant texture from the first second to the last. Intimate, close-mic'd chamber recording in a warm wooden room, soft natural reverb, gentle analog tape tone.",
+  "negative_prompt": "vocals, singing, voice, choir, lyrics, drums, percussion, beat, intro, outro, fade in, fade out, build-up, crescendo, sudden hits, sound effects, sleigh bells, jingle bells, Christmas carols, church organ, harpsichord, brass fanfare, waltz, music box, bagpipes, tubular bells, electric guitar, dramatic orchestral hits, dance rhythms, tremolo swells, sudden loud accents, percussive strumming"
+}

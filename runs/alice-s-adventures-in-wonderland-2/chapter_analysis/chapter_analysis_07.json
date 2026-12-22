@@ -1,0 +1,34 @@
+{
+  "arc_role": "rising action: a frustrating social set-piece, ending with Alice finding a way back to the garden",
+  "link_to_previous": "Following the Cheshire Cat's directions, Alice reaches the March Hare's house and joins the tea-party she was warned about.",
+  "surface_mood": [
+    "whimsical",
+    "exasperating",
+    "absurd"
+  ],
+  "narrative_undertone": "Beneath the playful nonsense lies a stuck, circular, faintly melancholy quality, with a hint of menace in the Hatter's mournful talk of the Queen's wrath and a hopeful brightness at the close as the garden opens up.",
+  "tension": 0.3,
+  "intra_chapter_arc": "Alice's indignant curiosity turns to bewilderment and disgust at the rudeness, then relief and quiet triumph as she finds the door and reaches the garden.",
+  "setting": "A table under a tree outside the March Hare's house, then the wood, the tree-door and the long hall; endless six o'clock tea-time",
+  "narrative_pace": "slow, dialogue-driven, circular, with a brisk, hopeful ending",
+  "characters_present": [
+    {
+      "id": "alice",
+      "importance": 1.0
+    },
+    {
+      "id": "hatter",
+      "importance": 0.9
+    },
+    {
+      "id": "march_hare",
+      "importance": 0.8
+    },
+    {
+      "id": "dormouse",
+      "importance": 0.7
+    }
+  ],
+  "chapter": 7,
+  "chapter_count": 12
+}

@@ -1,0 +1,62 @@
+{
+  "arc_role": "rising action culminating in the first major climax: Buck's rivalry with Spitz ends in the duel that makes him the dominant beast",
+  "link_to_previous": "Having shed his civilized habits and heard the first stirrings of the wild at Lake Bennett, Buck now carries the trail onward, his hidden strength growing until it breaks out against Spitz.",
+  "surface_mood": [
+    "savage",
+    "tense",
+    "exultant"
+  ],
+  "narrative_undertone": "A hard, ancestral pulse runs beneath the triumph: the victory feels like a threshold crossed, with the old wild song drawing Buck further from the soft world he came from, and a lingering sense that mastery has a cost.",
+  "tension": 0.9,
+  "intra_chapter_arc": "From simmering rivalry and desperate trail hardships, through raids, madness and open mutiny, to the ecstatic rabbit chase and the silent, deadly duel that ends in Spitz's defeat.",
+  "setting": "The Yukon trail from Lake Le Barge through Thirty Mile River, Pelly, and Dawson, then back toward Dyea; the final fight at night under the moon near the Tahkeena",
+  "narrative_pace": "fast, action-driven, with a brief reflective passage in Dawson and a slow, ritual build-up to the final duel",
+  "characters_present": [
+    {
+      "id": "buck",
+      "importance": 1.0
+    },
+    {
+      "id": "spitz",
+      "importance": 0.95
+    },
+    {
+      "id": "francois",
+      "importance": 0.7
+    },
+    {
+      "id": "perrault",
+      "importance": 0.6
+    },
+    {
+      "id": "dave",
+      "importance": 0.35
+    },
+    {
+      "id": "sol_leks",
+      "importance": 0.3
+    },
+    {
+      "id": "pike",
+      "importance": 0.35
+    },
+    {
+      "id": "dub",
+      "importance": 0.3
+    },
+    {
+      "id": "joe",
+      "importance": 0.3
+    },
+    {
+      "id": "billee",
+      "importance": 0.3
+    },
+    {
+      "id": "dolly",
+      "importance": 0.35
+    }
+  ],
+  "chapter": 3,
+  "chapter_count": 7
+}

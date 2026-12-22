@@ -1,0 +1,54 @@
+{
+  "instrument": "felt piano",
+  "prompt": "TrackType: Instrument, a solo felt piano playing slow, hushed chords, nothing else, natural acoustic tone, close-mic'd in a warm wooden room, soft natural reverb",
+  "noise": 0.64,
+  "seed": 42,
+  "duration_s": 149.35,
+  "cost_usd": 0.0417,
+  "takes": [
+    {
+      "passage": "374ab5e0055a",
+      "chapter": 2,
+      "melody": "main_theme",
+      "part": "backing",
+      "take": 0,
+      "start_s": 0.0,
+      "length_s": 34.83870967741936,
+      "heard": null,
+      "harmony": 0.58
+    },
+    {
+      "passage": "374ab5e0055a",
+      "chapter": 2,
+      "melody": "main_theme",
+      "part": "backing",
+      "take": 1,
+      "start_s": 37.33870967741936,
+      "length_s": 34.83870967741936,
+      "heard": null,
+      "harmony": 0.49
+    },
+    {
+      "passage": "374ab5e0055a",
+      "chapter": 2,
+      "melody": "main_theme",
+      "part": "backing",
+      "take": 2,
+      "start_s": 74.67741935483872,
+      "length_s": 34.83870967741936,
+      "heard": null,
+      "harmony": 0.41
+    },
+    {
+      "passage": "374ab5e0055a",
+      "chapter": 2,
+      "melody": "main_theme",
+      "part": "backing",
+      "take": 3,
+      "start_s": 112.01612903225808,
+      "length_s": 34.83870967741936,
+      "heard": null,
+      "harmony": 0.29
+    }
+  ]
+}

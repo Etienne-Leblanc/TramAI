@@ -1,0 +1,49 @@
+{
+  "book_id": "christmas-carol",
+  "source": "data/books/christmas-carol.txt",
+  "title": "A Christmas Carol in Prose; Being a Ghost Story of Christmas",
+  "author": "Charles Dickens",
+  "chapters": [
+    {
+      "number": 1,
+      "heading": "STAVE I:  MARLEY'S GHOST",
+      "title": "MARLEY'S GHOST",
+      "part": null,
+      "word_count": 6414,
+      "file": "chapters/chapter_01.txt"
+    },
+    {
+      "number": 2,
+      "heading": "STAVE II:  THE FIRST OF THE THREE SPIRITS",
+      "title": "THE FIRST OF THE THREE SPIRITS",
+      "part": null,
+      "word_count": 6149,
+      "file": "chapters/chapter_02.txt"
+    },
+    {
+      "number": 3,
+      "heading": "STAVE III:  THE SECOND OF THE THREE SPIRITS",
+      "title": "THE SECOND OF THE THREE SPIRITS",
+      "part": null,
+      "word_count": 8199,
+      "file": "chapters/chapter_03.txt"
+    },
+    {
+      "number": 4,
+      "heading": "STAVE IV:  THE LAST OF THE SPIRITS",
+      "title": "THE LAST OF THE SPIRITS",
+      "part": null,
+      "word_count": 5348,
+      "file": "chapters/chapter_04.txt"
+    },
+    {
+      "number": 5,
+      "heading": "STAVE V:  THE END OF IT",
+      "title": "THE END OF IT",
+      "part": null,
+      "word_count": 2292,
+      "file": "chapters/chapter_05.txt"
+    }
+  ],
+  "warnings": []
+}

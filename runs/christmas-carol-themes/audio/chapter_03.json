@@ -1,0 +1,78 @@
+{
+  "chapter": 3,
+  "prompt": "Instrumental chamber ambient underscore in B-flat major, 74 BPM. A harp plays full, rolling arpeggios in its middle register. A solo cello sings warm legato phrases in its upper-middle register. Muted strings hold soft, wide chords with added sixths. A felt piano adds sparse, tender high notes. Warm, joyful and tender, gently unhurried. Full, glowing texture. Steady energy and constant texture from the first second to the last. Intimate, close-mic'd chamber recording in a warm wooden room, soft natural reverb, gentle analog tape tone.",
+  "negative_prompt": "vocals, singing, voice, choir, lyrics, drums, percussion, beat, intro, outro, fade in, fade out, build-up, crescendo, sudden hits, sound effects, sleigh bells, jingle bells, Christmas carols, church organ, harpsichord, brass fanfare, waltz, music box, bagpipes, tubular bells, electric guitar, dramatic orchestral hits, dance rhythms, tremolo swells, sudden loud accents, percussive strumming",
+  "requested_bpm": 74,
+  "requested_duration_s": 159.45,
+  "requested_seed": 42,
+  "seed": 42,
+  "model": "stable-audio-3-medium",
+  "generation_time_s": 17.31299999996554,
+  "cost_usd": 0.0417,
+  "guide": {
+    "chapter": 3,
+    "beats_per_bar": 4,
+    "bars": 45,
+    "cycles": 3,
+    "start_s": 4.0,
+    "loop_s": 145.94594594594594,
+    "duration_s": 159.45,
+    "lines": [
+      {
+        "melody": "christmas_warmth",
+        "part": "lead",
+        "instrument": "harp",
+        "solo": "harp_2.wav",
+        "take": 2,
+        "heard": 0.8947368421052632,
+        "harmony": 0.84
+      },
+      {
+        "melody": "christmas_warmth",
+        "part": "backing",
+        "instrument": "muted strings",
+        "solo": "muted_strings_1.wav",
+        "take": 0,
+        "heard": null,
+        "harmony": 0.54
+      },
+      {
+        "melody": "tiny_tim",
+        "part": "lead",
+        "instrument": "felt piano",
+        "solo": "felt_piano_1.wav",
+        "take": 8,
+        "heard": 1.0,
+        "harmony": 0.79
+      },
+      {
+        "melody": "tiny_tim",
+        "part": "backing",
+        "instrument": "harp",
+        "solo": "harp_2.wav",
+        "take": 1,
+        "heard": null,
+        "harmony": 0.46
+      },
+      {
+        "melody": "shadow_to_come",
+        "part": "lead",
+        "instrument": "warm synth pad",
+        "solo": null,
+        "take": null,
+        "heard": null,
+        "harmony": null
+      },
+      {
+        "melody": "shadow_to_come",
+        "part": "backing",
+        "instrument": "solo cello",
+        "solo": "solo_cello_1.wav",
+        "take": 0,
+        "heard": null,
+        "harmony": 0.88
+      }
+    ]
+  },
+  "guide_noise": 0.45
+}

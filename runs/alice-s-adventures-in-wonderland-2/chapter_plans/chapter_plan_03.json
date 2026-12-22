@@ -1,0 +1,53 @@
+{
+  "dramatic_function": "Give gentle, bustling absurdity to the damp animals' ritual of running in circles and bickering, settling into a wistful hush that keeps Alice company as she watches the nonsense.",
+  "point_of_view": "Alice's inner world: a curious, slightly amused child watching a muddle of odd grown-up rituals, with a small wistful ache beneath the amusement.",
+  "center_of_gravity": "Whimsical, lightly bustling amusement with a wistful edge: the reader lives in the cheerful muddle of the ritual, tinged with a quiet loneliness.",
+  "surface_layer": "A clarinet-led, light and gently bustling texture in F major carries the whimsy, with dry pizzicato plucks circling evenly beneath a warm, unhurried line. Mood is whimsical, wistful and gentle.",
+  "undertone_layer": "A faint, low muted-strings note with a slightly bent added second sits far beneath the bustle, a thin shadow of arbitrariness that only nuances the surface.",
+  "key": "F major",
+  "tempo_bpm": 76,
+  "valence": 0.35,
+  "arousal": 0.3,
+  "voices": [
+    {
+      "instrument": "solo clarinet",
+      "role": "lead",
+      "motif_of": null,
+      "phrase": "A solo clarinet plays a warm, looping phrase in its middle register."
+    },
+    {
+      "instrument": "pizzicato strings",
+      "role": "pulse",
+      "motif_of": "white_rabbit",
+      "phrase": "Pizzicato strings pluck light, dry, even notes."
+    },
+    {
+      "instrument": "muted strings",
+      "role": "drone",
+      "motif_of": null,
+      "phrase": "Muted strings sustain a low note with a faint added second."
+    }
+  ],
+  "mood_words": [
+    "whimsical",
+    "wistful",
+    "gentle"
+  ],
+  "energy": "lively but unhurried",
+  "texture": "light, gently bustling texture",
+  "continuity": {
+    "kept": "The muted strings underneath and the warm wooden room with soft natural reverb carry over from the previous cue.",
+    "changed": "The mode brightens from A minor to F major and the harp ripples give way to clarinet and pizzicato circling, marking the bustling, comic ritual in daylight with a lighter pulse."
+  },
+  "chapter_exclusions": [
+    "xylophone slapstick",
+    "circus calliope",
+    "oom-pah waltz",
+    "cartoon sound effects",
+    "ticking clock"
+  ],
+  "justification": "The clarinet leads without a character motif, since the Hatter has not yet appeared; the pizzicato is borrowed lightly from the White Rabbit's busy colour to give bustle. The celesta is dropped to keep the prompt short, and tempo 76 sits in the upper part of the bible range to suit the bustle.",
+  "chapter": 3,
+  "prompt": "Dreamlike instrumental chamber ambient underscore in F major, 76 BPM. A solo clarinet plays a warm, looping phrase in its middle register. Pizzicato strings pluck light, dry, even notes. Muted strings sustain a low note with a faint added second. Whimsical, wistful and gentle, lively but unhurried. Light, gently bustling texture. Steady energy and constant texture from the first second to the last. Intimate, close-mic'd chamber recording in a small wooden room, soft natural reverb, warm analog tape tone.",
+  "negative_prompt": "vocals, singing, voice, choir, lyrics, drums, percussion, beat, intro, outro, fade in, fade out, build-up, crescendo, sudden hits, sound effects, music box cliché, toy piano, circus calliope, carnival organ, oom-pah waltz, harpsichord, cartoon sound effects, xylophone slapstick, ticking clock, tuba, bells chiming hours, children's choir, gothic organ, sleigh bells"
+}

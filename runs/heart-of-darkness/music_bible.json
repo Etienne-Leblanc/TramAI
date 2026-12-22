@@ -1,0 +1,92 @@
+{
+  "concept": "A low, slow-breathing chamber score of dark woodwinds, bowed strings and gong-like resonance that voices a man remembering a journey into silence. Warm, hazy textures at the start thin into hollow, suspended harmony in the middle, and the end settles into a hushed, drained stillness that is neither comfort nor resolution.",
+  "point_of_view": "Marlow's inner world, remembered at night",
+  "style": "Instrumental dark chamber ambient underscore",
+  "production": "Intimate chamber recording in a large dim stone hall, soft long natural reverb, warm analog tape tone, close and hushed",
+  "palette": [
+    "solo cello",
+    "bass clarinet",
+    "muted strings",
+    "felt piano",
+    "low flute",
+    "soft bowed vibraphone",
+    "warm synth pad",
+    "low harp"
+  ],
+  "harmonic_language": "Mostly modal minor, Dorian and Aeolian, with open fifths and sustained pedal tones, where unresolved seconds and tritone shadows enter in the middle and a hollow major-minor ambiguity closes the score.",
+  "home_key": "D minor",
+  "tempo_min_bpm": 56,
+  "tempo_max_bpm": 72,
+  "motifs": [
+    {
+      "subject": "marlow",
+      "instrument": "solo cello",
+      "sound": "Warm, middle-low register, slow legato bowing, speaking and reflective",
+      "transformation": "Begins warm and unhurried above a soft pad, then darkens into the low register with a dry, close tone as the river closes in, and ends thin and hollow, high on the string, held alone in a quiet space."
+    },
+    {
+      "subject": "kurtz",
+      "instrument": "bass clarinet",
+      "sound": "Deep, breathy and hollow, long sustained tones in the lowest register",
+      "transformation": "Starts as a distant faint tone heard from afar, grows closer and more present with a slow swell, then becomes the heavy centre of the climax, and finally falls away into a bare, fading breath."
+    },
+    {
+      "subject": "the_manager",
+      "instrument": "muted strings",
+      "sound": "Dry, thin, pale pizzicato and small tight sul tasto figures, mechanical",
+      "transformation": "Dry and clipped in the first cue, then cold and tight against the river's drone, finally reduced to a faint, brittle presence."
+    },
+    {
+      "subject": "the_russian_harlequin",
+      "instrument": "low flute",
+      "sound": "Light, airy, slightly unsteady, patchwork of small high-low turns",
+      "transformation": "Appears as a fragile bright shimmer after the fog, then dissolves into the dark and disappears."
+    },
+    {
+      "subject": "the_intended",
+      "instrument": "felt piano",
+      "sound": "Soft, high-middle register, sparse sustained single notes, tender and still",
+      "transformation": "Silent until the final cue, where it enters alone and fragile, then is joined by the muted strings as a pale glow that dims."
+    }
+  ],
+  "exclusions": [
+    "tribal drums",
+    "African percussion",
+    "djembe",
+    "world music chants",
+    "jungle ambience",
+    "bird calls",
+    "sea shanty",
+    "accordion",
+    "brass fanfare",
+    "military snare",
+    "orchestral hits",
+    "choir",
+    "vocal pads",
+    "bagpipes",
+    "pirate"
+  ],
+  "score_arc": [
+    {
+      "chapter": 1,
+      "dramatic_function": "Establish a hazy, hypnotic dusk of memory from Marlow's reflective viewpoint, with a slow creeping unease and a pull toward the unknown.",
+      "valence": -0.25,
+      "arousal": 0.2,
+      "key": "D minor"
+    },
+    {
+      "chapter": 2,
+      "dramatic_function": "Hold a held-breath river dread of fog and watching silence as Marlow feels the boat drawn inward, thick with hollow suspense and no release.",
+      "valence": -0.6,
+      "arousal": 0.45,
+      "key": "G minor"
+    },
+    {
+      "chapter": 3,
+      "dramatic_function": "Hold a heavy, haunted stillness from Marlow's numbed view, where grief, horror and false tenderness hang in one dark, hollow, drained space.",
+      "valence": -0.8,
+      "arousal": 0.65,
+      "key": "D minor"
+    }
+  ]
+}

@@ -1,0 +1,197 @@
+{
+  "instrument": "celesta",
+  "prompt": "TrackType: Instrument, a solo celesta playing a slow, expressive melody, unaccompanied, natural acoustic tone, close-mic'd in a warm wooden room, soft natural reverb",
+  "noise": 0.64,
+  "seed": 42,
+  "duration_s": 174.11,
+  "cost_usd": 0.0417,
+  "takes": [
+    {
+      "passage": "a24e1c683bf2",
+      "chapter": 2,
+      "melody": "mrs_samsa",
+      "part": "lead",
+      "take": 0,
+      "start_s": 0.0,
+      "length_s": 7.741935483870968,
+      "heard": 1.0,
+      "harmony": 0.71
+    },
+    {
+      "passage": "a24e1c683bf2",
+      "chapter": 2,
+      "melody": "mrs_samsa",
+      "part": "lead",
+      "take": 1,
+      "start_s": 10.241935483870968,
+      "length_s": 7.741935483870968,
+      "heard": 1.0,
+      "harmony": 0.72
+    },
+    {
+      "passage": "a24e1c683bf2",
+      "chapter": 2,
+      "melody": "mrs_samsa",
+      "part": "lead",
+      "take": 2,
+      "start_s": 20.483870967741936,
+      "length_s": 7.741935483870968,
+      "heard": 1.0,
+      "harmony": 0.71
+    },
+    {
+      "passage": "a24e1c683bf2",
+      "chapter": 2,
+      "melody": "mrs_samsa",
+      "part": "lead",
+      "take": 3,
+      "start_s": 30.725806451612904,
+      "length_s": 7.741935483870968,
+      "heard": 1.0,
+      "harmony": 0.73
+    },
+    {
+      "passage": "a24e1c683bf2",
+      "chapter": 2,
+      "melody": "mrs_samsa",
+      "part": "lead",
+      "take": 4,
+      "start_s": 40.96774193548387,
+      "length_s": 7.741935483870968,
+      "heard": 1.0,
+      "harmony": 0.71
+    },
+    {
+      "passage": "a24e1c683bf2",
+      "chapter": 2,
+      "melody": "mrs_samsa",
+      "part": "lead",
+      "take": 5,
+      "start_s": 51.20967741935484,
+      "length_s": 7.741935483870968,
+      "heard": 1.0,
+      "harmony": 0.73
+    },
+    {
+      "passage": "a24e1c683bf2",
+      "chapter": 2,
+      "melody": "mrs_samsa",
+      "part": "lead",
+      "take": 6,
+      "start_s": 61.45161290322581,
+      "length_s": 7.741935483870968,
+      "heard": 1.0,
+      "harmony": 0.72
+    },
+    {
+      "passage": "a24e1c683bf2",
+      "chapter": 2,
+      "melody": "mrs_samsa",
+      "part": "lead",
+      "take": 7,
+      "start_s": 71.69354838709677,
+      "length_s": 7.741935483870968,
+      "heard": 1.0,
+      "harmony": 0.73
+    },
+    {
+      "passage": "a24e1c683bf2",
+      "chapter": 2,
+      "melody": "mrs_samsa",
+      "part": "lead",
+      "take": 8,
+      "start_s": 81.93548387096774,
+      "length_s": 7.741935483870968,
+      "heard": 1.0,
+      "harmony": 0.7
+    },
+    {
+      "passage": "a24e1c683bf2",
+      "chapter": 2,
+      "melody": "mrs_samsa",
+      "part": "lead",
+      "take": 9,
+      "start_s": 92.17741935483872,
+      "length_s": 7.741935483870968,
+      "heard": 1.0,
+      "harmony": 0.72
+    },
+    {
+      "passage": "a24e1c683bf2",
+      "chapter": 2,
+      "melody": "mrs_samsa",
+      "part": "lead",
+      "take": 10,
+      "start_s": 102.41935483870968,
+      "length_s": 7.741935483870968,
+      "heard": 1.0,
+      "harmony": 0.7
+    },
+    {
+      "passage": "a24e1c683bf2",
+      "chapter": 2,
+      "melody": "mrs_samsa",
+      "part": "lead",
+      "take": 11,
+      "start_s": 112.66129032258064,
+      "length_s": 7.741935483870968,
+      "heard": 1.0,
+      "harmony": 0.72
+    },
+    {
+      "passage": "a24e1c683bf2",
+      "chapter": 2,
+      "melody": "mrs_samsa",
+      "part": "lead",
+      "take": 12,
+      "start_s": 122.90322580645162,
+      "length_s": 7.741935483870968,
+      "heard": 1.0,
+      "harmony": 0.71
+    },
+    {
+      "passage": "a24e1c683bf2",
+      "chapter": 2,
+      "melody": "mrs_samsa",
+      "part": "lead",
+      "take": 13,
+      "start_s": 133.1451612903226,
+      "length_s": 7.741935483870968,
+      "heard": 1.0,
+      "harmony": 0.73
+    },
+    {
+      "passage": "a24e1c683bf2",
+      "chapter": 2,
+      "melody": "mrs_samsa",
+      "part": "lead",
+      "take": 14,
+      "start_s": 143.38709677419354,
+      "length_s": 7.741935483870968,
+      "heard": 1.0,
+      "harmony": 0.72
+    },
+    {
+      "passage": "a24e1c683bf2",
+      "chapter": 2,
+      "melody": "mrs_samsa",
+      "part": "lead",
+      "take": 15,
+      "start_s": 153.6290322580645,
+      "length_s": 7.741935483870968,
+      "heard": 1.0,
+      "harmony": 0.73
+    },
+    {
+      "passage": "a24e1c683bf2",
+      "chapter": 2,
+      "melody": "mrs_samsa",
+      "part": "lead",
+      "take": 16,
+      "start_s": 163.8709677419355,
+      "length_s": 7.741935483870968,
+      "heard": 1.0,
+      "harmony": 0.71
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "instrument": "muted strings",
+  "prompt": "TrackType: Instrument, a small section of muted strings playing a slow, expressive melody, unaccompanied, natural acoustic tone, close-mic'd in a warm wooden room, soft natural reverb",
+  "noise": 0.64,
+  "seed": 42,
+  "duration_s": 155.23,
+  "cost_usd": 0.0417,
+  "takes": [
+    {
+      "passage": "8502843f615b",
+      "chapter": 1,
+      "melody": "main_theme",
+      "part": "backing",
+      "take": 0,
+      "start_s": 0.0,
+      "length_s": 20.0,
+      "heard": null,
+      "harmony": 0.82
+    },
+    {
+      "passage": "1b9be8991c1c",
+      "chapter": 1,
+      "melody": "closed_room",
+      "part": "lead",
+      "take": 0,
+      "start_s": 22.5,
+      "length_s": 16.0,
+      "heard": 1.0,
+      "harmony": 0.95
+    },
+    {
+      "passage": "d799cc0fbfe2",
+      "chapter": 1,
+      "melody": "mr_samsa",
+      "part": "backing",
+      "take": 0,
+      "start_s": 41.0,
+      "length_s": 20.0,
+      "heard": null,
+      "harmony": 0.77
+    },
+    {
+      "passage": "12847422409b",
+      "chapter": 2,
+      "melody": "grete_samsa",
+      "part": "backing",
+      "take": 0,
+      "start_s": 63.5,
+      "length_s": 11.612903225806452,
+      "heard": null,
+      "harmony": 0.59
+    },
+    {
+      "passage": "8502843f615b",
+      "chapter": 1,
+      "melody": "main_theme",
+      "part": "backing",
+      "take": 1,
+      "start_s": 77.61290322580645,
+      "length_s": 20.0,
+      "heard": null,
+      "harmony": 0.91
+    },
+    {
+      "passage": "1b9be8991c1c",
+      "chapter": 1,
+      "melody": "closed_room",
+      "part": "lead",
+      "take": 1,
+      "start_s": 100.11290322580645,
+      "length_s": 16.0,
+      "heard": 1.0,
+      "harmony": 0.96
+    },
+    {
+      "passage": "d799cc0fbfe2",
+      "chapter": 1,
+      "melody": "mr_samsa",
+      "part": "backing",
+      "take": 1,
+      "start_s": 118.61290322580645,
+      "length_s": 20.0,
+      "heard": null,
+      "harmony": 0.76
+    },
+    {
+      "passage": "12847422409b",
+      "chapter": 2,
+      "melody": "grete_samsa",
+      "part": "backing",
+      "take": 1,
+      "start_s": 141.11290322580646,
+      "length_s": 11.612903225806452,
+      "heard": null,
+      "harmony": 0.57
+    }
+  ]
+}

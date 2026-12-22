@@ -1,0 +1,417 @@
+{
+  "reading": "Warm, grateful, buoyant elation: the cello sings the whole question at last and answers it, while the harp's flowing arpeggios hold the open, unhurried joy of Christmas kept.",
+  "beats_per_bar": 4,
+  "variations": [
+    {
+      "melody": "main_theme",
+      "state": "Scrooge's heart is fully open and the question he carried through the book is finally answered, with gratitude.",
+      "style": "sung whole, hymn-like, upper-middle register, serene",
+      "kept": "The original contour, rhythm and chords of both phrases; the long-short-long head, the leap to 5 and the climb to 6 are intact.",
+      "techniques": [
+        "plain_statement",
+        "change_of_register",
+        "extension",
+        "reharmonization",
+        "change_of_accompaniment"
+      ],
+      "instrument": "solo cello",
+      "articulation": "legato",
+      "accompaniment": {
+        "pattern": "sustained",
+        "instrument": "muted strings"
+      },
+      "chords": [
+        {
+          "degree": 1,
+          "alter": 0,
+          "quality": "added_ninth",
+          "bass": 0,
+          "beats": 4.0
+        },
+        {
+          "degree": 3,
+          "alter": 0,
+          "quality": "minor_seventh",
+          "bass": 0,
+          "beats": 4.0
+        },
+        {
+          "degree": 1,
+          "alter": 0,
+          "quality": "diatonic",
+          "bass": 0,
+          "beats": 4.0
+        },
+        {
+          "degree": 5,
+          "alter": 0,
+          "quality": "sus4",
+          "bass": 0,
+          "beats": 4.0
+        },
+        {
+          "degree": 1,
+          "alter": 0,
+          "quality": "major_seventh",
+          "bass": 0,
+          "beats": 4.0
+        },
+        {
+          "degree": 3,
+          "alter": 0,
+          "quality": "minor_seventh",
+          "bass": 0,
+          "beats": 4.0
+        },
+        {
+          "degree": 4,
+          "alter": 0,
+          "quality": "major_seventh",
+          "bass": 0,
+          "beats": 4.0
+        },
+        {
+          "degree": 1,
+          "alter": 0,
+          "quality": "diatonic",
+          "bass": 0,
+          "beats": 4.0
+        },
+        {
+          "degree": 5,
+          "alter": 0,
+          "quality": "diatonic",
+          "bass": 0,
+          "beats": 2.0
+        },
+        {
+          "degree": 5,
+          "alter": 0,
+          "quality": "dominant_seventh",
+          "bass": 0,
+          "beats": 2.0
+        },
+        {
+          "degree": 1,
+          "alter": 0,
+          "quality": "added_ninth",
+          "bass": 0,
+          "beats": 4.0
+        }
+      ],
+      "notes": [
+        {
+          "degree": 1,
+          "octave": 0,
+          "alter": 0,
+          "beats": 1.5
+        },
+        {
+          "degree": 2,
+          "octave": 0,
+          "alter": 0,
+          "beats": 0.5
+        },
+        {
+          "degree": 3,
+          "octave": 0,
+          "alter": 0,
+          "beats": 2.0
+        },
+        {
+          "degree": 5,
+          "octave": 0,
+          "alter": 0,
+          "beats": 3.0
+        },
+        {
+          "degree": 4,
+          "octave": 0,
+          "alter": 0,
+          "beats": 1.0
+        },
+        {
+          "degree": 3,
+          "octave": 0,
+          "alter": 0,
+          "beats": 1.5
+        },
+        {
+          "degree": 2,
+          "octave": 0,
+          "alter": 0,
+          "beats": 0.5
+        },
+        {
+          "degree": 3,
+          "octave": 0,
+          "alter": 0,
+          "beats": 2.0
+        },
+        {
+          "degree": 2,
+          "octave": 0,
+          "alter": 0,
+          "beats": 4.0
+        },
+        {
+          "degree": 1,
+          "octave": 0,
+          "alter": 0,
+          "beats": 1.5
+        },
+        {
+          "degree": 2,
+          "octave": 0,
+          "alter": 0,
+          "beats": 0.5
+        },
+        {
+          "degree": 3,
+          "octave": 0,
+          "alter": 0,
+          "beats": 2.0
+        },
+        {
+          "degree": 5,
+          "octave": 0,
+          "alter": 0,
+          "beats": 2.0
+        },
+        {
+          "degree": 6,
+          "octave": 0,
+          "alter": 0,
+          "beats": 1.0
+        },
+        {
+          "degree": 5,
+          "octave": 0,
+          "alter": 0,
+          "beats": 1.0
+        },
+        {
+          "degree": 4,
+          "octave": 0,
+          "alter": 0,
+          "beats": 2.0
+        },
+        {
+          "degree": 3,
+          "octave": 0,
+          "alter": 0,
+          "beats": 1.0
+        },
+        {
+          "degree": 2,
+          "octave": 0,
+          "alter": 0,
+          "beats": 1.0
+        },
+        {
+          "degree": 2,
+          "octave": 0,
+          "alter": 0,
+          "beats": 2.0
+        },
+        {
+          "degree": 3,
+          "octave": 0,
+          "alter": 0,
+          "beats": 2.0
+        },
+        {
+          "degree": 5,
+          "octave": 0,
+          "alter": 0,
+          "beats": 2.0
+        },
+        {
+          "degree": 3,
+          "octave": 0,
+          "alter": 0,
+          "beats": 1.0
+        },
+        {
+          "degree": 2,
+          "octave": 0,
+          "alter": 0,
+          "beats": 1.0
+        },
+        {
+          "degree": 1,
+          "octave": 0,
+          "alter": 0,
+          "beats": 4.0
+        }
+      ]
+    },
+    {
+      "melody": "christmas_warmth",
+      "state": "The warmth of Christmas is no longer refused but embraced and kept, relaxed and open.",
+      "style": "relaxed flowing arpeggios, unforced, bright",
+      "kept": "The rising 1-3-5 short-short-long cell, the fall back, and the repetition a step higher.",
+      "techniques": [
+        "extension",
+        "ornamentation",
+        "reharmonization",
+        "rhythmic_change"
+      ],
+      "instrument": "harp",
+      "articulation": "legato",
+      "accompaniment": {
+        "pattern": "sustained",
+        "instrument": "warm synth pad"
+      },
+      "chords": [
+        {
+          "degree": 1,
+          "alter": 0,
+          "quality": "added_ninth",
+          "bass": 0,
+          "beats": 4.0
+        },
+        {
+          "degree": 2,
+          "alter": 0,
+          "quality": "minor_seventh",
+          "bass": 0,
+          "beats": 4.0
+        },
+        {
+          "degree": 4,
+          "alter": 0,
+          "quality": "major_seventh",
+          "bass": 0,
+          "beats": 4.0
+        },
+        {
+          "degree": 1,
+          "alter": 0,
+          "quality": "diatonic",
+          "bass": 5,
+          "beats": 4.0
+        }
+      ],
+      "notes": [
+        {
+          "degree": 1,
+          "octave": 0,
+          "alter": 0,
+          "beats": 0.5
+        },
+        {
+          "degree": 3,
+          "octave": 0,
+          "alter": 0,
+          "beats": 0.5
+        },
+        {
+          "degree": 5,
+          "octave": 0,
+          "alter": 0,
+          "beats": 1.0
+        },
+        {
+          "degree": 6,
+          "octave": 0,
+          "alter": 0,
+          "beats": 1.0
+        },
+        {
+          "degree": 5,
+          "octave": 0,
+          "alter": 0,
+          "beats": 1.0
+        },
+        {
+          "degree": 2,
+          "octave": 0,
+          "alter": 0,
+          "beats": 0.5
+        },
+        {
+          "degree": 4,
+          "octave": 0,
+          "alter": 0,
+          "beats": 0.5
+        },
+        {
+          "degree": 6,
+          "octave": 0,
+          "alter": 0,
+          "beats": 1.0
+        },
+        {
+          "degree": 4,
+          "octave": 0,
+          "alter": 0,
+          "beats": 1.0
+        },
+        {
+          "degree": 2,
+          "octave": 0,
+          "alter": 0,
+          "beats": 1.0
+        },
+        {
+          "degree": 4,
+          "octave": 0,
+          "alter": 0,
+          "beats": 0.5
+        },
+        {
+          "degree": 6,
+          "octave": 0,
+          "alter": 0,
+          "beats": 0.5
+        },
+        {
+          "degree": 1,
+          "octave": 1,
+          "alter": 0,
+          "beats": 1.0
+        },
+        {
+          "degree": 6,
+          "octave": 0,
+          "alter": 0,
+          "beats": 1.0
+        },
+        {
+          "degree": 4,
+          "octave": 0,
+          "alter": 0,
+          "beats": 1.0
+        },
+        {
+          "degree": 5,
+          "octave": 0,
+          "alter": 0,
+          "beats": 0.5
+        },
+        {
+          "degree": 3,
+          "octave": 0,
+          "alter": 0,
+          "beats": 0.5
+        },
+        {
+          "degree": 2,
+          "octave": 0,
+          "alter": 0,
+          "beats": 1.0
+        },
+        {
+          "degree": 1,
+          "octave": 0,
+          "alter": 0,
+          "beats": 2.0
+        }
+      ]
+    }
+  ],
+  "chapter": 5,
+  "key": "D major",
+  "tempo_bpm": 76.0
+}

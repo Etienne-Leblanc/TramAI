@@ -1,0 +1,20 @@
+{
+  "id": "A",
+  "mood": "calm",
+  "prompt": "Instrumental chamber ambient in G major at 72 BPM, warm and peaceful, soft solo piano over sustained string pads and light harp, quiet countryside morning, constant texture, seamless loop, no intro, no outro",
+  "negative_prompt": "vocals, singing, voice, lyrics, drums",
+  "requested_bpm": 72.0,
+  "requested_duration_s": 170.0,
+  "requested_seed": 42,
+  "seed": 42,
+  "model": "stable-audio-3-medium",
+  "generation_time_s": 9.781999999890104,
+  "cost_usd": 0.0376,
+  "metrics": {
+    "duration_s": 170.0,
+    "sample_rate": 44100,
+    "channels": 2,
+    "detected_bpm": 71.77734375
+  },
+  "created": "2026-12-09T17:54:00.587235Z"
+}

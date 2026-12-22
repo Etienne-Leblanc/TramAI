@@ -1,0 +1,51 @@
+{
+  "dramatic_function": "Draw the reader into a drowsy, curious child's dream and its slow floating fall, keeping a faint unease alive beneath the wonder as the doors stay shut.",
+  "point_of_view": "Alice's inner world: a curious child drifting into a dream, seen from inside her wonder.",
+  "center_of_gravity": "Drowsy, tender curiosity: a soft wondering hush with a slight bend in the harmony.",
+  "surface_layer": "A thin, high celesta carries sparse single notes and gentle two-note figures in a major mode with added seconds, over a quiet warm pad of muted strings. Mood is dreamy, curious and tender.",
+  "undertone_layer": "A single distant, sparse pizzicato pluck in the middle register and a faintly borrowed minor chord in the pad give a slight bend to the harmony, only a shadow of unease.",
+  "key": "C major",
+  "tempo_bpm": 62,
+  "valence": 0.3,
+  "arousal": 0.12,
+  "voices": [
+    {
+      "instrument": "celesta",
+      "role": "lead",
+      "motif_of": "alice",
+      "phrase": "A soft celesta plays sparse, high, glassy notes with long decay."
+    },
+    {
+      "instrument": "muted strings",
+      "role": "pad",
+      "motif_of": null,
+      "phrase": "Muted strings hold a warm, quiet pad with a faint borrowed minor colour."
+    },
+    {
+      "instrument": "pizzicato strings",
+      "role": "color",
+      "motif_of": "white_rabbit",
+      "phrase": "Distant pizzicato strings add a few light, dry plucks."
+    }
+  ],
+  "mood_words": [
+    "dreamy",
+    "curious",
+    "tender"
+  ],
+  "energy": "quietly unhurried",
+  "texture": "sparse, floating texture",
+  "continuity": {
+    "kept": "This is the opening cue, so it sets the score's anchor: the high celesta, the warm wooden room and the soft natural reverb.",
+    "changed": "Nothing yet; the pad and the distant pizzicato are introduced as the base that later chapters transform."
+  },
+  "chapter_exclusions": [
+    "ticking clock",
+    "bells chiming hours",
+    "music box cliché"
+  ],
+  "justification": "none",
+  "chapter": 1,
+  "prompt": "Dreamlike instrumental chamber ambient underscore in C major, 62 BPM. A soft celesta plays sparse, high, glassy notes with long decay. Muted strings hold a warm, quiet pad with a faint borrowed minor colour. Distant pizzicato strings add a few light, dry plucks. Dreamy, curious and tender, quietly unhurried. Sparse, floating texture. Steady energy and constant texture from the first second to the last. Intimate, close-mic'd chamber recording in a small wooden room, soft natural reverb, warm analog tape tone.",
+  "negative_prompt": "vocals, singing, voice, choir, lyrics, drums, percussion, beat, intro, outro, fade in, fade out, build-up, crescendo, sudden hits, sound effects, music box cliché, toy piano, circus calliope, carnival organ, oom-pah waltz, harpsichord, cartoon sound effects, xylophone slapstick, ticking clock, tuba, bells chiming hours, children's choir, gothic organ, sleigh bells"
+}

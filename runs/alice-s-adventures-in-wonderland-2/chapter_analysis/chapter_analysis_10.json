@@ -1,0 +1,30 @@
+{
+  "arc_role": "rising action: a last whimsical interlude on the seashore before the trial, with Alice's weariness at being ordered about growing",
+  "link_to_previous": "Continuing on the shore from the previous chapter, the Mock Turtle and Gryphon move from schooling and games to the Lobster Quadrille, and Alice is made to share her own adventures.",
+  "surface_mood": [
+    "whimsical",
+    "melancholy",
+    "absurd"
+  ],
+  "narrative_undertone": "Beneath the nonsense and mournful singing lies a faint sense of an ending, a wistful lull before the world around Alice grows more urgent and its rules more official.",
+  "tension": 0.2,
+  "intra_chapter_arc": "Playful dancing and wordplay shift to Alice's flustered recitation, then to a wistful, sobbing song that is cut off by a sudden rush toward a trial.",
+  "setting": "The seashore with the Mock Turtle, daytime",
+  "narrative_pace": "slow, dialogue-driven with bursts of frantic capering, ending in a sudden run",
+  "characters_present": [
+    {
+      "id": "mock_turtle",
+      "importance": 1.0
+    },
+    {
+      "id": "gryphon",
+      "importance": 0.95
+    },
+    {
+      "id": "alice",
+      "importance": 0.9
+    }
+  ],
+  "chapter": 10,
+  "chapter_count": 12
+}

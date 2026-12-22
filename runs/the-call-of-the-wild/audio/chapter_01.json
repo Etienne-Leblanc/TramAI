@@ -1,0 +1,12 @@
+{
+  "chapter": 1,
+  "prompt": "Instrumental chamber ambient underscore in F major, 66 BPM. A solo cello plays warm, legato phrases in its middle register, pausing hesitantly. Muted strings hold soft sustained chords with an occasional borrowed minor chord. A bowed double bass holds a very low, slow drone. Wary, tender and uneasy, quietly uneasy and unhurried. Sparse, softly layered texture. Steady energy and constant texture from the first second to the last. Spacious, close-mic'd chamber recording in a large wooden hall, soft natural reverb, warm analog tape tone.",
+  "negative_prompt": "vocals, singing, voice, choir, lyrics, drums, percussion, beat, intro, outro, fade in, fade out, build-up, crescendo, sudden hits, sound effects, sleigh bells, jingle bells, bells, snow, winter, howling, barking, wolf, folk fiddle, banjo, accordion, acoustic guitar, saloon piano, western twang, Celtic, tribal drums, war drums, brass fanfare, epic trailer percussion, harp, bright arpeggios",
+  "requested_bpm": 66,
+  "requested_duration_s": 170.0,
+  "requested_seed": 42,
+  "seed": 42,
+  "model": "stable-audio-3-medium",
+  "generation_time_s": 10.703000000008615,
+  "cost_usd": 0.0376
+}

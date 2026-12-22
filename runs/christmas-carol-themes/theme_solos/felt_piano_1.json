@@ -1,0 +1,131 @@
+{
+  "instrument": "felt piano",
+  "prompt": "TrackType: Instrument, a solo felt piano playing a slow, expressive melody, unaccompanied, natural acoustic tone, close-mic'd in a warm wooden room, soft natural reverb",
+  "noise": 0.64,
+  "seed": 42,
+  "duration_s": 170.2,
+  "cost_usd": 0.0417,
+  "takes": [
+    {
+      "passage": "9349c26cf421",
+      "chapter": 3,
+      "melody": "tiny_tim",
+      "part": "lead",
+      "take": 0,
+      "start_s": 0.0,
+      "length_s": 12.972972972972974,
+      "heard": 1.0,
+      "harmony": 0.78
+    },
+    {
+      "passage": "9349c26cf421",
+      "chapter": 3,
+      "melody": "tiny_tim",
+      "part": "lead",
+      "take": 1,
+      "start_s": 15.472972972972974,
+      "length_s": 12.972972972972974,
+      "heard": 1.0,
+      "harmony": 0.78
+    },
+    {
+      "passage": "9349c26cf421",
+      "chapter": 3,
+      "melody": "tiny_tim",
+      "part": "lead",
+      "take": 2,
+      "start_s": 30.945945945945947,
+      "length_s": 12.972972972972974,
+      "heard": 1.0,
+      "harmony": 0.77
+    },
+    {
+      "passage": "9349c26cf421",
+      "chapter": 3,
+      "melody": "tiny_tim",
+      "part": "lead",
+      "take": 3,
+      "start_s": 46.41891891891892,
+      "length_s": 12.972972972972974,
+      "heard": 1.0,
+      "harmony": 0.77
+    },
+    {
+      "passage": "9349c26cf421",
+      "chapter": 3,
+      "melody": "tiny_tim",
+      "part": "lead",
+      "take": 4,
+      "start_s": 61.891891891891895,
+      "length_s": 12.972972972972974,
+      "heard": 1.0,
+      "harmony": 0.75
+    },
+    {
+      "passage": "9349c26cf421",
+      "chapter": 3,
+      "melody": "tiny_tim",
+      "part": "lead",
+      "take": 5,
+      "start_s": 77.36486486486487,
+      "length_s": 12.972972972972974,
+      "heard": 1.0,
+      "harmony": 0.78
+    },
+    {
+      "passage": "9349c26cf421",
+      "chapter": 3,
+      "melody": "tiny_tim",
+      "part": "lead",
+      "take": 6,
+      "start_s": 92.83783783783784,
+      "length_s": 12.972972972972974,
+      "heard": 1.0,
+      "harmony": 0.78
+    },
+    {
+      "passage": "9349c26cf421",
+      "chapter": 3,
+      "melody": "tiny_tim",
+      "part": "lead",
+      "take": 7,
+      "start_s": 108.31081081081082,
+      "length_s": 12.972972972972974,
+      "heard": 1.0,
+      "harmony": 0.76
+    },
+    {
+      "passage": "9349c26cf421",
+      "chapter": 3,
+      "melody": "tiny_tim",
+      "part": "lead",
+      "take": 8,
+      "start_s": 123.78378378378379,
+      "length_s": 12.972972972972974,
+      "heard": 1.0,
+      "harmony": 0.79
+    },
+    {
+      "passage": "9349c26cf421",
+      "chapter": 3,
+      "melody": "tiny_tim",
+      "part": "lead",
+      "take": 9,
+      "start_s": 139.25675675675677,
+      "length_s": 12.972972972972974,
+      "heard": 1.0,
+      "harmony": 0.78
+    },
+    {
+      "passage": "9349c26cf421",
+      "chapter": 3,
+      "melody": "tiny_tim",
+      "part": "lead",
+      "take": 10,
+      "start_s": 154.72972972972974,
+      "length_s": 12.972972972972974,
+      "heard": 1.0,
+      "harmony": 0.78
+    }
+  ]
+}

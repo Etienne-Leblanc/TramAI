@@ -1,0 +1,55 @@
+{
+  "dramatic_function": "Carry Alice's defiance and the dream's breaking at the peak of the score: taut yet tender, a clear celesta singing at the centre of dense strings, with a hint of nostalgic warmth, resolving toward home.",
+  "point_of_view": "Alice's inner world: a child who finds her full voice, standing up to the dream's pressure just as it dissolves into a warm, wistful waking.",
+  "center_of_gravity": "Resolute, tender defiance: a clear, steady voice held firm over tight, dense strings that are already beginning to soften into warmth.",
+  "surface_layer": "A clear, ringing celesta leads in C major with steady, confident two-note figures over dense muted strings; taut, bright and resolute, with a tender edge.",
+  "undertone_layer": "A solo cello sighs softly in the low-middle register on a borrowed minor-sixth colour, a faint wistful ache that only shades the brightness and promises nothing.",
+  "key": "C major",
+  "tempo_bpm": 76,
+  "valence": 0.2,
+  "arousal": 0.66,
+  "voices": [
+    {
+      "instrument": "celesta",
+      "role": "lead",
+      "motif_of": "alice",
+      "phrase": "A celesta sings clear, steady two-note figures in its upper register with long decay."
+    },
+    {
+      "instrument": "muted strings",
+      "role": "pad",
+      "motif_of": "queen_of_hearts",
+      "phrase": "Muted strings hold dense, close chords in the low register."
+    },
+    {
+      "instrument": "solo cello",
+      "role": "counterline",
+      "motif_of": null,
+      "phrase": "A solo cello draws long, sighing bows in the low-middle register."
+    }
+  ],
+  "mood_words": [
+    "resolute",
+    "tender",
+    "nostalgic"
+  ],
+  "energy": "taut but warm",
+  "texture": "Dense, steady texture",
+  "continuity": {
+    "kept": "The celesta as Alice's voice, the muted strings and the small wooden room with soft natural reverb carry over from the previous cue.",
+    "changed": "The key returns from F minor to C major and the celesta moves from faint colour to clear lead, while a warm cello sigh replaces the stiff pizzicato pulse and the chill of the flattened sixth to mark defiance and homecoming."
+  },
+  "chapter_exclusions": [
+    "circus calliope",
+    "carnival organ",
+    "cartoon sound effects",
+    "xylophone slapstick",
+    "tuba",
+    "drums",
+    "ticking clock"
+  ],
+  "justification": "Tempo 76 and arousal 0.66 sit just under the arc's 0.7 peak so the dense strings stay taut yet tender; the pizzicato voice is dropped to keep the prompt short, otherwise the plan follows the bible's arc entry.",
+  "chapter": 12,
+  "prompt": "Dreamlike instrumental chamber ambient underscore in C major, 76 BPM. A celesta sings clear, steady two-note figures in its upper register with long decay. Muted strings hold dense, close chords in the low register. A solo cello draws long, sighing bows in the low-middle register. Resolute, tender and nostalgic, taut but warm. Dense, steady texture. Steady energy and constant texture from the first second to the last. Intimate, close-mic'd chamber recording in a small wooden room, soft natural reverb, warm analog tape tone.",
+  "negative_prompt": "vocals, singing, voice, choir, lyrics, drums, percussion, beat, intro, outro, fade in, fade out, build-up, crescendo, sudden hits, sound effects, music box cliché, toy piano, circus calliope, carnival organ, oom-pah waltz, harpsichord, cartoon sound effects, xylophone slapstick, ticking clock, tuba, bells chiming hours, children's choir, gothic organ, sleigh bells"
+}

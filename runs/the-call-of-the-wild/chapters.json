@@ -1,0 +1,65 @@
+{
+  "book_id": "the-call-of-the-wild",
+  "source": "data/books/the-call-of-the-wild.txt",
+  "title": "The call of the wild",
+  "author": "Jack London",
+  "chapters": [
+    {
+      "number": 1,
+      "heading": "Chapter I. Into the Primitive",
+      "title": "Into the Primitive",
+      "part": null,
+      "word_count": 3731,
+      "file": "chapters/chapter_01.txt"
+    },
+    {
+      "number": 2,
+      "heading": "Chapter II. The Law of Club and Fang",
+      "title": "The Law of Club and Fang",
+      "part": null,
+      "word_count": 3315,
+      "file": "chapters/chapter_02.txt"
+    },
+    {
+      "number": 3,
+      "heading": "Chapter III. The Dominant Primordial Beast",
+      "title": "The Dominant Primordial Beast",
+      "part": null,
+      "word_count": 5149,
+      "file": "chapters/chapter_03.txt"
+    },
+    {
+      "number": 4,
+      "heading": "Chapter IV. Who Has Won to Mastership",
+      "title": "Who Has Won to Mastership",
+      "part": null,
+      "word_count": 3219,
+      "file": "chapters/chapter_04.txt"
+    },
+    {
+      "number": 5,
+      "heading": "Chapter V. The Toil of Trace and Trail",
+      "title": "The Toil of Trace and Trail",
+      "part": null,
+      "word_count": 5336,
+      "file": "chapters/chapter_05.txt"
+    },
+    {
+      "number": 6,
+      "heading": "Chapter VI. For the Love of a Man",
+      "title": "For the Love of a Man",
+      "part": null,
+      "word_count": 4736,
+      "file": "chapters/chapter_06.txt"
+    },
+    {
+      "number": 7,
+      "heading": "Chapter VII. The Sounding of the Call",
+      "title": "The Sounding of the Call",
+      "part": null,
+      "word_count": 6230,
+      "file": "chapters/chapter_07.txt"
+    }
+  ],
+  "warnings": []
+}

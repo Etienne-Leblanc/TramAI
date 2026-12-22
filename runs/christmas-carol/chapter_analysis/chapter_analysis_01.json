@@ -1,0 +1,34 @@
+{
+  "arc_role": "exposition and inciting incident: establishes Scrooge's miserliness and isolation, then the supernatural warning that sets the whole story in motion",
+  "link_to_previous": "none",
+  "surface_mood": [
+    "bleak",
+    "eerie",
+    "darkly comic"
+  ],
+  "narrative_undertone": "Beneath the frost and dread runs a faint warmth: the nephew's cheer, the clerk's sliding on the ice and Marley's anguished plea hint at a chance of redemption, so the cold feels thawable rather than final.",
+  "tension": 0.6,
+  "intra_chapter_arc": "Cold, sardonic and humorous in the counting-house, it turns uneasy on the dark stairs, builds to real terror with Marley's chain-dragging apparition, then ends in an exhausted, hushed unease.",
+  "setting": "Scrooge's counting-house on a foggy Christmas Eve afternoon, then his dark chambers at night",
+  "narrative_pace": "slow, wry and dialogue-driven at first, quickening into suspense and supernatural confrontation",
+  "characters_present": [
+    {
+      "id": "ebenezer_scrooge",
+      "importance": 1.0
+    },
+    {
+      "id": "jacob_marley",
+      "importance": 0.9
+    },
+    {
+      "id": "fred",
+      "importance": 0.5
+    },
+    {
+      "id": "bob_cratchit",
+      "importance": 0.4
+    }
+  ],
+  "chapter": 1,
+  "chapter_count": 5
+}

@@ -1,0 +1,50 @@
+{
+  "arc_role": "rising action",
+  "link_to_previous": "Having left the Central Station with the manager's uncle's expedition arriving, Marlow now overhears the manager and uncle plotting about Kurtz and then carries the story up the river toward the Inner Station.",
+  "surface_mood": [
+    "ominous",
+    "hypnotic",
+    "tense"
+  ],
+  "narrative_undertone": "A faint dread of the unknowable pulls beneath the voyage, as if the enchanting voice of Kurtz and the silent, watching forest are already drawing the boat toward something it cannot turn back from; a hollow, ironic note of moral emptiness lingers behind the adventure.",
+  "tension": 0.8,
+  "intra_chapter_arc": "From drowsy eavesdropping to a hypnotic, eerie river passage, then the fog's dread and the sudden violence of the attack and the helmsman's death, finally easing into strange, giddy relief at the Russian's greeting.",
+  "setting": "The steamboat on the Congo River, from an evening at the Central Station through the fog to the afternoon arrival below Kurtz's Inner Station; framed by Marlow narrating on the Nellie at night",
+  "narrative_pace": "slow, meditative and descriptive, accelerating into fast action during the attack, then settling into dialogue",
+  "characters_present": [
+    {
+      "id": "marlow",
+      "importance": 1.0
+    },
+    {
+      "id": "the_manager",
+      "importance": 0.7
+    },
+    {
+      "id": "the_helmsman",
+      "importance": 0.6
+    },
+    {
+      "id": "the_russian_harlequin",
+      "importance": 0.6
+    },
+    {
+      "id": "the_cannibal_crew",
+      "importance": 0.45
+    },
+    {
+      "id": "the_uncle",
+      "importance": 0.4
+    },
+    {
+      "id": "the_fireman",
+      "importance": 0.3
+    },
+    {
+      "id": "kurtz",
+      "importance": 0.2
+    }
+  ],
+  "chapter": 2,
+  "chapter_count": 3
+}

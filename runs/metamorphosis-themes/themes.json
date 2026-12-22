@@ -1,0 +1,528 @@
+{
+  "selection": "Gregor's inner journey is the heart of the book, so it gets the main theme. Grete, the father and the mother are heard in every chapter and each changes, so they get motifs. The sealed room, with its shut door, is the idea that holds the story together, and it gets a motif of its own.",
+  "main_theme": {
+    "meaning": "Gregor's dutiful, humble inner voice, which is slowly shut out and fades away.",
+    "instrument": "bass clarinet",
+    "melody": {
+      "character": "It turns gently around degree 3 and 2 in a long-short-long cell, then falls in two answering four-bar phrases; the head is 3-2-3-1.",
+      "chords": [
+        {
+          "degree": 1,
+          "alter": 0,
+          "quality": "diatonic",
+          "bass": 0,
+          "beats": 4.0
+        },
+        {
+          "degree": 7,
+          "alter": 0,
+          "quality": "diatonic",
+          "bass": 0,
+          "beats": 4.0
+        },
+        {
+          "degree": 6,
+          "alter": 0,
+          "quality": "diatonic",
+          "bass": 0,
+          "beats": 4.0
+        },
+        {
+          "degree": 4,
+          "alter": 0,
+          "quality": "diatonic",
+          "bass": 0,
+          "beats": 4.0
+        },
+        {
+          "degree": 1,
+          "alter": 0,
+          "quality": "diatonic",
+          "bass": 0,
+          "beats": 4.0
+        },
+        {
+          "degree": 3,
+          "alter": 0,
+          "quality": "diatonic",
+          "bass": 0,
+          "beats": 4.0
+        },
+        {
+          "degree": 4,
+          "alter": 0,
+          "quality": "diatonic",
+          "bass": 0,
+          "beats": 4.0
+        },
+        {
+          "degree": 5,
+          "alter": 0,
+          "quality": "diatonic",
+          "bass": 0,
+          "beats": 4.0
+        }
+      ],
+      "notes": [
+        {
+          "degree": 3,
+          "octave": 0,
+          "alter": 0,
+          "beats": 2.0
+        },
+        {
+          "degree": 2,
+          "octave": 0,
+          "alter": 0,
+          "beats": 1.0
+        },
+        {
+          "degree": 3,
+          "octave": 0,
+          "alter": 0,
+          "beats": 1.0
+        },
+        {
+          "degree": 1,
+          "octave": 0,
+          "alter": 0,
+          "beats": 1.5
+        },
+        {
+          "degree": 2,
+          "octave": 0,
+          "alter": 0,
+          "beats": 0.5
+        },
+        {
+          "degree": 3,
+          "octave": 0,
+          "alter": 0,
+          "beats": 2.0
+        },
+        {
+          "degree": 5,
+          "octave": 0,
+          "alter": 0,
+          "beats": 2.0
+        },
+        {
+          "degree": 4,
+          "octave": 0,
+          "alter": 0,
+          "beats": 1.0
+        },
+        {
+          "degree": 3,
+          "octave": 0,
+          "alter": 0,
+          "beats": 1.0
+        },
+        {
+          "degree": 2,
+          "octave": 0,
+          "alter": 0,
+          "beats": 4.0
+        },
+        {
+          "degree": 3,
+          "octave": 0,
+          "alter": 0,
+          "beats": 2.0
+        },
+        {
+          "degree": 2,
+          "octave": 0,
+          "alter": 0,
+          "beats": 1.0
+        },
+        {
+          "degree": 3,
+          "octave": 0,
+          "alter": 0,
+          "beats": 1.0
+        },
+        {
+          "degree": 5,
+          "octave": 0,
+          "alter": 0,
+          "beats": 1.5
+        },
+        {
+          "degree": 6,
+          "octave": 0,
+          "alter": 0,
+          "beats": 0.5
+        },
+        {
+          "degree": 5,
+          "octave": 0,
+          "alter": 0,
+          "beats": 2.0
+        },
+        {
+          "degree": 4,
+          "octave": 0,
+          "alter": 0,
+          "beats": 2.0
+        },
+        {
+          "degree": 3,
+          "octave": 0,
+          "alter": 0,
+          "beats": 1.0
+        },
+        {
+          "degree": 2,
+          "octave": 0,
+          "alter": 0,
+          "beats": 1.0
+        },
+        {
+          "degree": 3,
+          "octave": 0,
+          "alter": 0,
+          "beats": 4.0
+        }
+      ]
+    },
+    "evolution": "At first it is dry and puzzled in the low register. In chapter 2 it is warmer and humbler over sparse piano. In chapter 3 it thins to fragments and a faint airless tone that disappears, so the other themes carry on without it."
+  },
+  "motifs": [
+    {
+      "id": "grete_samsa",
+      "name": "Grete",
+      "kind": "character",
+      "meaning": "Gregor's sister, first his tender carer, then the one who turns against him and the family's renewal.",
+      "instrument": "solo violin",
+      "melody": {
+        "character": "It rises a fourth from 5 to the high 1 and then settles down, in a quarter-half-quarter rhythm.",
+        "chords": [
+          {
+            "degree": 1,
+            "alter": 0,
+            "quality": "diatonic",
+            "bass": 0,
+            "beats": 4.0
+          },
+          {
+            "degree": 6,
+            "alter": 0,
+            "quality": "diatonic",
+            "bass": 0,
+            "beats": 4.0
+          }
+        ],
+        "notes": [
+          {
+            "degree": 5,
+            "octave": 0,
+            "alter": 0,
+            "beats": 1.0
+          },
+          {
+            "degree": 1,
+            "octave": 1,
+            "alter": 0,
+            "beats": 2.0
+          },
+          {
+            "degree": 7,
+            "octave": 0,
+            "alter": 0,
+            "beats": 1.0
+          },
+          {
+            "degree": 6,
+            "octave": 0,
+            "alter": 0,
+            "beats": 1.0
+          },
+          {
+            "degree": 5,
+            "octave": 0,
+            "alter": 0,
+            "beats": 1.0
+          },
+          {
+            "degree": 3,
+            "octave": 0,
+            "alter": 0,
+            "beats": 2.0
+          }
+        ]
+      },
+      "evolution": "She begins tentative and close in the middle register. She grows firmer and brighter, and in the end she sings high, confident and cold."
+    },
+    {
+      "id": "mr_samsa",
+      "name": "The father",
+      "kind": "character",
+      "meaning": "A stern authority who drives Gregor back, heard in every chapter.",
+      "instrument": "solo cello",
+      "melody": {
+        "character": "A heavy low dotted pulse that repeats one note and then drops a fourth, with a blunt rhythm of long-short-long.",
+        "chords": [
+          {
+            "degree": 1,
+            "alter": 0,
+            "quality": "diatonic",
+            "bass": 0,
+            "beats": 4.0
+          },
+          {
+            "degree": 4,
+            "alter": 0,
+            "quality": "diatonic",
+            "bass": 0,
+            "beats": 2.0
+          },
+          {
+            "degree": 5,
+            "alter": 0,
+            "quality": "diatonic",
+            "bass": 0,
+            "beats": 2.0
+          }
+        ],
+        "notes": [
+          {
+            "degree": 1,
+            "octave": 0,
+            "alter": 0,
+            "beats": 1.5
+          },
+          {
+            "degree": 1,
+            "octave": 0,
+            "alter": 0,
+            "beats": 0.5
+          },
+          {
+            "degree": 5,
+            "octave": -1,
+            "alter": 0,
+            "beats": 2.0
+          },
+          {
+            "degree": 4,
+            "octave": -1,
+            "alter": 0,
+            "beats": 1.5
+          },
+          {
+            "degree": 4,
+            "octave": -1,
+            "alter": 0,
+            "beats": 0.5
+          },
+          {
+            "degree": 5,
+            "octave": -1,
+            "alter": 0,
+            "beats": 2.0
+          }
+        ]
+      },
+      "evolution": "He is absent or distant at first. He then becomes a steady stern pulse, and finally the firm foundation of the recovering family."
+    },
+    {
+      "id": "closed_room",
+      "name": "The sealed room",
+      "kind": "place",
+      "meaning": "Gregor's shut-in room, the confinement that marks every chapter.",
+      "instrument": "muted strings",
+      "melody": {
+        "character": "A narrow figure turning around 1 in even quarter notes, a step up and a step down, ending on 2 without resolving.",
+        "chords": [
+          {
+            "degree": 1,
+            "alter": 0,
+            "quality": "diatonic",
+            "bass": 0,
+            "beats": 4.0
+          },
+          {
+            "degree": 7,
+            "alter": 0,
+            "quality": "diatonic",
+            "bass": 0,
+            "beats": 4.0
+          }
+        ],
+        "notes": [
+          {
+            "degree": 1,
+            "octave": 0,
+            "alter": 0,
+            "beats": 1.0
+          },
+          {
+            "degree": 2,
+            "octave": 0,
+            "alter": 0,
+            "beats": 1.0
+          },
+          {
+            "degree": 1,
+            "octave": 0,
+            "alter": 0,
+            "beats": 1.0
+          },
+          {
+            "degree": 7,
+            "octave": -1,
+            "alter": 0,
+            "beats": 1.0
+          },
+          {
+            "degree": 1,
+            "octave": 0,
+            "alter": 0,
+            "beats": 1.0
+          },
+          {
+            "degree": 2,
+            "octave": 0,
+            "alter": 0,
+            "beats": 1.0
+          },
+          {
+            "degree": 2,
+            "octave": 0,
+            "alter": 0,
+            "beats": 2.0
+          }
+        ]
+      },
+      "evolution": "It is a close, dry pulse at first. It then fills with junk and neglect, and in the end it is left as an empty, hollow room."
+    },
+    {
+      "id": "mrs_samsa",
+      "name": "The mother",
+      "kind": "character",
+      "meaning": "A fragile mother who faints at the sight of Gregor yet pleads for his life.",
+      "instrument": "celesta",
+      "melody": {
+        "character": "A halting high repeated tone that stutters in short notes and then sinks to a held 2.",
+        "chords": [
+          {
+            "degree": 1,
+            "alter": 0,
+            "quality": "diatonic",
+            "bass": 0,
+            "beats": 4.0
+          },
+          {
+            "degree": 4,
+            "alter": 0,
+            "quality": "diatonic",
+            "bass": 0,
+            "beats": 4.0
+          }
+        ],
+        "notes": [
+          {
+            "degree": 3,
+            "octave": 1,
+            "alter": 0,
+            "beats": 0.5
+          },
+          {
+            "degree": 3,
+            "octave": 1,
+            "alter": 0,
+            "beats": 0.5
+          },
+          {
+            "degree": 3,
+            "octave": 1,
+            "alter": 0,
+            "beats": 1.0
+          },
+          {
+            "degree": 0,
+            "octave": 0,
+            "alter": 0,
+            "beats": 2.0
+          },
+          {
+            "degree": 1,
+            "octave": 1,
+            "alter": 0,
+            "beats": 2.0
+          },
+          {
+            "degree": 2,
+            "octave": 1,
+            "alter": 0,
+            "beats": 2.0
+          }
+        ]
+      },
+      "evolution": "She is hesitant single notes at first, then pleading with halting repeats, and in the end she dissolves into the bright texture of the closing cue."
+    }
+  ],
+  "chapters": [
+    {
+      "chapter": 1,
+      "uses": [
+        {
+          "melody": "main_theme",
+          "reason": "Gregor wakes transformed and worries about his train.",
+          "direction": "Low and dry, puzzled, with awkward small steps and long gaps, as if the tune were stuck behind a door."
+        },
+        {
+          "melody": "closed_room",
+          "reason": "He is confined to his room as the door is slammed shut.",
+          "direction": "A close muted pulse that tightens, with the turning figure circling and never leaving its place."
+        },
+        {
+          "melody": "mr_samsa",
+          "reason": "The father drives Gregor back with a stick.",
+          "direction": "Enters abruptly as a hard, blunt low pulse, threatening and without warmth."
+        }
+      ]
+    },
+    {
+      "chapter": 2,
+      "uses": [
+        {
+          "melody": "main_theme",
+          "reason": "Gregor lives his humble, lonely routine in his dark room.",
+          "direction": "Warmer and humbler, played softly over sparse felt piano, patient and a little wounded."
+        },
+        {
+          "melody": "grete_samsa",
+          "reason": "Grete feeds him and clears his room.",
+          "direction": "Tender and tentative, close to Gregor, with a small unsteadiness where her care strains."
+        },
+        {
+          "melody": "mrs_samsa",
+          "reason": "The mother faints, then pleads for his life.",
+          "direction": "Single trembling notes, fragile and halting, fading into long decay."
+        }
+      ]
+    },
+    {
+      "chapter": 3,
+      "uses": [
+        {
+          "melody": "grete_samsa",
+          "reason": "Grete plays violin and then declares Gregor must go.",
+          "direction": "Firm, bright and cold in the high register, confident, with the tenderness gone."
+        },
+        {
+          "melody": "mr_samsa",
+          "reason": "The father is revived and rules the household as it hardens.",
+          "direction": "A steady, insistent low pulse, a solid ground for the family's recovery."
+        },
+        {
+          "melody": "main_theme",
+          "reason": "Gregor dies at dawn, and the family leaves for the country.",
+          "direction": "Only a faint airless fragment of the head, fading into the pad and then absent."
+        }
+      ]
+    }
+  ]
+}

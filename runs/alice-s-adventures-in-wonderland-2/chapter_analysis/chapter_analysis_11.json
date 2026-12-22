@@ -1,0 +1,58 @@
+{
+  "arc_role": "climax build-up: the trial opens and the court's absurd authority closes in on Alice",
+  "link_to_previous": "The Gryphon's hurried dash from the Mock Turtle's song brings Alice straight into the court where the Knave is on trial for stealing the tarts.",
+  "surface_mood": [
+    "farcical",
+    "anxious",
+    "absurd"
+  ],
+  "narrative_undertone": "Beneath the comic muddle of the trial runs a faint chill: the Queen's threats are no longer idle fancy and the court's nonsense feels like it is tightening around Alice, hinting at a reckoning in which she must find her own voice.",
+  "tension": 0.6,
+  "intra_chapter_arc": "Alice's curious, amused observation of the court turns to mounting menace as witnesses are bullied, ending on the startling call of her own name.",
+  "setting": "The court of justice, with the King and Queen on their throne, jury-box and a table of tarts; daytime",
+  "narrative_pace": "brisk, dialogue-driven, comic with escalating menace",
+  "characters_present": [
+    {
+      "id": "alice",
+      "importance": 0.8
+    },
+    {
+      "id": "king_of_hearts",
+      "importance": 0.85
+    },
+    {
+      "id": "white_rabbit",
+      "importance": 0.7
+    },
+    {
+      "id": "hatter",
+      "importance": 0.7
+    },
+    {
+      "id": "queen_of_hearts",
+      "importance": 0.65
+    },
+    {
+      "id": "dormouse",
+      "importance": 0.45
+    },
+    {
+      "id": "march_hare",
+      "importance": 0.35
+    },
+    {
+      "id": "knave_of_hearts",
+      "importance": 0.25
+    },
+    {
+      "id": "bill_the_lizard",
+      "importance": 0.25
+    },
+    {
+      "id": "gryphon",
+      "importance": 0.2
+    }
+  ],
+  "chapter": 11,
+  "chapter_count": 12
+}

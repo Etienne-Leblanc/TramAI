@@ -1,0 +1,46 @@
+{
+  "arc_role": "climax and resolution",
+  "link_to_previous": "Called as the next witness at the end of the trial, Alice answers the summons, and her sudden growth sets off the final confrontation with the Queen's court.",
+  "surface_mood": [
+    "defiant",
+    "comic",
+    "tender"
+  ],
+  "narrative_undertone": "As the final chapter, it carries a faint nostalgia and the gentle ache of childhood passing, so the comedy of the trial is shadowed by wistful, dreamlike sweetness.",
+  "tension": 0.8,
+  "intra_chapter_arc": "Absurd courtroom farce builds into Alice's furious defiance, then breaks into sudden waking and settles into a calm, wistful, nostalgic reverie.",
+  "setting": "The court of justice, then the riverbank at late afternoon with the sun setting",
+  "narrative_pace": "quick, dialogue-driven in the trial, then slow and contemplative in the closing reverie",
+  "characters_present": [
+    {
+      "id": "alice",
+      "importance": 1.0
+    },
+    {
+      "id": "king_of_hearts",
+      "importance": 0.8
+    },
+    {
+      "id": "queen_of_hearts",
+      "importance": 0.7
+    },
+    {
+      "id": "white_rabbit",
+      "importance": 0.6
+    },
+    {
+      "id": "knave_of_hearts",
+      "importance": 0.4
+    },
+    {
+      "id": "alices_sister",
+      "importance": 0.5
+    },
+    {
+      "id": "bill_the_lizard",
+      "importance": 0.3
+    }
+  ],
+  "chapter": 12,
+  "chapter_count": 12
+}

@@ -1,0 +1,52 @@
+{
+  "dramatic_function": "Voice giddy bewilderment and tearful loneliness as size and sense of self slip, with water-like harp ripples that keep the dream fluid and slightly unsteady.",
+  "point_of_view": "Alice's inner world: a small, tearful, bewildered child whose sense of self wavers, heard from inside her feelings.",
+  "center_of_gravity": "Wistful bewilderment: a lonely, gently wobbling tenderness, wondering and a little tearful, held steady.",
+  "surface_layer": "A celesta in A minor plays soft, high, two-note figures that drift between registers and thin out, while a harp ripples with slow, water-like arpeggios beneath. Mood is wistful, bewildered and tender.",
+  "undertone_layer": "A quiet, low sustained note on muted strings with a faint added second gives a thread of loneliness and unsteady footing, only a shadow beneath the surface.",
+  "key": "A minor",
+  "tempo_bpm": 66,
+  "valence": -0.2,
+  "arousal": 0.22,
+  "voices": [
+    {
+      "instrument": "celesta",
+      "role": "lead",
+      "motif_of": "alice",
+      "phrase": "A soft celesta plays hesitant two-note figures drifting between high registers."
+    },
+    {
+      "instrument": "harp",
+      "role": "counterline",
+      "motif_of": null,
+      "phrase": "A harp ripples slow arpeggios like flowing water."
+    },
+    {
+      "instrument": "muted strings",
+      "role": "pad",
+      "motif_of": null,
+      "phrase": "Muted strings hold a low pad with a faint added second."
+    }
+  ],
+  "mood_words": [
+    "wistful",
+    "bewildered",
+    "tender"
+  ],
+  "energy": "quietly unsteady but unhurried",
+  "texture": "gently rippling, light texture",
+  "continuity": {
+    "kept": "The celesta as the lead, the muted strings pad, and the warm wooden room with soft natural reverb carry over from the opening.",
+    "changed": "The mode turns from C major to A minor and the harp enters with water-like ripples, while the celesta drifts between registers and the pizzicato recedes, marking the size troubles and tears."
+  },
+  "chapter_exclusions": [
+    "ticking clock",
+    "bells chiming hours",
+    "music box cliché",
+    "cartoon sound effects"
+  ],
+  "justification": "none",
+  "chapter": 2,
+  "prompt": "Dreamlike instrumental chamber ambient underscore in A minor, 66 BPM. A soft celesta plays hesitant two-note figures drifting between high registers. A harp ripples slow arpeggios like flowing water. Muted strings hold a low pad with a faint added second. Wistful, bewildered and tender, quietly unsteady but unhurried. Gently rippling, light texture. Steady energy and constant texture from the first second to the last. Intimate, close-mic'd chamber recording in a small wooden room, soft natural reverb, warm analog tape tone.",
+  "negative_prompt": "vocals, singing, voice, choir, lyrics, drums, percussion, beat, intro, outro, fade in, fade out, build-up, crescendo, sudden hits, sound effects, music box cliché, toy piano, circus calliope, carnival organ, oom-pah waltz, harpsichord, cartoon sound effects, xylophone slapstick, ticking clock, tuba, bells chiming hours, children's choir, gothic organ, sleigh bells"
+}

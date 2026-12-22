@@ -1,0 +1,12 @@
+{
+  "chapter": 11,
+  "prompt": "Dreamlike instrumental chamber ambient underscore in F minor, 72 BPM. Pizzicato strings pluck stiff, dry, evenly spaced notes in a middle register like a formal procession. Muted strings sustain low, dense, close-voiced chords with a tight, pressured bow tone. A celesta adds a few soft, high, glassy single notes. Tense, anxious and uneasy, restrained but tightening. Dense, evenly pulsed texture. Steady energy and constant texture from the first second to the last. Intimate, close-mic'd chamber recording in a small wooden room, soft natural reverb, warm analog tape tone.",
+  "negative_prompt": "vocals, singing, voice, choir, lyrics, drums, percussion, beat, intro, outro, fade in, fade out, build-up, crescendo, sudden hits, sound effects, music box cliché, toy piano, circus calliope, carnival organ, oom-pah waltz, harpsichord, cartoon sound effects, xylophone slapstick, ticking clock, tuba, bells chiming hours, children's choir, gothic organ, sleigh bells",
+  "requested_bpm": 72,
+  "requested_duration_s": 170.0,
+  "requested_seed": 42,
+  "seed": 42,
+  "model": "stable-audio-3-medium",
+  "generation_time_s": 10.843999999997322,
+  "cost_usd": 0.0376
+}

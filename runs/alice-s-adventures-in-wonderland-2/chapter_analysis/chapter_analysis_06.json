@@ -1,0 +1,30 @@
+{
+  "arc_role": "rising action: Alice's first encounters with chaotic domestic madness and the Cheshire Cat's guiding, unsettling logic, leading her toward the tea-party",
+  "link_to_previous": "Having shrunk to nine inches with the mushroom, Alice approaches the little house she saw at the end of the previous chapter and finds it is the Duchess's home.",
+  "surface_mood": [
+    "chaotic",
+    "comic",
+    "uneasy"
+  ],
+  "narrative_undertone": "Beneath the slapstick violence and nonsense lies a creeping sense of arbitrary authority and casual menace, with the Cat's calm grin hinting that the world's madness is deeper and more inescapable than it seems.",
+  "tension": 0.5,
+  "intra_chapter_arc": "From puzzled comedy at the door, through the frantic peppery kitchen turmoil and the baby's strange transformation, to the calm, eerie conversation with the vanishing Cat and a nervous approach to the next house.",
+  "setting": "The Duchess's smoky kitchen and the wood outside, daytime",
+  "narrative_pace": "brisk, dialogue-driven with bursts of slapstick action",
+  "characters_present": [
+    {
+      "id": "alice",
+      "importance": 1.0
+    },
+    {
+      "id": "duchess",
+      "importance": 0.8
+    },
+    {
+      "id": "cheshire_cat",
+      "importance": 0.75
+    }
+  ],
+  "chapter": 6,
+  "chapter_count": 12
+}

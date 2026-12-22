@@ -1,0 +1,60 @@
+{
+  "chapter": 4,
+  "prompt": "Instrumental chamber ambient underscore in G minor, 58 BPM. A solo cello plays hollow, trembling long notes, low register. A warm synth pad holds a deep, dark drone. Muted strings sustain tight dissonant intervals, slow tremolo. A felt piano adds a few fragile high notes. Bleak, ominous and fragile, quietly tense. Dark, dense, low texture. Steady energy and constant texture from the first second to the last. Intimate, close-mic'd chamber recording in a warm wooden room, soft natural reverb, gentle analog tape tone.",
+  "negative_prompt": "vocals, singing, voice, choir, lyrics, drums, percussion, beat, intro, outro, fade in, fade out, build-up, crescendo, sudden hits, sound effects, sleigh bells, jingle bells, Christmas carols, church organ, harpsichord, brass fanfare, waltz, music box, bagpipes, tubular bells, electric guitar, dramatic orchestral hits, harp arpeggios, bright celesta, sudden loud accents, dance rhythms",
+  "requested_bpm": 58,
+  "requested_duration_s": 137.64,
+  "requested_seed": 42,
+  "seed": 42,
+  "model": "stable-audio-3-medium",
+  "generation_time_s": 14.827999999979511,
+  "cost_usd": 0.0417,
+  "guide": {
+    "chapter": 4,
+    "beats_per_bar": 4,
+    "bars": 30,
+    "cycles": 3,
+    "start_s": 4.0,
+    "loop_s": 124.13793103448276,
+    "duration_s": 137.64,
+    "lines": [
+      {
+        "melody": "shadow_to_come",
+        "part": "lead",
+        "instrument": "warm synth pad",
+        "solo": null,
+        "take": null,
+        "heard": null,
+        "harmony": null
+      },
+      {
+        "melody": "shadow_to_come",
+        "part": "backing",
+        "instrument": "muted strings",
+        "solo": "muted_strings_1.wav",
+        "take": 1,
+        "heard": null,
+        "harmony": 0.58
+      },
+      {
+        "melody": "main_theme",
+        "part": "lead",
+        "instrument": "solo cello",
+        "solo": "solo_cello_1.wav",
+        "take": 1,
+        "heard": 1.0,
+        "harmony": 0.84
+      },
+      {
+        "melody": "main_theme",
+        "part": "backing",
+        "instrument": "warm synth pad",
+        "solo": null,
+        "take": null,
+        "heard": null,
+        "harmony": null
+      }
+    ]
+  },
+  "guide_noise": 0.5
+}

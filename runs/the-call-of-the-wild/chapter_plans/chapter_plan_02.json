@@ -1,0 +1,52 @@
+{
+  "dramatic_function": "Voice Buck's cold, watchful adaptation to a harsher world, with a faint low ancestral resonance stirring underneath, so the reader feels hardening and instinct rather than events.",
+  "point_of_view": "Buck's inner animal world: body, hunger, alertness, and the first dim pull of something older.",
+  "center_of_gravity": "Grim, watchful adaptation: cold, alert, braced and learning, with a quiet primal stirring beneath.",
+  "surface_layer": "A solo cello turns dry and low with rough bow pressure, playing short, deliberate phrases in D minor over a steady open-fifth drone, austere and wary.",
+  "undertone_layer": "A faint, breathy alto flute in its lowest register hovers over the drone like a distant hollow call, a quiet wild resonance that only shades the harmony.",
+  "key": "D minor",
+  "tempo_bpm": 70,
+  "valence": -0.5,
+  "arousal": 0.4,
+  "voices": [
+    {
+      "instrument": "solo cello",
+      "role": "lead",
+      "motif_of": "buck",
+      "phrase": "A solo cello plays dry, rough-bowed phrases in its low register."
+    },
+    {
+      "instrument": "bowed double bass",
+      "role": "drone",
+      "motif_of": null,
+      "phrase": "A bowed double bass sustains a low open fifth on D and A."
+    },
+    {
+      "instrument": "alto flute",
+      "role": "color",
+      "motif_of": null,
+      "phrase": "An alto flute breathes a faint, hollow line in its lowest register."
+    }
+  ],
+  "mood_words": [
+    "austere",
+    "wary",
+    "brooding"
+  ],
+  "energy": "restrained and watchful",
+  "texture": "sparse, slow-moving texture",
+  "continuity": {
+    "kept": "The solo cello as lead, the low bowed bass drone on D, and the spacious wooden-hall sound.",
+    "changed": "The key shifts from F major to D minor and the cello turns dry and rough instead of warm and round; the muted string pad gives way to a faint alto flute, which carries the ancestral undertone."
+  },
+  "chapter_exclusions": [
+    "harp",
+    "bright arpeggios",
+    "percussion",
+    "bells"
+  ],
+  "justification": "none",
+  "chapter": 2,
+  "prompt": "Instrumental chamber ambient underscore in D minor, 70 BPM. A solo cello plays dry, rough-bowed phrases in its low register. A bowed double bass sustains a low open fifth on D and A. An alto flute breathes a faint, hollow line in its lowest register. Austere, wary and brooding, restrained and watchful. Sparse, slow-moving texture. Steady energy and constant texture from the first second to the last. Spacious, close-mic'd chamber recording in a large wooden hall, soft natural reverb, warm analog tape tone.",
+  "negative_prompt": "vocals, singing, voice, choir, lyrics, drums, percussion, beat, intro, outro, fade in, fade out, build-up, crescendo, sudden hits, sound effects, sleigh bells, jingle bells, bells, snow, winter, howling, barking, wolf, folk fiddle, banjo, accordion, acoustic guitar, saloon piano, western twang, Celtic, tribal drums, war drums, brass fanfare, epic trailer percussion, harp, bright arpeggios"
+}

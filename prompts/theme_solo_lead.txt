@@ -1,0 +1,1 @@
+TrackType: Instrument, $player playing a slow, expressive melody, unaccompanied, natural acoustic tone, close-mic'd in a warm wooden room, soft natural reverb

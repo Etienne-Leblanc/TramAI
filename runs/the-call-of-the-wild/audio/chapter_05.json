@@ -1,0 +1,12 @@
+{
+  "chapter": 5,
+  "prompt": "Instrumental chamber ambient underscore in C minor, 58 BPM. A solo cello plays dry, heavy, dragging phrases in its low register. Muted strings keep a slow, thin tremolo beneath. A warm synth pad holds one faint, soft major chord far behind. Desperate, grim and exhausted, restrained and slow. Thin, dragging texture. Steady energy and constant texture from the first second to the last. Spacious, close-mic'd chamber recording in a large wooden hall, soft natural reverb, warm analog tape tone.",
+  "negative_prompt": "vocals, singing, voice, choir, lyrics, drums, percussion, beat, intro, outro, fade in, fade out, build-up, crescendo, sudden hits, sound effects, sleigh bells, jingle bells, bells, snow, winter, howling, barking, wolf, folk fiddle, banjo, accordion, acoustic guitar, saloon piano, western twang, Celtic, tribal drums, war drums, brass fanfare, epic trailer percussion, harp, bright arpeggios, piano, alto flute",
+  "requested_bpm": 58,
+  "requested_duration_s": 170.0,
+  "requested_seed": 42,
+  "seed": 42,
+  "model": "stable-audio-3-medium",
+  "generation_time_s": 10.171000000002095,
+  "cost_usd": 0.0376
+}

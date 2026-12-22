@@ -1,0 +1,109 @@
+{
+  "instrument": "solo clarinet",
+  "prompt": "TrackType: Instrument, a solo clarinet playing a slow, expressive melody, unaccompanied, natural acoustic tone, close-mic'd in a warm wooden room, soft natural reverb",
+  "noise": 0.64,
+  "seed": 42,
+  "duration_s": 166.5,
+  "cost_usd": 0.0417,
+  "takes": [
+    {
+      "passage": "560c4caa90b9",
+      "chapter": 1,
+      "melody": "jacob_marley",
+      "part": "lead",
+      "take": 0,
+      "start_s": 0.0,
+      "length_s": 16.0,
+      "heard": 1.0,
+      "harmony": 0.82
+    },
+    {
+      "passage": "560c4caa90b9",
+      "chapter": 1,
+      "melody": "jacob_marley",
+      "part": "lead",
+      "take": 1,
+      "start_s": 18.5,
+      "length_s": 16.0,
+      "heard": 1.0,
+      "harmony": 0.82
+    },
+    {
+      "passage": "560c4caa90b9",
+      "chapter": 1,
+      "melody": "jacob_marley",
+      "part": "lead",
+      "take": 2,
+      "start_s": 37.0,
+      "length_s": 16.0,
+      "heard": 1.0,
+      "harmony": 0.84
+    },
+    {
+      "passage": "560c4caa90b9",
+      "chapter": 1,
+      "melody": "jacob_marley",
+      "part": "lead",
+      "take": 3,
+      "start_s": 55.5,
+      "length_s": 16.0,
+      "heard": 1.0,
+      "harmony": 0.83
+    },
+    {
+      "passage": "560c4caa90b9",
+      "chapter": 1,
+      "melody": "jacob_marley",
+      "part": "lead",
+      "take": 4,
+      "start_s": 74.0,
+      "length_s": 16.0,
+      "heard": 1.0,
+      "harmony": 0.81
+    },
+    {
+      "passage": "560c4caa90b9",
+      "chapter": 1,
+      "melody": "jacob_marley",
+      "part": "lead",
+      "take": 5,
+      "start_s": 92.5,
+      "length_s": 16.0,
+      "heard": 1.0,
+      "harmony": 0.82
+    },
+    {
+      "passage": "560c4caa90b9",
+      "chapter": 1,
+      "melody": "jacob_marley",
+      "part": "lead",
+      "take": 6,
+      "start_s": 111.0,
+      "length_s": 16.0,
+      "heard": 1.0,
+      "harmony": 0.82
+    },
+    {
+      "passage": "560c4caa90b9",
+      "chapter": 1,
+      "melody": "jacob_marley",
+      "part": "lead",
+      "take": 7,
+      "start_s": 129.5,
+      "length_s": 16.0,
+      "heard": 1.0,
+      "harmony": 0.8
+    },
+    {
+      "passage": "560c4caa90b9",
+      "chapter": 1,
+      "melody": "jacob_marley",
+      "part": "lead",
+      "take": 8,
+      "start_s": 148.0,
+      "length_s": 16.0,
+      "heard": 1.0,
+      "harmony": 0.83
+    }
+  ]
+}

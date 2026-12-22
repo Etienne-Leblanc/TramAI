@@ -1,0 +1,12 @@
+{
+  "chapter": 3,
+  "prompt": "Instrumental chamber ambient underscore in B-flat minor, 60 BPM. A solo violin sings long, thin, clear high notes. A bass clarinet breathes a faint, airy low tone. A solo cello plays slow, steady, blunt low pulses. A warm synth pad holds pale, hollow open fifths. Melancholy, desolate and hollow, quietly weary. Slow, sparse, cool texture. Steady energy and constant texture from the first second to the last. Intimate, close-mic'd chamber recording in a small padded room, soft short reverb, warm analog tape tone.",
+  "negative_prompt": "",
+  "requested_bpm": 60,
+  "requested_duration_s": 120.0,
+  "requested_seed": 42,
+  "seed": null,
+  "model": "elevenlabs-music-2-5",
+  "generation_time_s": 84.56300000000192,
+  "cost_usd": 1.2
+}

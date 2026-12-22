@@ -1,0 +1,120 @@
+{
+  "instrument": "solo cello",
+  "prompt": "TrackType: Instrument, a solo cello playing a slow, expressive melody, unaccompanied, natural acoustic tone, close-mic'd in a warm wooden room, soft natural reverb",
+  "noise": 0.64,
+  "seed": 42,
+  "duration_s": 251.88,
+  "cost_usd": 0.0417,
+  "takes": [
+    {
+      "passage": "d6003e4ad5fc",
+      "chapter": 1,
+      "melody": "main_theme",
+      "part": "lead",
+      "take": 0,
+      "start_s": 0.0,
+      "length_s": 20.0,
+      "heard": 1.0,
+      "harmony": 0.62
+    },
+    {
+      "passage": "78c729859230",
+      "chapter": 2,
+      "melody": "main_theme",
+      "part": "lead",
+      "take": 0,
+      "start_s": 22.5,
+      "length_s": 29.09090909090909,
+      "heard": 0.875,
+      "harmony": 0.91
+    },
+    {
+      "passage": "7374e7b787a7",
+      "chapter": 3,
+      "melody": "shadow_to_come",
+      "part": "backing",
+      "take": 0,
+      "start_s": 54.09090909090909,
+      "length_s": 16.216216216216218,
+      "heard": null,
+      "harmony": 0.88
+    },
+    {
+      "passage": "7bb16ca2b5b0",
+      "chapter": 4,
+      "melody": "main_theme",
+      "part": "lead",
+      "take": 0,
+      "start_s": 72.80712530712532,
+      "length_s": 16.551724137931036,
+      "heard": 1.0,
+      "harmony": 0.83
+    },
+    {
+      "passage": "1c3a13a8ca9a",
+      "chapter": 5,
+      "melody": "main_theme",
+      "part": "lead",
+      "take": 0,
+      "start_s": 91.85884944505635,
+      "length_s": 31.578947368421055,
+      "heard": 1.0,
+      "harmony": 0.95
+    },
+    {
+      "passage": "d6003e4ad5fc",
+      "chapter": 1,
+      "melody": "main_theme",
+      "part": "lead",
+      "take": 1,
+      "start_s": 125.9377968134774,
+      "length_s": 20.0,
+      "heard": 1.0,
+      "harmony": 0.6
+    },
+    {
+      "passage": "78c729859230",
+      "chapter": 2,
+      "melody": "main_theme",
+      "part": "lead",
+      "take": 1,
+      "start_s": 148.4377968134774,
+      "length_s": 29.09090909090909,
+      "heard": 0.875,
+      "harmony": 0.9
+    },
+    {
+      "passage": "7374e7b787a7",
+      "chapter": 3,
+      "melody": "shadow_to_come",
+      "part": "backing",
+      "take": 1,
+      "start_s": 180.0287059043865,
+      "length_s": 16.216216216216218,
+      "heard": null,
+      "harmony": 0.86
+    },
+    {
+      "passage": "7bb16ca2b5b0",
+      "chapter": 4,
+      "melody": "main_theme",
+      "part": "lead",
+      "take": 1,
+      "start_s": 198.74492212060272,
+      "length_s": 16.551724137931036,
+      "heard": 1.0,
+      "harmony": 0.84
+    },
+    {
+      "passage": "1c3a13a8ca9a",
+      "chapter": 5,
+      "melody": "main_theme",
+      "part": "lead",
+      "take": 1,
+      "start_s": 217.79664625853377,
+      "length_s": 31.578947368421055,
+      "heard": 0.9523809523809523,
+      "harmony": 0.95
+    }
+  ]
+}

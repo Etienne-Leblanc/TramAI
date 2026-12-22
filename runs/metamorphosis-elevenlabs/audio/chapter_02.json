@@ -1,0 +1,12 @@
+{
+  "chapter": 2,
+  "prompt": "Instrumental chamber ambient underscore in G minor, 62 BPM. A bass clarinet sustains slow, warm, low tones with wavering pitch. A felt piano places sparse, gentle middle-register notes. Muted strings hold a low open drone. A solo violin sings a thin, tentative high line. Melancholy, anxious and tender, quietly strained. Sparse, slow-moving texture. Steady energy and constant texture from the first second to the last. Intimate, close-mic'd chamber recording in a small padded room, soft short reverb, warm analog tape tone.",
+  "negative_prompt": "",
+  "requested_bpm": 62,
+  "requested_duration_s": 120.0,
+  "requested_seed": 42,
+  "seed": null,
+  "model": "elevenlabs-music-2-5",
+  "generation_time_s": 31.92199999999866,
+  "cost_usd": 1.2
+}

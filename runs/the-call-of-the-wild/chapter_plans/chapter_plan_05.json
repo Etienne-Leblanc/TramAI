@@ -1,0 +1,53 @@
+{
+  "dramatic_function": "Hold the grinding exhaustion and hollow desperation of a depleted body, with a faint thread of warmth glowing beneath, so the reader feels the toil as a long, unrelieved drag.",
+  "point_of_view": "Buck's inner animal world: a starved, aching body pressing on by dull instinct, with a distant sense of something gentler waiting.",
+  "center_of_gravity": "Grinding, hollow exhaustion: a heavy, dragging weariness that keeps moving because it has no choice.",
+  "surface_layer": "A solo cello in C minor plays dry, heavy, dragging phrases in its low register, while thin muted strings keep a slow, weary tremolo pulse. The mood words are desperate, grim and exhausted.",
+  "undertone_layer": "A warm synth pad holds one faint, soft major chord, borrowed from the relative major, glowing quietly far behind the strings as a thread of tenderness.",
+  "key": "C minor",
+  "tempo_bpm": 58,
+  "valence": -0.7,
+  "arousal": 0.45,
+  "voices": [
+    {
+      "instrument": "solo cello",
+      "role": "lead",
+      "motif_of": "buck",
+      "phrase": "A solo cello plays dry, heavy, dragging phrases in its low register."
+    },
+    {
+      "instrument": "muted strings",
+      "role": "pulse",
+      "motif_of": null,
+      "phrase": "Muted strings keep a slow, thin tremolo beneath."
+    },
+    {
+      "instrument": "warm synth pad",
+      "role": "color",
+      "motif_of": null,
+      "phrase": "A warm synth pad holds one faint, soft major chord far behind."
+    }
+  ],
+  "mood_words": [
+    "desperate",
+    "grim",
+    "exhausted"
+  ],
+  "energy": "restrained and slow",
+  "texture": "thin, dragging texture",
+  "continuity": {
+    "kept": "The solo cello as lead with its low, bowed character, and the spacious wooden-hall sound with its soft natural reverb.",
+    "changed": "The key moves to C minor and the cello turns dry and heavy with a tremolo pulse from muted strings. The flute and the heavy bass fall away, and a faint warm pad takes over the thread of hope."
+  },
+  "chapter_exclusions": [
+    "harp",
+    "bright arpeggios",
+    "percussion",
+    "piano",
+    "alto flute"
+  ],
+  "justification": "Key follows the arc entry's C minor. Tempo of 58 BPM sits near the bottom of the bible's range to convey dragging exhaustion. Arousal is set slightly below the arc's 0.5 to keep the loop restrained, with tension carried by the tremolo pulse and dry bowing. Harp stays out because the rival's motif has vanished, and the piano is held back so its warmth stays unspent, with a pad carrying the faint thread of tenderness. Phrases are shortened to keep the assembled prompt near 78 words.",
+  "chapter": 5,
+  "prompt": "Instrumental chamber ambient underscore in C minor, 58 BPM. A solo cello plays dry, heavy, dragging phrases in its low register. Muted strings keep a slow, thin tremolo beneath. A warm synth pad holds one faint, soft major chord far behind. Desperate, grim and exhausted, restrained and slow. Thin, dragging texture. Steady energy and constant texture from the first second to the last. Spacious, close-mic'd chamber recording in a large wooden hall, soft natural reverb, warm analog tape tone.",
+  "negative_prompt": "vocals, singing, voice, choir, lyrics, drums, percussion, beat, intro, outro, fade in, fade out, build-up, crescendo, sudden hits, sound effects, sleigh bells, jingle bells, bells, snow, winter, howling, barking, wolf, folk fiddle, banjo, accordion, acoustic guitar, saloon piano, western twang, Celtic, tribal drums, war drums, brass fanfare, epic trailer percussion, harp, bright arpeggios, piano, alto flute"
+}

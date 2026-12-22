@@ -1,0 +1,59 @@
+{
+  "dramatic_function": "Voice Gregor's lonely, humble routine in his dark room, with fragile, provisional care arriving from outside the door and a growing ache that something is wearing thin.",
+  "point_of_view": "Gregor's inner world, heard from his closed room: warmer and more humble than before, listening to careful steps outside.",
+  "center_of_gravity": "Humble, melancholy loneliness with a quiet claustrophobic ache, the state of waiting in a dim room for small, careful acts of care.",
+  "surface_layer": "A bass clarinet leads in its low register with warm, rounded, slow held tones and soft wavering pitch in G minor with a Dorian tinge, answered by sparse felt piano; the mood is melancholy, close and slightly anxious.",
+  "undertone_layer": "A thin, high solo violin line wavers softly now and then over the low drone, a fragile tenderness that sounds strained and provisional.",
+  "key": "G minor",
+  "tempo_bpm": 62,
+  "valence": -0.55,
+  "arousal": 0.38,
+  "voices": [
+    {
+      "instrument": "bass clarinet",
+      "role": "lead",
+      "motif_of": "gregor_samsa",
+      "phrase": "A bass clarinet sustains slow, warm, low tones with wavering pitch."
+    },
+    {
+      "instrument": "felt piano",
+      "role": "counterline",
+      "motif_of": null,
+      "phrase": "A felt piano places sparse, gentle middle-register notes."
+    },
+    {
+      "instrument": "muted strings",
+      "role": "drone",
+      "motif_of": null,
+      "phrase": "Muted strings hold a low open drone."
+    },
+    {
+      "instrument": "solo violin",
+      "role": "color",
+      "motif_of": "grete_samsa",
+      "phrase": "A solo violin sings a thin, tentative high line."
+    }
+  ],
+  "mood_words": [
+    "melancholy",
+    "anxious",
+    "tender"
+  ],
+  "energy": "quietly strained",
+  "texture": "Sparse, slow-moving texture",
+  "continuity": {
+    "kept": "The bass clarinet remains the lead in the same dim, close, padded chamber space, with the muted strings drone beneath it.",
+    "changed": "The bass clarinet turns warmer and more humble and gains a sparse felt piano; the celesta and cello pulse give way to a thin solo violin as the fragile undertone, and the key moves from D minor to G minor."
+  },
+  "chapter_exclusions": [
+    "insect buzzing",
+    "sound effects",
+    "sharp stingers",
+    "loud climaxes",
+    "fast ostinato"
+  ],
+  "justification": "The key and valence follow the arc entry; the tempo rises slightly to 62 BPM and the solo cello pulse is left out because the father's heavy pulse belongs to the chapter's later stage and this loop holds the quiet routine. Phrases are shortened to keep the assembled prompt near 80 words.",
+  "chapter": 2,
+  "prompt": "Instrumental chamber ambient underscore in G minor, 62 BPM. A bass clarinet sustains slow, warm, low tones with wavering pitch. A felt piano places sparse, gentle middle-register notes. Muted strings hold a low open drone. A solo violin sings a thin, tentative high line. Melancholy, anxious and tender, quietly strained. Sparse, slow-moving texture. Steady energy and constant texture from the first second to the last. Intimate, close-mic'd chamber recording in a small padded room, soft short reverb, warm analog tape tone.",
+  "negative_prompt": "vocals, singing, voice, choir, lyrics, drums, percussion, beat, intro, outro, fade in, fade out, build-up, crescendo, sudden hits, sound effects, insect buzzing, screeching strings, horror stingers, circus music, waltz, accordion, harpsichord, brass fanfare, vocal pads, cheerful pizzicato, sharp stingers, loud climaxes, fast ostinato"
+}

@@ -1,0 +1,53 @@
+{
+  "dramatic_function": "Hold the peppery, chaotic domestic unease of the smoky kitchen, with a calm, eerie harp floating above it as a guide, so the reader feels wary, brisk uneasiness with a hint of arbitrary menace beneath.",
+  "point_of_view": "Alice's wary inner world: a curious child watching a bewildering, bustling household with guarded caution.",
+  "center_of_gravity": "Wary, peppery unease: brisk and slightly chaotic on the surface, held steady as the state the reader lives in for most of the kitchen scenes, rather than the calm of the closing conversation.",
+  "surface_layer": "Fussy, quick pizzicato strings and a restless solo clarinet in E minor carry a brisk, crowded, slightly comic unease. Mood is uneasy, chaotic and wry.",
+  "undertone_layer": "A calm harp plays a single floating line of glassy high harmonics that fade away on each phrase, a quiet eerie colour above the bustle that only hints at something deeper.",
+  "key": "E minor",
+  "tempo_bpm": 76,
+  "valence": -0.3,
+  "arousal": 0.48,
+  "voices": [
+    {
+      "instrument": "pizzicato strings",
+      "role": "lead",
+      "motif_of": "white_rabbit",
+      "phrase": "Pizzicato strings play quick, dry, fussy plucks in a middle register."
+    },
+    {
+      "instrument": "solo clarinet",
+      "role": "counterline",
+      "motif_of": null,
+      "phrase": "A solo clarinet answers with short, restless, reedy phrases."
+    },
+    {
+      "instrument": "harp",
+      "role": "color",
+      "motif_of": "cheshire_cat",
+      "phrase": "A harp floats slow, glassy high harmonics that fade away."
+    }
+  ],
+  "mood_words": [
+    "uneasy",
+    "chaotic",
+    "wry"
+  ],
+  "energy": "brisk but restrained",
+  "texture": "Busy plucked texture, calm line above",
+  "continuity": {
+    "kept": "The warm wooden room with soft natural reverb, the clarinet as a reedy mid-register voice, and the plain pizzicato pulse carry over from the previous cue.",
+    "changed": "The slow, hazy drift gives way to a brisker, more crowded plucked texture in E minor at a higher tempo, and a floating harp replaces the low bassoon note as the undertone."
+  },
+  "chapter_exclusions": [
+    "cartoon sound effects",
+    "xylophone slapstick",
+    "circus calliope",
+    "ticking clock",
+    "drums"
+  ],
+  "justification": "The celesta and the muted-strings pad are left out so the plucked strings lead the crowded kitchen, the harp stands alone as the calm, eerie guide, and the prompt stays short; the tempo sits near the top of the bible range for the brisk bustle.",
+  "chapter": 6,
+  "prompt": "Dreamlike instrumental chamber ambient underscore in E minor, 76 BPM. Pizzicato strings play quick, dry, fussy plucks in a middle register. A solo clarinet answers with short, restless, reedy phrases. A harp floats slow, glassy high harmonics that fade away. Uneasy, chaotic and wry, brisk but restrained. Busy plucked texture, calm line above. Steady energy and constant texture from the first second to the last. Intimate, close-mic'd chamber recording in a small wooden room, soft natural reverb, warm analog tape tone.",
+  "negative_prompt": "vocals, singing, voice, choir, lyrics, drums, percussion, beat, intro, outro, fade in, fade out, build-up, crescendo, sudden hits, sound effects, music box cliché, toy piano, circus calliope, carnival organ, oom-pah waltz, harpsichord, cartoon sound effects, xylophone slapstick, ticking clock, tuba, bells chiming hours, children's choir, gothic organ, sleigh bells"
+}

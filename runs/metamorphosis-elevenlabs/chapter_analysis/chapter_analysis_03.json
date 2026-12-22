@@ -1,0 +1,42 @@
+{
+  "arc_role": "resolution",
+  "link_to_previous": "Picking up after the apple lodges in Gregor's back, the chapter shows a month and more of festering injury and family exhaustion, which hardens into Grete's rejection and ends in Gregor's death and the family's release.",
+  "surface_mood": [
+    "melancholy",
+    "desolate",
+    "bleakly relieved"
+  ],
+  "narrative_undertone": "Beneath the weary domestic routine runs a quiet sense of things wearing thin: the family's patience is a fragile thread, and the final sunlit calm carries a cold, uneasy hollowness rather than true warmth.",
+  "tension": 0.8,
+  "intra_chapter_arc": "From dim, weary stagnation and neglect it builds to the violin scene, Grete's verdict and Gregor's quiet death, then eases into a bright, almost cheerful release on the tram.",
+  "setting": "The Samsa flat, from evening in Gregor's dark room and the living room through the night to early morning, then a tram ride into sunlit countryside at the end of March",
+  "narrative_pace": "slow and observational at first, accelerating through the violin scene and ultimatum, then calm and brisk at the close",
+  "characters_present": [
+    {
+      "id": "gregor_samsa",
+      "importance": 1.0
+    },
+    {
+      "id": "grete_samsa",
+      "importance": 0.85
+    },
+    {
+      "id": "mr_samsa",
+      "importance": 0.75
+    },
+    {
+      "id": "mrs_samsa",
+      "importance": 0.65
+    },
+    {
+      "id": "the_middle_gentleman",
+      "importance": 0.6
+    },
+    {
+      "id": "the_charwoman",
+      "importance": 0.55
+    }
+  ],
+  "chapter": 3,
+  "chapter_count": 3
+}

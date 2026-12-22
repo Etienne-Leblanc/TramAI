@@ -1,0 +1,12 @@
+{
+  "chapter": 1,
+  "prompt": "Instrumental dark chamber ambient underscore in D minor, 60 BPM. A solo cello plays slow, legato, reflective phrases in its warm middle-low register. A warm synth pad holds soft, hazy open fifths on D. A bass clarinet breathes a faint, distant, hollow tone in its lowest register. Brooding, hypnotic and uneasy, quietly uneasy, unhurried. Sparse, hazy, slow-breathing texture. Steady energy and constant texture from the first second to the last. Intimate chamber recording in a large dim stone hall, soft long natural reverb, warm analog tape tone, close and hushed.",
+  "negative_prompt": "vocals, singing, voice, choir, lyrics, drums, percussion, beat, intro, outro, fade in, fade out, build-up, crescendo, sudden hits, sound effects, tribal drums, African percussion, djembe, world music chants, jungle ambience, bird calls, sea shanty, accordion, brass fanfare, military snare, orchestral hits, vocal pads, bagpipes, pirate, bright bells, fast arpeggios",
+  "requested_bpm": 60,
+  "requested_duration_s": 170.0,
+  "requested_seed": 42,
+  "seed": 42,
+  "model": "stable-audio-3-medium",
+  "generation_time_s": 11.781000000002678,
+  "cost_usd": 0.0376
+}

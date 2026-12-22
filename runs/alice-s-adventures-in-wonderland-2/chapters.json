@@ -1,0 +1,105 @@
+{
+  "book_id": "alice-s-adventures-in-wonderland-2",
+  "source": "data/books/alice-s-adventures-in-wonderland-2.txt",
+  "title": "Alice's Adventures in Wonderland",
+  "author": "Lewis Carroll",
+  "chapters": [
+    {
+      "number": 1,
+      "heading": "CHAPTER I.",
+      "title": "",
+      "part": null,
+      "word_count": 2184,
+      "file": "chapters/chapter_01.txt"
+    },
+    {
+      "number": 2,
+      "heading": "CHAPTER II.",
+      "title": "",
+      "part": null,
+      "word_count": 2097,
+      "file": "chapters/chapter_02.txt"
+    },
+    {
+      "number": 3,
+      "heading": "CHAPTER III.",
+      "title": "",
+      "part": null,
+      "word_count": 1700,
+      "file": "chapters/chapter_03.txt"
+    },
+    {
+      "number": 4,
+      "heading": "CHAPTER IV.",
+      "title": "",
+      "part": null,
+      "word_count": 2614,
+      "file": "chapters/chapter_04.txt"
+    },
+    {
+      "number": 5,
+      "heading": "CHAPTER V.",
+      "title": "",
+      "part": null,
+      "word_count": 2184,
+      "file": "chapters/chapter_05.txt"
+    },
+    {
+      "number": 6,
+      "heading": "CHAPTER VI.",
+      "title": "",
+      "part": null,
+      "word_count": 2591,
+      "file": "chapters/chapter_06.txt"
+    },
+    {
+      "number": 7,
+      "heading": "CHAPTER VII.",
+      "title": "",
+      "part": null,
+      "word_count": 2285,
+      "file": "chapters/chapter_07.txt"
+    },
+    {
+      "number": 8,
+      "heading": "CHAPTER VIII.",
+      "title": "",
+      "part": null,
+      "word_count": 2485,
+      "file": "chapters/chapter_08.txt"
+    },
+    {
+      "number": 9,
+      "heading": "CHAPTER IX.",
+      "title": "",
+      "part": null,
+      "word_count": 2270,
+      "file": "chapters/chapter_09.txt"
+    },
+    {
+      "number": 10,
+      "heading": "CHAPTER X.",
+      "title": "",
+      "part": null,
+      "word_count": 2028,
+      "file": "chapters/chapter_10.txt"
+    },
+    {
+      "number": 11,
+      "heading": "CHAPTER XI.",
+      "title": "",
+      "part": null,
+      "word_count": 1876,
+      "file": "chapters/chapter_11.txt"
+    },
+    {
+      "number": 12,
+      "heading": "CHAPTER XII.",
+      "title": "",
+      "part": null,
+      "word_count": 2101,
+      "file": "chapters/chapter_12.txt"
+    }
+  ],
+  "warnings": []
+}

@@ -1,0 +1,12 @@
+{
+  "chapter": 6,
+  "prompt": "Dreamlike instrumental chamber ambient underscore in E minor, 76 BPM. Pizzicato strings play quick, dry, fussy plucks in a middle register. A solo clarinet answers with short, restless, reedy phrases. A harp floats slow, glassy high harmonics that fade away. Uneasy, chaotic and wry, brisk but restrained. Busy plucked texture, calm line above. Steady energy and constant texture from the first second to the last. Intimate, close-mic'd chamber recording in a small wooden room, soft natural reverb, warm analog tape tone.",
+  "negative_prompt": "vocals, singing, voice, choir, lyrics, drums, percussion, beat, intro, outro, fade in, fade out, build-up, crescendo, sudden hits, sound effects, music box cliché, toy piano, circus calliope, carnival organ, oom-pah waltz, harpsichord, cartoon sound effects, xylophone slapstick, ticking clock, tuba, bells chiming hours, children's choir, gothic organ, sleigh bells",
+  "requested_bpm": 76,
+  "requested_duration_s": 170.0,
+  "requested_seed": 42,
+  "seed": 42,
+  "model": "stable-audio-3-medium",
+  "generation_time_s": 10.296999999998661,
+  "cost_usd": 0.0376
+}

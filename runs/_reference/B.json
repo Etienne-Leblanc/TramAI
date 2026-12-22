@@ -1,0 +1,20 @@
+{
+  "id": "B",
+  "mood": "tension",
+  "prompt": "Instrumental chamber ambient in D minor at 68 BPM, a dramatic turning point at high but restrained intensity, restless solo piano in dialogue with a low expressive cello, sustained string pads, constant texture, seamless loop, no intro, no outro",
+  "negative_prompt": "vocals, singing, voice, lyrics, drums",
+  "requested_bpm": 68.0,
+  "requested_duration_s": 170.0,
+  "requested_seed": 42,
+  "seed": 42,
+  "model": "stable-audio-3-medium",
+  "generation_time_s": 8.952999999979511,
+  "cost_usd": 0.0376,
+  "metrics": {
+    "duration_s": 170.0,
+    "sample_rate": 44100,
+    "channels": 2,
+    "detected_bpm": 109.95678191489361
+  },
+  "created": "2026-12-09T17:54:21.589358Z"
+}

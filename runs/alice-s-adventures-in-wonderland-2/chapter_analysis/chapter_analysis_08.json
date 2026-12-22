@@ -1,0 +1,42 @@
+{
+  "arc_role": "rising action: Alice enters the garden and first confronts the Queen's tyranny, which she meets with growing courage",
+  "link_to_previous": "Having slipped through the little door at the end of the last chapter, Alice arrives at last in the beautiful garden she has longed for, only to find it ruled by the Queen.",
+  "surface_mood": [
+    "absurd",
+    "frantic",
+    "comic menace"
+  ],
+  "narrative_undertone": "Beneath the comic chaos lies a sense of arbitrary authority that Alice is learning to measure and challenge, a faint pressure of judgement hanging over the playful croquet.",
+  "tension": 0.6,
+  "intra_chapter_arc": "Curiosity at the painting gardeners turns to alarm at the Queen's furious rule, then to bemused frustration at the chaotic croquet, ending in a farcical dispute over the Cat's floating head.",
+  "setting": "The Queen's rose garden and croquet-ground, in daytime",
+  "narrative_pace": "fast, dialogue-driven and chaotic, with a procession and farcical set pieces",
+  "characters_present": [
+    {
+      "id": "queen_of_hearts",
+      "importance": 1.0
+    },
+    {
+      "id": "alice",
+      "importance": 1.0
+    },
+    {
+      "id": "king_of_hearts",
+      "importance": 0.7
+    },
+    {
+      "id": "cheshire_cat",
+      "importance": 0.6
+    },
+    {
+      "id": "white_rabbit",
+      "importance": 0.4
+    },
+    {
+      "id": "knave_of_hearts",
+      "importance": 0.3
+    }
+  ],
+  "chapter": 8,
+  "chapter_count": 12
+}

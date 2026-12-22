@@ -1,0 +1,46 @@
+{
+  "arc_role": "rising action: the first Spirit's visit opens Scrooge's heart through memory and regret",
+  "link_to_previous": "After Marley's warning and the ghost's departure, Scrooge wakes to the stroke of one and the first Spirit arrives as foretold.",
+  "surface_mood": [
+    "nostalgic",
+    "wistful",
+    "bittersweet"
+  ],
+  "narrative_undertone": "A faint sense of pending reckoning and fragile hope runs beneath the warmth, as if the tenderness of memory is slowly loosening something hard in him that must still be tested.",
+  "tension": 0.4,
+  "intra_chapter_arc": "Eerie suspense at the midnight vigil gives way to wonder, then tender nostalgia, festive joy at Fezziwig's ball, aching sorrow at Belle's parting, and finally anguished struggle before exhausted sleep.",
+  "setting": "Scrooge's bedroom at one in the morning, then visions of his boyhood school, Fezziwig's warehouse, a parting with Belle and Belle's family home on Christmas Eves past",
+  "narrative_pace": "moderate, dreamlike and episodic, with a lively festive middle and emotional dialogue near the end",
+  "characters_present": [
+    {
+      "id": "ebenezer_scrooge",
+      "importance": 1.0
+    },
+    {
+      "id": "ghost_of_christmas_past",
+      "importance": 0.9
+    },
+    {
+      "id": "belle",
+      "importance": 0.6
+    },
+    {
+      "id": "fezziwig",
+      "importance": 0.55
+    },
+    {
+      "id": "fan",
+      "importance": 0.45
+    },
+    {
+      "id": "dick_wilkins",
+      "importance": 0.25
+    },
+    {
+      "id": "mrs_fezziwig",
+      "importance": 0.25
+    }
+  ],
+  "chapter": 2,
+  "chapter_count": 5
+}

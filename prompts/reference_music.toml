@@ -1,0 +1,25 @@
+# Reference music prompts (plan, section 7). Used to check the generator
+# (task 1.2) and as a fixed point of comparison while iterating on quality.
+# Keep these stable: change them only on purpose, and say so in the commit.
+
+seed = 42
+duration_s = 170
+negative_prompt = "vocals, singing, voice, lyrics, drums"
+
+[[prompts]]
+id = "A"
+mood = "calm"
+bpm = 72
+prompt = "Instrumental chamber ambient in G major at 72 BPM, warm and peaceful, soft solo piano over sustained string pads and light harp, quiet countryside morning, constant texture, seamless loop, no intro, no outro"
+
+[[prompts]]
+id = "B"
+mood = "tension"
+bpm = 68
+prompt = "Instrumental chamber ambient in D minor at 68 BPM, a dramatic turning point at high but restrained intensity, restless solo piano in dialogue with a low expressive cello, sustained string pads, constant texture, seamless loop, no intro, no outro"
+
+[[prompts]]
+id = "C"
+mood = "mystery"
+bpm = 80
+prompt = "Instrumental dark ambient in A minor at 80 BPM, eerie and suspenseful, low pulsing strings, distant sparse piano notes, subtle low drones, creeping danger at night, constant texture, seamless loop, no intro, no outro"

@@ -1,0 +1,12 @@
+{
+  "chapter": 1,
+  "prompt": "Instrumental chamber ambient underscore in D minor, 60 BPM. A bass clarinet plays dry, hesitant small steps in its low register. Muted strings hold a low open drone. A solo cello sounds a soft, slow, low pulse. A celesta adds sparse, high, trembling notes. Uneasy, dim and melancholic, quietly uneasy. Sparse, close, slow-moving texture. Steady energy and constant texture from the first second to the last. Intimate, close-mic'd chamber recording in a small padded room, soft short reverb, warm analog tape tone.",
+  "negative_prompt": "",
+  "requested_bpm": 60,
+  "requested_duration_s": 120.0,
+  "requested_seed": 42,
+  "seed": null,
+  "model": "elevenlabs-music-2-5",
+  "generation_time_s": 75.09300000000076,
+  "cost_usd": 1.2
+}

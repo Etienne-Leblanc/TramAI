@@ -1,0 +1,34 @@
+{
+  "arc_role": "rising action",
+  "link_to_previous": "After being left alone and weeping on the bank, Alice hears the footsteps of the White Rabbit returning, and she is sent on an errand that leads her deeper into Wonderland's size troubles.",
+  "surface_mood": [
+    "comic",
+    "anxious",
+    "bustling"
+  ],
+  "narrative_undertone": "A faint menace of bullying authority and bodily helplessness lingers beneath the farce, hinting that Wonderland's absurd commands and threats will grow more insistent, while Alice's stubborn pluck keeps a quiet resilience in the harmony.",
+  "tension": 0.4,
+  "intra_chapter_arc": "Alice's brief fright at being mistaken for a maid gives way to cramped, slapstick siege inside the house, then to a playful chase with a puppy, and ends on a calm, curious pause before the Caterpillar.",
+  "setting": "The White Rabbit's little house and then a thick wood, in daytime",
+  "narrative_pace": "fast, farcical and action-driven, with comic dialogue overheard through walls, easing into a slower close",
+  "characters_present": [
+    {
+      "id": "alice",
+      "importance": 1.0
+    },
+    {
+      "id": "white_rabbit",
+      "importance": 0.8
+    },
+    {
+      "id": "bill_the_lizard",
+      "importance": 0.4
+    },
+    {
+      "id": "caterpillar",
+      "importance": 0.2
+    }
+  ],
+  "chapter": 4,
+  "chapter_count": 12
+}

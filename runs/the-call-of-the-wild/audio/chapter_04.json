@@ -1,0 +1,12 @@
+{
+  "chapter": 4,
+  "prompt": "Instrumental chamber ambient underscore in A minor, 60 BPM. A solo cello plays slow, weary, legato phrases in its low-middle register. A bowed double bass sustains a low open fifth on A and E. An alto flute holds a faint, breathy note, high and distant. Weary, elegiac and solemn, quietly unhurried. Sparse, open texture. Steady energy and constant texture from the first second to the last. Spacious, close-mic'd chamber recording in a large wooden hall, soft natural reverb, warm analog tape tone.",
+  "negative_prompt": "vocals, singing, voice, choir, lyrics, drums, percussion, beat, intro, outro, fade in, fade out, build-up, crescendo, sudden hits, sound effects, sleigh bells, jingle bells, bells, snow, winter, howling, barking, wolf, folk fiddle, banjo, accordion, acoustic guitar, saloon piano, western twang, Celtic, tribal drums, war drums, brass fanfare, epic trailer percussion, harp, tremolo, bright arpeggios, piano",
+  "requested_bpm": 60,
+  "requested_duration_s": 170.0,
+  "requested_seed": 42,
+  "seed": 42,
+  "model": "stable-audio-3-medium",
+  "generation_time_s": 10.26600000000326,
+  "cost_usd": 0.0376
+}

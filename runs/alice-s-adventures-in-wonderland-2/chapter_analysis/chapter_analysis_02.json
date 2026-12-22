@@ -1,0 +1,34 @@
+{
+  "arc_role": "rising action",
+  "link_to_previous": "Still too large to fit through the little door, Alice, who had just eaten the EAT ME cake, grows enormous, weeps, and her tears flood the hall into a pool in which she soon meets other creatures.",
+  "surface_mood": [
+    "whimsical",
+    "bewildered",
+    "wistful"
+  ],
+  "narrative_undertone": "Beneath the comic chatter lies a thread of loneliness and unsteady identity, a faint sense that the dream-world's rules are slippery and its small creatures easily wounded, hinting at a stranger and more unpredictable place ahead.",
+  "tension": 0.3,
+  "intra_chapter_arc": "Alice moves from giddy amazement at her growing, through tearful loneliness and identity-doubt, to a brisk comic scramble in the pool that ends with a hopeful procession to shore.",
+  "setting": "The long hall with the little locked door, then the pool of Alice's own tears; no time of day given.",
+  "narrative_pace": "moderate, dialogue- and monologue-driven with a quick comic scramble in the water",
+  "characters_present": [
+    {
+      "id": "alice",
+      "importance": 1.0
+    },
+    {
+      "id": "mouse",
+      "importance": 0.7
+    },
+    {
+      "id": "white_rabbit",
+      "importance": 0.35
+    },
+    {
+      "id": "dodo",
+      "importance": 0.1
+    }
+  ],
+  "chapter": 2,
+  "chapter_count": 12
+}

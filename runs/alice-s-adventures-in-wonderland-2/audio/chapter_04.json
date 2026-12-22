@@ -1,0 +1,12 @@
+{
+  "chapter": 4,
+  "prompt": "Dreamlike instrumental chamber ambient underscore in D major, 80 BPM. Pizzicato strings pluck light, dry, busy notes. A solo clarinet answers with short, fussy, reedy phrases. A celesta adds soft, high, two-note figures. Muted strings hold a low, tight note. Bustling, anxious and playful, quietly busy. Crowded, busy texture. Steady energy and constant texture from the first second to the last. Intimate, close-mic'd chamber recording in a small wooden room, soft natural reverb, warm analog tape tone.",
+  "negative_prompt": "vocals, singing, voice, choir, lyrics, drums, percussion, beat, intro, outro, fade in, fade out, build-up, crescendo, sudden hits, sound effects, music box cliché, toy piano, circus calliope, carnival organ, oom-pah waltz, harpsichord, cartoon sound effects, xylophone slapstick, ticking clock, tuba, bells chiming hours, children's choir, gothic organ, sleigh bells",
+  "requested_bpm": 80,
+  "requested_duration_s": 170.0,
+  "requested_seed": 42,
+  "seed": 42,
+  "model": "stable-audio-3-medium",
+  "generation_time_s": 13.10899999999674,
+  "cost_usd": 0.0376
+}

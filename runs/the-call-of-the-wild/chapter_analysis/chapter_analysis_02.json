@@ -1,0 +1,62 @@
+{
+  "arc_role": "rising action: Buck's initiation into the brutal Northland and the first awakening of his primitive instincts",
+  "link_to_previous": "Having landed in the snowy north at the end of Chapter 1, Buck now faces his first day on the Dyea beach and learns the harsh rules of the new world.",
+  "surface_mood": [
+    "harsh",
+    "primal",
+    "awakening"
+  ],
+  "narrative_undertone": "A quiet, rising pull of ancestral longing runs beneath the hardship, a low wild resonance in the harmony that hints this transformation will not stay a mere adaptation.",
+  "tension": 0.6,
+  "intra_chapter_arc": "Shock and terror at Curly's death give way to grim adaptation through labor, hunger and theft, ending in the eerie, lyrical stirring of ancient instinct.",
+  "setting": "Dyea beach, then the Dyea Cañon, Chilcoot Divide and the trail to Lake Bennett; cold days and nights in snow",
+  "narrative_pace": "moderate, episodic and summary-driven with sharp bursts of violence",
+  "characters_present": [
+    {
+      "id": "buck",
+      "importance": 1.0
+    },
+    {
+      "id": "francois",
+      "importance": 0.7
+    },
+    {
+      "id": "spitz",
+      "importance": 0.6
+    },
+    {
+      "id": "dave",
+      "importance": 0.55
+    },
+    {
+      "id": "perrault",
+      "importance": 0.5
+    },
+    {
+      "id": "sol_leks",
+      "importance": 0.45
+    },
+    {
+      "id": "curly",
+      "importance": 0.4
+    },
+    {
+      "id": "billee",
+      "importance": 0.4
+    },
+    {
+      "id": "joe",
+      "importance": 0.3
+    },
+    {
+      "id": "pike",
+      "importance": 0.2
+    },
+    {
+      "id": "dub",
+      "importance": 0.2
+    }
+  ],
+  "chapter": 2,
+  "chapter_count": 7
+}

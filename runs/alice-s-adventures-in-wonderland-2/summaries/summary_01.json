@@ -1,0 +1,24 @@
+{
+  "summary": "Alice sits bored beside her sister on a riverbank on a hot day. A White Rabbit with pink eyes runs past, checks a watch, and hurries away, and Alice follows it down a large rabbit-hole. She falls a long way down a deep well, passing cupboards and shelves, and drops a marmalade jar she finds empty. She lands on a heap of sticks and leaves and follows the Rabbit down a long hall lined with locked doors. She finds a tiny golden key on a glass table, opens a little door, and sees a lovely garden she cannot reach. After drinking from a bottle marked DRINK ME she shrinks to ten inches, then cries when she cannot reach the key on the table. She eats a cake marked EAT ME and finds she stays the same size.",
+  "key_events": [
+    "Alice grows bored beside her sister and sees a White Rabbit with a watch run past.",
+    "Alice follows the Rabbit down a large rabbit-hole.",
+    "Alice falls down a deep well, passing shelves and dropping a jar of orange marmalade.",
+    "Alice lands on a heap of sticks and leaves and follows the Rabbit along a passage.",
+    "Alice finds a golden key on a glass table and unlocks a little door to a garden.",
+    "Alice drinks from a bottle marked DRINK ME and shrinks to ten inches tall.",
+    "Alice cannot reach the golden key on the table and cries.",
+    "Alice eats a cake marked EAT ME but remains the same size."
+  ],
+  "characters": [
+    "Alice",
+    "White Rabbit"
+  ],
+  "settings": [
+    "riverbank",
+    "rabbit-hole",
+    "long hall with locked doors",
+    "garden beyond the little door"
+  ],
+  "chapter": 1
+}

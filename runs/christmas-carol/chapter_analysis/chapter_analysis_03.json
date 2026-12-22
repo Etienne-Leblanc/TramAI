@@ -1,0 +1,62 @@
+{
+  "arc_role": "rising action: the warm, humane heart of the book, where Scrooge begins to soften and is rebuked with his own words before the final ordeal",
+  "link_to_previous": "After the painful visions of his past, Scrooge wakes at the stroke of one, ready and submissive, to meet the second Spirit sent through Marley's warning.",
+  "surface_mood": [
+    "joyous",
+    "warm",
+    "festive"
+  ],
+  "narrative_undertone": "Beneath the abundance and laughter lies a quiet fragility: a vacant chair, a fading Spirit, and a sorrowful shadow of want that give the merriment a poignant, borrowed-time feeling.",
+  "tension": 0.4,
+  "intra_chapter_arc": "Opens with nervous anticipation, swells into generous communal joy across the city, the Cratchit table and Fred's party, then darkens through the Spirit's rebuke and the appalling reveal of Ignorance and Want, ending on a chill as the hooded Phantom approaches.",
+  "setting": "Scrooge's transformed room, then London streets, the Cratchit home, a moor, lighthouse, ship and Fred's parlour; Christmas Day from morning to the stroke of midnight",
+  "narrative_pace": "leisurely, descriptive and episodic, with rich catalogues and warm dialogue, then a sudden slow, grave close",
+  "characters_present": [
+    {
+      "id": "ebenezer_scrooge",
+      "importance": 1.0
+    },
+    {
+      "id": "ghost_of_christmas_present",
+      "importance": 1.0
+    },
+    {
+      "id": "bob_cratchit",
+      "importance": 0.7
+    },
+    {
+      "id": "mrs_cratchit",
+      "importance": 0.6
+    },
+    {
+      "id": "tiny_tim",
+      "importance": 0.6
+    },
+    {
+      "id": "fred",
+      "importance": 0.7
+    },
+    {
+      "id": "martha_cratchit",
+      "importance": 0.35
+    },
+    {
+      "id": "peter_cratchit",
+      "importance": 0.3
+    },
+    {
+      "id": "belinda_cratchit",
+      "importance": 0.25
+    },
+    {
+      "id": "topper",
+      "importance": 0.3
+    },
+    {
+      "id": "ghost_of_christmas_yet_to_come",
+      "importance": 0.2
+    }
+  ],
+  "chapter": 3,
+  "chapter_count": 5
+}

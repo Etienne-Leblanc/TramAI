@@ -1,0 +1,120 @@
+{
+  "instrument": "celesta",
+  "prompt": "TrackType: Instrument, a solo celesta playing a slow, expressive melody, unaccompanied, natural acoustic tone, close-mic'd in a warm wooden room, soft natural reverb",
+  "noise": 0.64,
+  "seed": 42,
+  "duration_s": 170.45,
+  "cost_usd": 0.0417,
+  "takes": [
+    {
+      "passage": "d2567c8f3ba7",
+      "chapter": 2,
+      "melody": "christmas_warmth",
+      "part": "lead",
+      "take": 0,
+      "start_s": 0.0,
+      "length_s": 14.545454545454545,
+      "heard": 1.0,
+      "harmony": 0.91
+    },
+    {
+      "passage": "d2567c8f3ba7",
+      "chapter": 2,
+      "melody": "christmas_warmth",
+      "part": "lead",
+      "take": 1,
+      "start_s": 17.045454545454547,
+      "length_s": 14.545454545454545,
+      "heard": 1.0,
+      "harmony": 0.86
+    },
+    {
+      "passage": "d2567c8f3ba7",
+      "chapter": 2,
+      "melody": "christmas_warmth",
+      "part": "lead",
+      "take": 2,
+      "start_s": 34.09090909090909,
+      "length_s": 14.545454545454545,
+      "heard": 1.0,
+      "harmony": 0.89
+    },
+    {
+      "passage": "d2567c8f3ba7",
+      "chapter": 2,
+      "melody": "christmas_warmth",
+      "part": "lead",
+      "take": 3,
+      "start_s": 51.13636363636364,
+      "length_s": 14.545454545454545,
+      "heard": 1.0,
+      "harmony": 0.87
+    },
+    {
+      "passage": "d2567c8f3ba7",
+      "chapter": 2,
+      "melody": "christmas_warmth",
+      "part": "lead",
+      "take": 4,
+      "start_s": 68.18181818181819,
+      "length_s": 14.545454545454545,
+      "heard": 1.0,
+      "harmony": 0.89
+    },
+    {
+      "passage": "d2567c8f3ba7",
+      "chapter": 2,
+      "melody": "christmas_warmth",
+      "part": "lead",
+      "take": 5,
+      "start_s": 85.22727272727273,
+      "length_s": 14.545454545454545,
+      "heard": 1.0,
+      "harmony": 0.86
+    },
+    {
+      "passage": "d2567c8f3ba7",
+      "chapter": 2,
+      "melody": "christmas_warmth",
+      "part": "lead",
+      "take": 6,
+      "start_s": 102.27272727272728,
+      "length_s": 14.545454545454545,
+      "heard": 1.0,
+      "harmony": 0.89
+    },
+    {
+      "passage": "d2567c8f3ba7",
+      "chapter": 2,
+      "melody": "christmas_warmth",
+      "part": "lead",
+      "take": 7,
+      "start_s": 119.31818181818183,
+      "length_s": 14.545454545454545,
+      "heard": 1.0,
+      "harmony": 0.88
+    },
+    {
+      "passage": "d2567c8f3ba7",
+      "chapter": 2,
+      "melody": "christmas_warmth",
+      "part": "lead",
+      "take": 8,
+      "start_s": 136.36363636363637,
+      "length_s": 14.545454545454545,
+      "heard": 1.0,
+      "harmony": 0.9
+    },
+    {
+      "passage": "d2567c8f3ba7",
+      "chapter": 2,
+      "melody": "christmas_warmth",
+      "part": "lead",
+      "take": 9,
+      "start_s": 153.40909090909093,
+      "length_s": 14.545454545454545,
+      "heard": 1.0,
+      "harmony": 0.87
+    }
+  ]
+}

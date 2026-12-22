@@ -1,0 +1,46 @@
+{
+  "arc_role": "rising action: the book's emotional heart, where Buck's one deep human bond is forged just before the final break with humanity",
+  "link_to_previous": "Buck, rescued by Thornton from Hal's beating just before the ice collapses, recovers at Thornton's camp and begins to love his new master.",
+  "surface_mood": [
+    "devoted",
+    "warm",
+    "triumphant"
+  ],
+  "narrative_undertone": "Beneath the tenderness runs a low, restless pull of the forest call and Buck's primordial shades, a hint that this love, however total, is shadowed by something older and wilder that keeps beckoning.",
+  "tension": 0.45,
+  "intra_chapter_arc": "Gentle convalescence and growing love give way to danger and heroism in the cliff test, the saloon fight and the rapids, then to a triumphant, tearful release in the sled-pulling feat.",
+  "setting": "Thornton's riverbank camp in spring, then Dawson, Circle City, Forty-Mile Creek rapids and the Eldorado Saloon street at sixty below, across a year",
+  "narrative_pace": "moderate, episodic; reflective passages of love alternate with fast action set-pieces",
+  "characters_present": [
+    {
+      "id": "buck",
+      "importance": 1.0
+    },
+    {
+      "id": "john_thornton",
+      "importance": 1.0
+    },
+    {
+      "id": "hans",
+      "importance": 0.5
+    },
+    {
+      "id": "pete",
+      "importance": 0.5
+    },
+    {
+      "id": "skeet",
+      "importance": 0.35
+    },
+    {
+      "id": "nig",
+      "importance": 0.35
+    },
+    {
+      "id": "black_burton",
+      "importance": 0.3
+    }
+  ],
+  "chapter": 6,
+  "chapter_count": 7
+}

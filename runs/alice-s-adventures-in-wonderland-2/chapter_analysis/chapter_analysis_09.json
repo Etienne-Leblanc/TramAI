@@ -1,0 +1,42 @@
+{
+  "arc_role": "rising action: a lull of absurd comic relief between the croquet-ground and the trial, as Alice meets two new companions and the Queen's threats are revealed to be hollow",
+  "link_to_previous": "Following the croquet game and the Duchess's summons, the Duchess now appears freed and affectionate, then flees when the Queen returns, and Alice is led onward to the Mock Turtle.",
+  "surface_mood": [
+    "whimsical",
+    "melancholy",
+    "absurd"
+  ],
+  "narrative_undertone": "",
+  "tension": 0.3,
+  "intra_chapter_arc": "Starts with cloying, uneasy intimacy, spikes into fear when the Queen appears, then relaxes into the gently comic, sorrowful nonsense of the Mock Turtle's school.",
+  "setting": "The Queen's croquet-ground, then open country and a rocky ledge by the sea, in the afternoon sun",
+  "narrative_pace": "slow, dialogue-driven, with a brief burst of menace in the middle",
+  "characters_present": [
+    {
+      "id": "alice",
+      "importance": 1.0
+    },
+    {
+      "id": "duchess",
+      "importance": 0.7
+    },
+    {
+      "id": "queen_of_hearts",
+      "importance": 0.6
+    },
+    {
+      "id": "mock_turtle",
+      "importance": 0.8
+    },
+    {
+      "id": "gryphon",
+      "importance": 0.8
+    },
+    {
+      "id": "king_of_hearts",
+      "importance": 0.2
+    }
+  ],
+  "chapter": 9,
+  "chapter_count": 12
+}

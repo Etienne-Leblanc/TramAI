@@ -1,0 +1,33 @@
+{
+  "book_id": "metamorphosis",
+  "source": "data/books/metamorphosis.txt",
+  "title": "Metamorphosis",
+  "author": "Franz Kafka",
+  "chapters": [
+    {
+      "number": 1,
+      "heading": "I",
+      "title": "",
+      "part": null,
+      "word_count": 7082,
+      "file": "chapters/chapter_01.txt"
+    },
+    {
+      "number": 2,
+      "heading": "II",
+      "title": "",
+      "part": null,
+      "word_count": 7464,
+      "file": "chapters/chapter_02.txt"
+    },
+    {
+      "number": 3,
+      "heading": "III",
+      "title": "",
+      "part": null,
+      "word_count": 7386,
+      "file": "chapters/chapter_03.txt"
+    }
+  ],
+  "warnings": []
+}

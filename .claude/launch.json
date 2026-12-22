@@ -1,0 +1,17 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "player",
+      "runtimeExecutable": "uv",
+      "runtimeArgs": [
+        "run",
+        "trame",
+        "player",
+        "--port",
+        "7860"
+      ],
+      "port": 7860
+    }
+  ]
+}

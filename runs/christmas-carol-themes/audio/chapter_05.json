@@ -1,0 +1,60 @@
+{
+  "chapter": 5,
+  "prompt": "Instrumental chamber ambient underscore in D major, 76 BPM. A solo cello sings a warm, rounded melody in its upper register. A harp plays flowing, relaxed arpeggios in the middle register. Soft strings sustain bright major chords. A celesta adds a few faint, glassy high notes. Joyful, grateful and warm, lightly buoyant. Open, flowing texture. Steady energy and constant texture from the first second to the last. Intimate, close-mic'd chamber recording in a warm wooden room, soft natural reverb, gentle analog tape tone.",
+  "negative_prompt": "vocals, singing, voice, choir, lyrics, drums, percussion, beat, intro, outro, fade in, fade out, build-up, crescendo, sudden hits, sound effects, sleigh bells, jingle bells, Christmas carols, church organ, harpsichord, brass fanfare, waltz, music box, bagpipes, tubular bells, electric guitar, dramatic orchestral hits, deep drone, dissonant clusters, tremolo, sleigh-bell sparkle, dance rhythms",
+  "requested_bpm": 76,
+  "requested_duration_s": 165.08,
+  "requested_seed": 42,
+  "seed": 42,
+  "model": "stable-audio-3-medium",
+  "generation_time_s": 15.687000000034459,
+  "cost_usd": 0.0417,
+  "guide": {
+    "chapter": 5,
+    "beats_per_bar": 4,
+    "bars": 48,
+    "cycles": 3,
+    "start_s": 4.0,
+    "loop_s": 151.57894736842104,
+    "duration_s": 165.08,
+    "lines": [
+      {
+        "melody": "main_theme",
+        "part": "lead",
+        "instrument": "solo cello",
+        "solo": "solo_cello_1.wav",
+        "take": 0,
+        "heard": 1.0,
+        "harmony": 0.95
+      },
+      {
+        "melody": "main_theme",
+        "part": "backing",
+        "instrument": "muted strings",
+        "solo": "muted_strings_1.wav",
+        "take": 1,
+        "heard": null,
+        "harmony": 0.47
+      },
+      {
+        "melody": "christmas_warmth",
+        "part": "lead",
+        "instrument": "harp",
+        "solo": "harp_1.wav",
+        "take": 1,
+        "heard": 0.8181818181818182,
+        "harmony": 0.58
+      },
+      {
+        "melody": "christmas_warmth",
+        "part": "backing",
+        "instrument": "warm synth pad",
+        "solo": null,
+        "take": null,
+        "heard": null,
+        "harmony": null
+      }
+    ]
+  },
+  "guide_noise": 0.5
+}

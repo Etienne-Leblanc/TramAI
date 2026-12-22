@@ -1,0 +1,52 @@
+{
+  "dramatic_function": "Hold a held-breath, hypnotic dread of thick mist and watching silence, with hollow suspense and no release, so the reader feels the boat drawn steadily inward.",
+  "point_of_view": "Marlow's inner world, remembered at night: a hushed, wary voice as the way forward closes in.",
+  "center_of_gravity": "Suspended, hypnotic dread, a held breath of hollow suspense with no release, the state the reader lives in for most of the chapter.",
+  "surface_layer": "A solo cello leads in its low register with a dry, close tone and slow, hesitant phrases in G Aeolian, over a deep bass clarinet drone, rendering an ominous, hypnotic, tense stillness.",
+  "undertone_layer": "Muted strings hold a thin, high, slow tremolo with a faint tritone shadow, a single pale colour of cold hollowness that nuances the dread without resolving it.",
+  "key": "G minor",
+  "tempo_bpm": 60,
+  "valence": -0.6,
+  "arousal": 0.45,
+  "voices": [
+    {
+      "instrument": "solo cello",
+      "role": "lead",
+      "motif_of": "marlow",
+      "phrase": "A solo cello plays slow, dry, hesitant phrases in its low register."
+    },
+    {
+      "instrument": "bass clarinet",
+      "role": "drone",
+      "motif_of": "kurtz",
+      "phrase": "A bass clarinet sustains a deep, breathy low drone."
+    },
+    {
+      "instrument": "muted strings",
+      "role": "color",
+      "motif_of": null,
+      "phrase": "Muted strings shimmer in a thin, high, slow tremolo."
+    }
+  ],
+  "mood_words": [
+    "ominous",
+    "hypnotic",
+    "tense"
+  ],
+  "energy": "quietly restrained",
+  "texture": "Suspended, hollow, slowly pulsing texture",
+  "continuity": {
+    "kept": "The solo cello as lead, the large dim reverberant space, the warm tape tone and the bass clarinet's low breath.",
+    "changed": "The cello drops into a drier, closer low register and the warm pad gives way to cold, thin muted strings; the bass clarinet comes nearer and the harmony turns from open fifths to unresolved seconds and a tritone shadow."
+  },
+  "chapter_exclusions": [
+    "percussion",
+    "bright bells",
+    "sudden hits",
+    "fast arpeggios"
+  ],
+  "justification": "none",
+  "chapter": 2,
+  "prompt": "Instrumental dark chamber ambient underscore in G minor, 60 BPM. A solo cello plays slow, dry, hesitant phrases in its low register. A bass clarinet sustains a deep, breathy low drone. Muted strings shimmer in a thin, high, slow tremolo. Ominous, hypnotic and tense, quietly restrained. Suspended, hollow, slowly pulsing texture. Steady energy and constant texture from the first second to the last. Intimate chamber recording in a large dim stone hall, soft long natural reverb, warm analog tape tone, close and hushed.",
+  "negative_prompt": "vocals, singing, voice, choir, lyrics, drums, percussion, beat, intro, outro, fade in, fade out, build-up, crescendo, sudden hits, sound effects, tribal drums, African percussion, djembe, world music chants, jungle ambience, bird calls, sea shanty, accordion, brass fanfare, military snare, orchestral hits, vocal pads, bagpipes, pirate, bright bells, fast arpeggios"
+}

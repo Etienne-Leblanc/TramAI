@@ -1,0 +1,58 @@
+{
+  "dramatic_function": "Carry the slow-building rivalry and rising instinct as Buck's inner pressure tightens, held at steady dynamics through density, tremolo and low register, with a hard exultant edge beneath the tension.",
+  "point_of_view": "Buck's inner animal world: body, instinct and the surge of hidden strength, with the cold watchful rival circling at the edge of it.",
+  "center_of_gravity": "Coiled, tense rivalry: braced muscle and rising instinct, grim and defiant, pressing steadily toward release.",
+  "surface_layer": "A solo cello in G minor plays dry, rough-bowed, insistent phrases low in its register, over a slow muted-string tremolo that tightens the pressure. Tense, brooding and defiant.",
+  "undertone_layer": "A low bowed bass drone on an open fifth carries a dark added second in its lowest register, a hard ancestral weight that shades the harmony.",
+  "key": "G minor",
+  "tempo_bpm": 76,
+  "valence": -0.55,
+  "arousal": 0.58,
+  "voices": [
+    {
+      "instrument": "solo cello",
+      "role": "lead",
+      "motif_of": "buck",
+      "phrase": "A solo cello plays dry, rough-bowed phrases, low and insistent."
+    },
+    {
+      "instrument": "harp",
+      "role": "counterline",
+      "motif_of": "spitz",
+      "phrase": "A harp plucks cold, brittle high notes."
+    },
+    {
+      "instrument": "bowed double bass",
+      "role": "drone",
+      "motif_of": null,
+      "phrase": "A bowed double bass sustains a low open fifth on G and D."
+    },
+    {
+      "instrument": "muted strings",
+      "role": "pulse",
+      "motif_of": null,
+      "phrase": "Muted strings pulse in a low, slow tremolo."
+    }
+  ],
+  "mood_words": [
+    "tense",
+    "brooding",
+    "defiant"
+  ],
+  "energy": "quietly intense and coiled",
+  "texture": "dense, low-weighted, slowly pulsing texture",
+  "continuity": {
+    "kept": "The solo cello as lead in its dry, rough-bowed low voice, the low bowed bass drone on an open fifth, and the spacious wooden-hall sound.",
+    "changed": "The key moves from D minor to G minor and the density rises: a cold harp returns above and muted strings add a slow tremolo, while the alto flute drops out."
+  },
+  "chapter_exclusions": [
+    "bells",
+    "bright arpeggios",
+    "percussion",
+    "piano"
+  ],
+  "justification": "The key follows the arc entry's G minor, a step from the home key, to mark the tightening pressure. Harp is added for the rivalry and muted-string tremolo supplies the higher arousal through density rather than loudness.",
+  "chapter": 3,
+  "prompt": "Instrumental chamber ambient underscore in G minor, 76 BPM. A solo cello plays dry, rough-bowed phrases, low and insistent. A harp plucks cold, brittle high notes. A bowed double bass sustains a low open fifth on G and D. Muted strings pulse in a low, slow tremolo. Tense, brooding and defiant, quietly intense and coiled. Dense, low-weighted, slowly pulsing texture. Steady energy and constant texture from the first second to the last. Spacious, close-mic'd chamber recording in a large wooden hall, soft natural reverb, warm analog tape tone.",
+  "negative_prompt": "vocals, singing, voice, choir, lyrics, drums, percussion, beat, intro, outro, fade in, fade out, build-up, crescendo, sudden hits, sound effects, sleigh bells, jingle bells, bells, snow, winter, howling, barking, wolf, folk fiddle, banjo, accordion, acoustic guitar, saloon piano, western twang, Celtic, tribal drums, war drums, brass fanfare, epic trailer percussion, bright arpeggios, piano"
+}

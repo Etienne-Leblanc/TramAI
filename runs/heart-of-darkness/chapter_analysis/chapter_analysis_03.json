@@ -1,0 +1,46 @@
+{
+  "arc_role": "climax and resolution",
+  "link_to_previous": "Picking up at Kurtz's station, where the Russian harlequin has just greeted the steamer, this chapter reveals the heads on the stakes, Kurtz's carrying-off, his death, and Marlow's aftermath in Brussels.",
+  "surface_mood": [
+    "horrified",
+    "haunted",
+    "elegiac"
+  ],
+  "narrative_undertone": "Beneath the dread and grief runs a hushed, hypnotic pull of moral ambiguity, as if every scene is already being remembered from a long way off, and even tenderness carries a faint shadow of falseness.",
+  "tension": 0.95,
+  "intra_chapter_arc": "Wonder and dread rise from the shocking revelation of the heads, through the night pursuit of Kurtz and his dying cry, then sink into numb disillusion and a hushed, desolate lie in the Intended's darkening drawing-room.",
+  "setting": "Kurtz's Inner Station and the steamer on the river, from afternoon through night to the following noon; later a Brussels drawing-room at dusk; finally the Nellie on the Thames at night",
+  "narrative_pace": "slow, immersive and monologic, building to a feverish midpoint and ending in a hushed dialogue-driven scene",
+  "characters_present": [
+    {
+      "id": "marlow",
+      "importance": 1.0
+    },
+    {
+      "id": "kurtz",
+      "importance": 0.95
+    },
+    {
+      "id": "the_russian_harlequin",
+      "importance": 0.75
+    },
+    {
+      "id": "the_intended",
+      "importance": 0.7
+    },
+    {
+      "id": "the_manager",
+      "importance": 0.55
+    },
+    {
+      "id": "the_cannibal_crew",
+      "importance": 0.15
+    },
+    {
+      "id": "the_aunt",
+      "importance": 0.1
+    }
+  ],
+  "chapter": 3,
+  "chapter_count": 3
+}

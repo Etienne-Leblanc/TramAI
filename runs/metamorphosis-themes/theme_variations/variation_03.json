@@ -1,0 +1,357 @@
+{
+  "reading": "A weary household wearing thin and letting go: Grete's cold high song and the father's steady tread carry on while Gregor's voice thins to a breath and fades into a hollow pale relief.",
+  "beats_per_bar": 4,
+  "variations": [
+    {
+      "melody": "grete_samsa",
+      "state": "Grete has turned firm and confident, and her song is bright and cold, with no tenderness left.",
+      "style": "cold high chant over hollow open fifths",
+      "kept": "The opening rise of a fourth from 5 to the high 1 and the quarter-half-quarter rhythm; the settling line.",
+      "techniques": [
+        "change_of_register",
+        "altered_notes",
+        "change_of_accompaniment",
+        "change_of_articulation"
+      ],
+      "instrument": "solo violin",
+      "articulation": "tenuto",
+      "accompaniment": {
+        "pattern": "sustained",
+        "instrument": "warm synth pad"
+      },
+      "chords": [
+        {
+          "degree": 1,
+          "alter": 0,
+          "quality": "open_fifth",
+          "bass": 0,
+          "beats": 4.0
+        },
+        {
+          "degree": 6,
+          "alter": 0,
+          "quality": "major_seventh",
+          "bass": 0,
+          "beats": 4.0
+        },
+        {
+          "degree": 1,
+          "alter": 0,
+          "quality": "open_fifth",
+          "bass": 0,
+          "beats": 4.0
+        },
+        {
+          "degree": 4,
+          "alter": 0,
+          "quality": "sus2",
+          "bass": 0,
+          "beats": 2.0
+        },
+        {
+          "degree": 5,
+          "alter": 0,
+          "quality": "open_fifth",
+          "bass": 0,
+          "beats": 2.0
+        },
+        {
+          "degree": 1,
+          "alter": 0,
+          "quality": "open_fifth",
+          "bass": 0,
+          "beats": 4.0
+        }
+      ],
+      "notes": [
+        {
+          "degree": 5,
+          "octave": 0,
+          "alter": 0,
+          "beats": 1.0
+        },
+        {
+          "degree": 1,
+          "octave": 1,
+          "alter": 0,
+          "beats": 2.0
+        },
+        {
+          "degree": 7,
+          "octave": 0,
+          "alter": 0,
+          "beats": 1.0
+        },
+        {
+          "degree": 6,
+          "octave": 0,
+          "alter": 0,
+          "beats": 1.0
+        },
+        {
+          "degree": 5,
+          "octave": 0,
+          "alter": 0,
+          "beats": 1.0
+        },
+        {
+          "degree": 3,
+          "octave": 0,
+          "alter": 1,
+          "beats": 2.0
+        },
+        {
+          "degree": 0,
+          "octave": 0,
+          "alter": 0,
+          "beats": 4.0
+        },
+        {
+          "degree": 5,
+          "octave": 0,
+          "alter": 0,
+          "beats": 1.0
+        },
+        {
+          "degree": 1,
+          "octave": 1,
+          "alter": 0,
+          "beats": 2.0
+        },
+        {
+          "degree": 2,
+          "octave": 1,
+          "alter": 0,
+          "beats": 1.0
+        },
+        {
+          "degree": 1,
+          "octave": 1,
+          "alter": 0,
+          "beats": 1.0
+        },
+        {
+          "degree": 7,
+          "octave": 0,
+          "alter": 0,
+          "beats": 1.0
+        },
+        {
+          "degree": 5,
+          "octave": 0,
+          "alter": 0,
+          "beats": 2.0
+        }
+      ]
+    },
+    {
+      "melody": "mr_samsa",
+      "state": "The father is the steady ground of a family that is recovering, solid and unmoved.",
+      "style": "slow even low tread, a solid foundation",
+      "kept": "The repeated note then the drop of a fourth, and the long-short-long rhythm.",
+      "techniques": [
+        "pedal_point",
+        "rhythmic_change",
+        "change_of_accompaniment"
+      ],
+      "instrument": "solo cello",
+      "articulation": "tenuto",
+      "accompaniment": {
+        "pattern": "drone",
+        "instrument": "warm synth pad"
+      },
+      "chords": [
+        {
+          "degree": 1,
+          "alter": 0,
+          "quality": "open_fifth",
+          "bass": 0,
+          "beats": 4.0
+        },
+        {
+          "degree": 1,
+          "alter": 0,
+          "quality": "open_fifth",
+          "bass": 0,
+          "beats": 4.0
+        },
+        {
+          "degree": 1,
+          "alter": 0,
+          "quality": "open_fifth",
+          "bass": 0,
+          "beats": 4.0
+        },
+        {
+          "degree": 1,
+          "alter": 0,
+          "quality": "open_fifth",
+          "bass": 0,
+          "beats": 4.0
+        }
+      ],
+      "notes": [
+        {
+          "degree": 1,
+          "octave": -1,
+          "alter": 0,
+          "beats": 1.5
+        },
+        {
+          "degree": 1,
+          "octave": -1,
+          "alter": 0,
+          "beats": 0.5
+        },
+        {
+          "degree": 5,
+          "octave": -1,
+          "alter": 0,
+          "beats": 2.0
+        },
+        {
+          "degree": 4,
+          "octave": -1,
+          "alter": 0,
+          "beats": 1.5
+        },
+        {
+          "degree": 4,
+          "octave": -1,
+          "alter": 0,
+          "beats": 0.5
+        },
+        {
+          "degree": 1,
+          "octave": -1,
+          "alter": 0,
+          "beats": 2.0
+        },
+        {
+          "degree": 1,
+          "octave": -1,
+          "alter": 0,
+          "beats": 1.5
+        },
+        {
+          "degree": 1,
+          "octave": -1,
+          "alter": 0,
+          "beats": 0.5
+        },
+        {
+          "degree": 5,
+          "octave": -1,
+          "alter": 0,
+          "beats": 2.0
+        },
+        {
+          "degree": 4,
+          "octave": -1,
+          "alter": 0,
+          "beats": 1.5
+        },
+        {
+          "degree": 5,
+          "octave": -1,
+          "alter": 0,
+          "beats": 0.5
+        },
+        {
+          "degree": 1,
+          "octave": -1,
+          "alter": 0,
+          "beats": 2.0
+        }
+      ]
+    },
+    {
+      "melody": "main_theme",
+      "state": "Gregor's inner voice has died and is only a faint airless breath that fades away.",
+      "style": "faint fading fragment, then silence",
+      "kept": "The head 3-2-3 with its long-short-long cell, then falling away to 1.",
+      "techniques": [
+        "fragmentation",
+        "truncation",
+        "broken_with_rests",
+        "augmentation"
+      ],
+      "instrument": "bass clarinet",
+      "articulation": "legato",
+      "accompaniment": {
+        "pattern": "none",
+        "instrument": "warm synth pad"
+      },
+      "chords": [
+        {
+          "degree": 1,
+          "alter": 0,
+          "quality": "open_fifth",
+          "bass": 0,
+          "beats": 8.0
+        },
+        {
+          "degree": 1,
+          "alter": 0,
+          "quality": "open_fifth",
+          "bass": 0,
+          "beats": 8.0
+        },
+        {
+          "degree": 1,
+          "alter": 0,
+          "quality": "open_fifth",
+          "bass": 0,
+          "beats": 4.0
+        }
+      ],
+      "notes": [
+        {
+          "degree": 3,
+          "octave": 0,
+          "alter": 0,
+          "beats": 2.0
+        },
+        {
+          "degree": 2,
+          "octave": 0,
+          "alter": 0,
+          "beats": 1.0
+        },
+        {
+          "degree": 3,
+          "octave": 0,
+          "alter": 0,
+          "beats": 1.0
+        },
+        {
+          "degree": 0,
+          "octave": 0,
+          "alter": 0,
+          "beats": 4.0
+        },
+        {
+          "degree": 3,
+          "octave": 0,
+          "alter": 0,
+          "beats": 3.0
+        },
+        {
+          "degree": 2,
+          "octave": 0,
+          "alter": 0,
+          "beats": 1.0
+        },
+        {
+          "degree": 0,
+          "octave": 0,
+          "alter": 0,
+          "beats": 8.0
+        }
+      ]
+    }
+  ],
+  "chapter": 3,
+  "key": "B-flat minor",
+  "tempo_bpm": 60.0
+}

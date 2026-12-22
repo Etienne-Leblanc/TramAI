@@ -1,0 +1,50 @@
+{
+  "arc_role": "exposition",
+  "link_to_previous": "none",
+  "surface_mood": [
+    "harsh",
+    "fearful",
+    "defiant"
+  ],
+  "narrative_undertone": "The sunlit opening carries a fragile, borrowed warmth, and Buck's rage and lesson of the club hint that his civilized self is only a thin layer over something older and wilder waiting to be stirred.",
+  "tension": 0.6,
+  "intra_chapter_arc": "Serene aristocratic comfort is shattered by betrayal and brutal beating, ending in wary, wide-eyed curiosity at the first snow.",
+  "setting": "Judge Miller's estate in Santa Clara Valley, then a San Francisco shed, express car, a Seattle yard, and the ship Narwhal heading north; night to day across several days",
+  "narrative_pace": "fast, action-driven with a brief opening of leisurely description",
+  "characters_present": [
+    {
+      "id": "buck",
+      "importance": 1.0
+    },
+    {
+      "id": "man_in_the_red_sweater",
+      "importance": 0.7
+    },
+    {
+      "id": "manuel",
+      "importance": 0.4
+    },
+    {
+      "id": "perrault",
+      "importance": 0.35
+    },
+    {
+      "id": "francois",
+      "importance": 0.3
+    },
+    {
+      "id": "spitz",
+      "importance": 0.25
+    },
+    {
+      "id": "curly",
+      "importance": 0.25
+    },
+    {
+      "id": "dave",
+      "importance": 0.2
+    }
+  ],
+  "chapter": 1,
+  "chapter_count": 7
+}

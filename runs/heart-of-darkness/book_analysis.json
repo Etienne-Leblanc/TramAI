@@ -1,0 +1,158 @@
+{
+  "title": "Heart of Darkness",
+  "author": "Joseph Conrad",
+  "genre": "frame narrative, psychological adventure, critique of colonialism",
+  "era": "Late 19th century: the Thames in England, Brussels, and the Congo River in colonial Africa",
+  "settings": [
+    "the yawl Nellie on the Thames",
+    "Brussels and the Company's offices",
+    "the coast and the Company's stations",
+    "the Central Station",
+    "the steamboat on the river",
+    "the wilderness and the fog on the river",
+    "Kurtz's Inner Station on the hill",
+    "the Intended's drawing-room in Brussels"
+  ],
+  "tone": "brooding, ominous, ironic, hypnotic, morally ambiguous",
+  "global_arc": "On the Thames at dusk, Marlow recounts his journey up the Congo as a steamboat captain for a trading company, moving from the bureaucratic hypocrisy and brutality of the stations into an oppressive, silent wilderness. His growing fascination with the legendary agent Kurtz culminates in the attack on the steamer and the revelation of Kurtz's absolute power, savagery and the shrunken heads around his house. Kurtz dies whispering 'The horror!', and Marlow, shaken and disillusioned, returns to Europe, where he tells the Intended a merciful lie that Kurtz's last word was her name.",
+  "characters": [
+    {
+      "id": "marlow",
+      "name": "Marlow",
+      "aliases": [
+        "Charlie Marlow",
+        "the narrator of the tale",
+        "the steamboat captain"
+      ],
+      "role": "protagonist and narrator",
+      "description": "A seaman who tells the story aboard the Nellie, he travels up the Congo and is drawn into Kurtz's darkness, forced to confront the hypocrisy of empire and the limits of civilization."
+    },
+    {
+      "id": "kurtz",
+      "name": "Kurtz",
+      "aliases": [
+        "Mr. Kurtz",
+        "the remarkable agent",
+        "the prodigy"
+      ],
+      "role": "antagonist and obsession of the quest",
+      "description": "A gifted ivory agent at the Inner Station who has become a godlike, brutal figure to the tribe, and whose dying words 'The horror!' haunt Marlow."
+    },
+    {
+      "id": "the_manager",
+      "name": "the manager",
+      "aliases": [
+        "the general manager",
+        "the Company's manager at the Central Station"
+      ],
+      "role": "antagonist",
+      "description": "A mediocre, scheming official who delays Marlow's repairs and hopes Kurtz will fail, embodying the Company's petty greed."
+    },
+    {
+      "id": "the_russian_harlequin",
+      "name": "the Russian harlequin",
+      "aliases": [
+        "the Russian",
+        "the young Russian",
+        "the harlequin-dressed young man"
+      ],
+      "role": "supporting",
+      "description": "A naive, patchwork-clad young adventurer devoted to Kurtz who explains Kurtz's raids and his hold on the tribe before disappearing into the night."
+    },
+    {
+      "id": "the_intended",
+      "name": "the Intended",
+      "aliases": [
+        "Kurtz's Intended",
+        "Kurtz's fiancée"
+      ],
+      "role": "supporting",
+      "description": "Kurtz's grieving fiancée in Brussels, to whom Marlow delivers the papers and portrait and tells a final lie to preserve her illusions."
+    },
+    {
+      "id": "the_helmsman",
+      "name": "the helmsman",
+      "aliases": [
+        "Marlow's helmsman"
+      ],
+      "role": "minor",
+      "description": "Marlow's steersman, speared during the attack from the bank, whose death is a stark and wordless shock."
+    },
+    {
+      "id": "the_uncle",
+      "name": "the uncle",
+      "aliases": [
+        "the manager's uncle",
+        "the leader of the Eldorado Exploring Expedition"
+      ],
+      "role": "minor",
+      "description": "The manager's uncle, leader of the greedy Eldorado Exploring Expedition, who discusses Kurtz's isolation and ivory with the manager."
+    },
+    {
+      "id": "the_chief_accountant",
+      "name": "the chief accountant",
+      "aliases": [
+        "the accountant at the Central Station"
+      ],
+      "role": "minor",
+      "description": "A meticulously dressed Company clerk at the Central Station who first mentions Kurtz to Marlow."
+    },
+    {
+      "id": "the_brickmaker",
+      "name": "the brickmaker",
+      "aliases": [
+        "the pilgrim brickmaker"
+      ],
+      "role": "minor",
+      "description": "A suspicious station agent who makes no bricks, treats Marlow as a rival and speaks of Kurtz as a prodigy."
+    },
+    {
+      "id": "the_boiler_maker",
+      "name": "the boiler-maker",
+      "aliases": [
+        "the foreman"
+      ],
+      "role": "minor",
+      "description": "Marlow's companion at the station, a worker who longs for rivets to repair the sunken steamer."
+    },
+    {
+      "id": "fresleven",
+      "name": "Fresleven",
+      "aliases": [
+        "Marlow's predecessor",
+        "the Danish captain"
+      ],
+      "role": "minor",
+      "description": "The previous steamboat captain, killed over two hens, whose death opens the post for Marlow."
+    },
+    {
+      "id": "the_aunt",
+      "name": "the aunt",
+      "aliases": [
+        "Marlow's aunt"
+      ],
+      "role": "minor",
+      "description": "Marlow's aunt, whose influence secures him the steamboat captaincy."
+    },
+    {
+      "id": "the_fireman",
+      "name": "the fireman",
+      "aliases": [
+        "the troubled fireman"
+      ],
+      "role": "minor",
+      "description": "An African crewman who tends the boiler on the steamer and is uneasy during the voyage."
+    },
+    {
+      "id": "the_cannibal_crew",
+      "name": "the cannibal crew",
+      "aliases": [
+        "the cannibals",
+        "the headman",
+        "the hungry crewmen"
+      ],
+      "role": "minor",
+      "description": "The hungry African crew of the steamer, whose restraint during the fog impresses Marlow."
+    }
+  ]
+}

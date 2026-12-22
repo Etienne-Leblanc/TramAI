@@ -1,0 +1,95 @@
+{
+  "title": "Metamorphosis",
+  "author": "Franz Kafka",
+  "genre": "absurdist novella, psychological family tragedy",
+  "era": "Prague (implied), early 20th century",
+  "settings": [
+    "Gregor Samsa's bedroom",
+    "The Samsa family flat",
+    "The living room",
+    "The entrance hall, landing and stairway",
+    "Tram to the open country outside the town"
+  ],
+  "tone": "claustrophobic, darkly absurd, melancholy, bleakly ironic",
+  "global_arc": "Gregor Samsa, a dutiful travelling salesman and his family's sole provider, wakes transformed into a giant insect and is shut away, first with shock and violence, then with fading tolerance. As he is injured, neglected and made to feel a burden while the family recovers its independence through work and lodgers, his isolation deepens and his sister Grete turns against him. After Gregor dies quietly, the family feels relief rather than grief and rides into the countryside, hopeful for a new future centered on Grete.",
+  "characters": [
+    {
+      "id": "gregor_samsa",
+      "name": "Gregor Samsa",
+      "aliases": [
+        "Gregor"
+      ],
+      "role": "protagonist",
+      "description": "A travelling salesman who wakes as a giant insect, and who is gradually isolated, wounded and discarded by the family he supported."
+    },
+    {
+      "id": "grete_samsa",
+      "name": "Grete Samsa",
+      "aliases": [
+        "Grete",
+        "Gregor's sister"
+      ],
+      "role": "supporting",
+      "description": "Gregor's sister and violinist, who at first cares for him but ultimately declares that the family must get rid of him, and embodies the family's renewal."
+    },
+    {
+      "id": "mr_samsa",
+      "name": "Mr. Samsa",
+      "aliases": [
+        "Gregor's father",
+        "Gregor's father (Mr. Samsa)",
+        "father"
+      ],
+      "role": "antagonist",
+      "description": "Gregor's father, who revives from idle dependence into a stern authority and drives Gregor back with a stick and by throwing apples."
+    },
+    {
+      "id": "mrs_samsa",
+      "name": "Mrs. Samsa",
+      "aliases": [
+        "Gregor's mother",
+        "mother"
+      ],
+      "role": "supporting",
+      "description": "Gregor's fragile mother, who faints at the sight of him yet pleads for his life."
+    },
+    {
+      "id": "the_chief_clerk",
+      "name": "The chief clerk",
+      "aliases": [
+        "chief clerk"
+      ],
+      "role": "minor",
+      "description": "Gregor's firm's representative, who arrives to demand an explanation and flees in horror when Gregor emerges."
+    },
+    {
+      "id": "the_charwoman",
+      "name": "The charwoman",
+      "aliases": [
+        "charwoman",
+        "the cleaning woman"
+      ],
+      "role": "minor",
+      "description": "The household's hired help in the final chapter, who mocks Gregor and discovers his body."
+    },
+    {
+      "id": "the_middle_gentleman",
+      "name": "The middle gentleman",
+      "aliases": [
+        "the lodgers",
+        "three lodgers"
+      ],
+      "role": "minor",
+      "description": "The leader of three lodgers who give notice after seeing Gregor, precipitating the family's final break with him."
+    },
+    {
+      "id": "anna",
+      "name": "Anna",
+      "aliases": [
+        "the maid"
+      ],
+      "role": "minor",
+      "description": "The family's maid who leaves soon after Gregor's transformation."
+    }
+  ]
+}

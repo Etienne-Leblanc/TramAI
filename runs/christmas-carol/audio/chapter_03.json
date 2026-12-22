@@ -1,0 +1,12 @@
+{
+  "chapter": 3,
+  "prompt": "Instrumental chamber ambient underscore in B-flat major, 74 BPM. A harp plays full, rolling arpeggios in its middle register. A solo cello sings warm legato phrases in its upper-middle register. Muted strings hold soft, wide chords with added sixths. A felt piano adds sparse, tender high notes. Warm, joyful and tender, gently unhurried. Full, glowing texture. Steady energy and constant texture from the first second to the last. Intimate, close-mic'd chamber recording in a warm wooden room, soft natural reverb, gentle analog tape tone.",
+  "negative_prompt": "vocals, singing, voice, choir, lyrics, drums, percussion, beat, intro, outro, fade in, fade out, build-up, crescendo, sudden hits, sound effects, sleigh bells, jingle bells, Christmas carols, church organ, harpsichord, brass fanfare, waltz, music box, bagpipes, tubular bells, electric guitar, dramatic orchestral hits, dance rhythms, tremolo swells, sudden loud accents, percussive strumming",
+  "requested_bpm": 74,
+  "requested_duration_s": 170.0,
+  "requested_seed": 42,
+  "seed": 42,
+  "model": "stable-audio-3-medium",
+  "generation_time_s": 15.516000000061467,
+  "cost_usd": 0.0376
+}

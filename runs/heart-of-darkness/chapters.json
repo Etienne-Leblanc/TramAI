@@ -1,0 +1,33 @@
+{
+  "book_id": "heart-of-darkness",
+  "source": "data/books/heart-of-darkness.txt",
+  "title": "Heart of Darkness",
+  "author": "Joseph Conrad",
+  "chapters": [
+    {
+      "number": 1,
+      "heading": "I",
+      "title": "",
+      "part": null,
+      "word_count": 14258,
+      "file": "chapters/chapter_01.txt"
+    },
+    {
+      "number": 2,
+      "heading": "II",
+      "title": "",
+      "part": null,
+      "word_count": 12053,
+      "file": "chapters/chapter_02.txt"
+    },
+    {
+      "number": 3,
+      "heading": "III",
+      "title": "",
+      "part": null,
+      "word_count": 11593,
+      "file": "chapters/chapter_03.txt"
+    }
+  ],
+  "warnings": []
+}

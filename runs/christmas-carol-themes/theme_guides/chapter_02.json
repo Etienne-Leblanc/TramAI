@@ -1,0 +1,47 @@
+{
+  "chapter": 2,
+  "beats_per_bar": 4,
+  "bars": 42,
+  "cycles": 3,
+  "start_s": 4.0,
+  "loop_s": 152.72727272727272,
+  "duration_s": 166.23,
+  "lines": [
+    {
+      "melody": "main_theme",
+      "part": "lead",
+      "instrument": "solo cello",
+      "solo": "solo_cello_1.wav",
+      "take": 0,
+      "heard": 0.875,
+      "harmony": 0.91
+    },
+    {
+      "melody": "main_theme",
+      "part": "backing",
+      "instrument": "muted strings",
+      "solo": "muted_strings_1.wav",
+      "take": 1,
+      "heard": null,
+      "harmony": 0.69
+    },
+    {
+      "melody": "christmas_warmth",
+      "part": "lead",
+      "instrument": "celesta",
+      "solo": "celesta_1.wav",
+      "take": 0,
+      "heard": 1.0,
+      "harmony": 0.91
+    },
+    {
+      "melody": "christmas_warmth",
+      "part": "backing",
+      "instrument": "muted strings",
+      "solo": "muted_strings_1.wav",
+      "take": 0,
+      "heard": null,
+      "harmony": 0.62
+    }
+  ]
+}

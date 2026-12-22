@@ -1,0 +1,54 @@
+{
+  "dramatic_function": "Offer a drifting, sorrowful comic lull: a sweetness that is slightly cloying at first, then settles into gentle, sighing melancholy, easing the pressure of the previous cue.",
+  "point_of_view": "Alice's inner world: a curious child carried along at a slow walk, amused and a little wistful at the sorrowful nonsense around her.",
+  "center_of_gravity": "Gently melancholic, wry drifting lull: the sighing sorrow of the seaside held steady, with a faint sugary sweetness on top.",
+  "surface_layer": "A solo cello leads with slow, sighing long bows and gentle slides in the low-middle register in D minor, softened by a few sparse celesta notes. Mood is wistful, whimsical and melancholy.",
+  "undertone_layer": "A sustained harp harmonic shimmer with a faintly bent, borrowed major-sixth colour hovers above, a discreet sweetness that only nuances the sorrow.",
+  "key": "D minor",
+  "tempo_bpm": 64,
+  "valence": -0.25,
+  "arousal": 0.25,
+  "voices": [
+    {
+      "instrument": "solo cello",
+      "role": "lead",
+      "motif_of": "mock_turtle",
+      "phrase": "A solo cello plays slow, sighing long bows with gentle slides in its low-middle register."
+    },
+    {
+      "instrument": "harp",
+      "role": "color",
+      "motif_of": null,
+      "phrase": "A harp sustains soft, glassy high harmonics that fade away."
+    },
+    {
+      "instrument": "celesta",
+      "role": "counterline",
+      "motif_of": "alice",
+      "phrase": "A celesta adds a few sparse, glassy notes."
+    }
+  ],
+  "mood_words": [
+    "wistful",
+    "melancholy",
+    "whimsical"
+  ],
+  "energy": "quietly drifting",
+  "texture": "Sparse, floating texture",
+  "continuity": {
+    "kept": "The small wooden room with soft natural reverb and the high celesta of the protagonist carry over from the previous cue.",
+    "changed": "The stiff, tight muted-string cluster and brisk plucked pulse give way to a slow, sighing solo cello over soft harp harmonics, moving from C minor to D minor at a calmer tempo."
+  },
+  "chapter_exclusions": [
+    "circus calliope",
+    "carnival organ",
+    "cartoon sound effects",
+    "xylophone slapstick",
+    "tuba",
+    "drums"
+  ],
+  "justification": "The tempo sits at 64 and arousal at 0.25 to hold the lull and let the pressure of the previous chapter melt away; the key and valence follow the arc entry. The brief burst of fear when the Queen appears is not voiced, since the loop holds the sorrowful seaside state. The plucked-string voice is dropped to keep the prompt short.",
+  "chapter": 9,
+  "prompt": "Dreamlike instrumental chamber ambient underscore in D minor, 64 BPM. A solo cello plays slow, sighing long bows with gentle slides in its low-middle register. A harp sustains soft, glassy high harmonics that fade away. A celesta adds a few sparse, glassy notes. Wistful, melancholy and whimsical, quietly drifting. Sparse, floating texture. Steady energy and constant texture from the first second to the last. Intimate, close-mic'd chamber recording in a small wooden room, soft natural reverb, warm analog tape tone.",
+  "negative_prompt": "vocals, singing, voice, choir, lyrics, drums, percussion, beat, intro, outro, fade in, fade out, build-up, crescendo, sudden hits, sound effects, music box cliché, toy piano, circus calliope, carnival organ, oom-pah waltz, harpsichord, cartoon sound effects, xylophone slapstick, ticking clock, tuba, bells chiming hours, children's choir, gothic organ, sleigh bells"
+}

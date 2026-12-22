@@ -1,0 +1,12 @@
+{
+  "chapter": 9,
+  "prompt": "Dreamlike instrumental chamber ambient underscore in D minor, 64 BPM. A solo cello plays slow, sighing long bows with gentle slides in its low-middle register. A harp sustains soft, glassy high harmonics that fade away. A celesta adds a few sparse, glassy notes. Wistful, melancholy and whimsical, quietly drifting. Sparse, floating texture. Steady energy and constant texture from the first second to the last. Intimate, close-mic'd chamber recording in a small wooden room, soft natural reverb, warm analog tape tone.",
+  "negative_prompt": "vocals, singing, voice, choir, lyrics, drums, percussion, beat, intro, outro, fade in, fade out, build-up, crescendo, sudden hits, sound effects, music box cliché, toy piano, circus calliope, carnival organ, oom-pah waltz, harpsichord, cartoon sound effects, xylophone slapstick, ticking clock, tuba, bells chiming hours, children's choir, gothic organ, sleigh bells",
+  "requested_bpm": 64,
+  "requested_duration_s": 170.0,
+  "requested_seed": 42,
+  "seed": 42,
+  "model": "stable-audio-3-medium",
+  "generation_time_s": 8.76600000000326,
+  "cost_usd": 0.0376
+}

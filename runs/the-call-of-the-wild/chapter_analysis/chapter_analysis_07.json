@@ -1,0 +1,46 @@
+{
+  "arc_role": "climax and resolution",
+  "link_to_previous": "Having won Thornton the sixteen hundred dollars, Buck accompanies him and his partners on the long journey after the lost mine, which finally leaves him free to answer the call that has been tugging at him.",
+  "surface_mood": [
+    "wild",
+    "exultant",
+    "elegiac"
+  ],
+  "narrative_undertone": "Even in the idyllic wandering and the golden abundance of the valley, a deep pull of the forest and a restless ancestral memory hum beneath the contentment, suggesting that Buck's bond with Thornton is a tether stretched ever thinner.",
+  "tension": 0.9,
+  "intra_chapter_arc": "From languid, dreamlike wandering and gold-seeking, through Buck's growing communion with the wild and the hunt of the moose, to the shock of the massacre, grief at the pool, and a final moonlit surrender to the wolf pack and legend.",
+  "setting": "The uncharted wilderness east of the Yukon, a lost-mine valley and Thornton's camp, across seasons, climaxing on a moonlit night",
+  "narrative_pace": "slow and meditative at first, then fast, violent and action-driven, closing in a mythic, lyrical coda",
+  "characters_present": [
+    {
+      "id": "buck",
+      "importance": 1.0
+    },
+    {
+      "id": "john_thornton",
+      "importance": 0.6
+    },
+    {
+      "id": "yeehats",
+      "importance": 0.55
+    },
+    {
+      "id": "hans",
+      "importance": 0.35
+    },
+    {
+      "id": "pete",
+      "importance": 0.3
+    },
+    {
+      "id": "nig",
+      "importance": 0.2
+    },
+    {
+      "id": "skeet",
+      "importance": 0.2
+    }
+  ],
+  "chapter": 7,
+  "chapter_count": 7
+}

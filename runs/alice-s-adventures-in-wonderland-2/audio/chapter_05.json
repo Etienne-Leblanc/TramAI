@@ -1,0 +1,12 @@
+{
+  "chapter": 5,
+  "prompt": "Dreamlike instrumental chamber ambient underscore in E-flat major, 60 BPM. A solo clarinet plays a slow, reedy, circling line in its middle register. A celesta adds sparse, soft, high single notes. A bassoon holds a low, quiet, unresolved note. Hazy, puzzled and whimsical, languid and softly hovering. Sparse, floating texture. Steady energy and constant texture from the first second to the last. Intimate, close-mic'd chamber recording in a small wooden room, soft natural reverb, warm analog tape tone.",
+  "negative_prompt": "vocals, singing, voice, choir, lyrics, drums, percussion, beat, intro, outro, fade in, fade out, build-up, crescendo, sudden hits, sound effects, music box cliché, toy piano, circus calliope, carnival organ, oom-pah waltz, harpsichord, cartoon sound effects, xylophone slapstick, ticking clock, tuba, bells chiming hours, children's choir, gothic organ, sleigh bells",
+  "requested_bpm": 60,
+  "requested_duration_s": 170.0,
+  "requested_seed": 42,
+  "seed": 42,
+  "model": "stable-audio-3-medium",
+  "generation_time_s": 34.81199999999808,
+  "cost_usd": 0.0376
+}
